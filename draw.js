@@ -1,7 +1,7 @@
 'use strict';
 // 글자(화학식·용어)와 분자 그림을 그리는 도구
 // C3H8 → 아래첨자, sp3 → 위첨자, NH4+ → 전하. 글은 항상 글자로만 넣음
-const FORM=/\bsp([23])\b|\bpKa\b|(?<![A-Za-z])(?!\(SN[12])(?:(?:\(?(?:Cl|Br|Na|Li|Mg|Al|Fe|Os|Hg|[CHNOSPFIKB])\d{0,2}\)?\d{0,2}){2,}|(?:H|Br|Cl|O|N|I|F)2)(?![a-z\d])([+]|-(?=[\s,.)이가은는을를의과와]|$))?/g;
+const FORM=/(?<=OAc\))2|\bsp([23])\b|\bpKa\b|(?<![A-Za-z])(?!\(SN[12])(?:(?:\(?(?:Cl|Br|Na|Li|Mg|Al|Fe|Os|Hg|[CHNOSPFIKB])\d{0,2}\)?\d{0,2}){2,}|(?:H|Br|Cl|O|N|I|F)2)(?![a-z\d])([+]|-(?=[\s,.)이가은는을를의과와]|$))?/g;
 function rich(el,t){t=String(t);el.textContent='';let at=0;const add=(x,tag)=>{if(x)el.append(tag?Object.assign(document.createElement(tag),{textContent:x}):x)};
   for(const m of t.matchAll(FORM)){add(t.slice(at,m.index));at=m.index+m[0].length;
     if(/^SN[12]/.test(m[0])){add('S');add('N','sub');add(m[0].slice(2));continue}if(m[0]==='pKa'){add('pK');add('a','sub');continue}
@@ -15,7 +15,7 @@ const COL=Object.fromEntries('C H B P S SI'.split(' ').map(k=>[k,'currentColor']
 function parses(s){let ok=false;try{window.SmilesDrawer.parse(s,()=>{ok=true},()=>{})}catch{}return ok}
 // 구조식으로 못 그리는 Newman 투영과 의자형
 function special(k){
-  if(k.startsWith('m:')){const[,i,n]=k.split(':');const st=ARW[+i].st;return mech({...st,R:st.R.slice(0,+n)})}
+  if(k.startsWith('m:')){const[,i,n]=k.split(':');const st=ARW[+i].st;return mech({...st,R:st.R.slice(0,+n),lp:1})}
   if(k.startsWith('en:')){const two=k[3]==='2',E=document.createElementNS('http://www.w3.org/2000/svg','svg'),t=(x,y,s,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="13" font-weight="600" fill="${c}">${s}</text>`;
     E.setAttribute('viewBox','0 0 270 132');E.innerHTML='<path d="M14 8V118H262" fill="none" stroke="var(--edge)" stroke-width="1.4"/>'+(two?'<path d="M22 84H52C74 84 78 24 98 24S120 62 138 62S154 40 170 40S196 100 218 100H250" fill="none" stroke="currentColor" stroke-width="2"/>'+t(98,17,'TS 1','var(--no)')+t(172,33,'TS 2','var(--no)')+t(138,80,'중간체','var(--link)')+t(40,102,'출발')+t(236,92,'도착'):'<path d="M22 76H58C92 76 98 26 126 26S172 100 206 100H250" fill="none" stroke="currentColor" stroke-width="2"/><path d="M126 30V76" stroke="var(--link)" stroke-width="1.4" stroke-dasharray="4 4"/><path d="M62 76H134" stroke="var(--edge)" stroke-width="1" stroke-dasharray="3 3"/>'+t(126,19,'TS','var(--no)')+t(198,46,'언덕 높이','var(--link)')+t(40,95,'출발')+t(230,92,'도착'));return E}
   if(k.startsWith('rs:')){const g=k.slice(3).split(','),w=document.createElementNS('http://www.w3.org/2000/svg','svg'),Q=[[0,-46],[-44,17],[22,42],[46,4]],T=[['middle',0,-6],['end',-6,6],['middle',4,18],['start',6,4]];let h='<text x="0" y="5" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">C</text>';
@@ -74,10 +74,14 @@ function mech(st){
   for(const[i,j,n=1,dash]of st.B||[]){const[a,b]=at(i),[c,d]=at(j),L=Math.hypot(c-a,d-b),u=(c-a)/L,v=(d-b)/L,s=k=>Math.abs(u)>.6?w(k)+2:10;
     for(let k=0;k<n;k++){const o=(k-(n-1)/2)*5;h+=`<path d="M${a+u*s(i)-v*o} ${b+v*s(i)+u*o}L${c-u*s(j)-v*o} ${d-v*s(j)+u*o}" stroke="currentColor" stroke-width="1.5"${dash?' stroke-dasharray="4 4"':''}/>`}}
   for(const[t,x,y]of A){const col=/Br|Cl/.test(t)?'var(--x)':/O/.test(t)&&!/C/.test(t)?'var(--o)':'currentColor';h+=`<text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="600" fill="${col}">${t}</text>`}
-  for(const[f,t,b]of st.R||[]){const p=at(f),q=at(t),L=Math.hypot(q[0]-p[0],q[1]-p[1])||1,c=[(p[0]+q[0])/2-(q[1]-p[1])/L*b,(p[1]+q[1])/2+(q[0]-p[0])/L*b],
+  // 비공유 전자쌍: 결합이 없는 쪽에 점 두 개씩
+  if(st.lp)A.forEach(([t,x,y],i)=>{let n=LP[t];if(!n)return;const ds=(st.B||[]).filter(b=>b[0]===i||b[1]===i).map(b=>{const q=A[b[0]===i?b[1]:b[0]];return Math.atan2(q[2]-y,q[1]-x)}),L=t.replace(/[⁺⁻]/g,m=>m),ch=[...L],k=ch.findIndex(c=>/[ONFC]/.test(c)||c==='B'),big=/^(EtO₂CCH₂⁻|CH₂⁻|CH⁻|C⁻)$/.test(t)?ch.lastIndexOf('C'):/^(CH₃O⁻|CH₃OH|CH₃CH₂O⁻)$/.test(t)?ch.lastIndexOf('O'):/^(H₃N|⁻NH₂|NH₃)$/.test(t)?ch.indexOf('N'):/^⁻CN$/.test(t)?ch.indexOf('C'):k,ox=(big+.5-ch.length/2)*7.6,
+    side=[[-Math.PI/2,ox,-15],[Math.PI/2,ox,15],[0,ch.length*4.2+8,0],[Math.PI,-ch.length*4.2-8,0]].filter(([a])=>ds.every(d=>Math.abs(Math.atan2(Math.sin(a-d),Math.cos(a-d)))>.8));
+    for(const[a,dx,dy]of side.slice(0,n)){const v=Math.abs(dy)>1;for(const z of[-3,3])h+=`<circle cx="${x+dx+(v?z:0)}" cy="${y+dy+(v?0:z)}" r="1.7" fill="var(--link)"/>`}});
+  for(const[f,t,b,tone='var(--no)']of st.R||[]){const p=at(f),q=at(t),L=Math.hypot(q[0]-p[0],q[1]-p[1])||1,c=[(p[0]+q[0])/2-(q[1]-p[1])/L*b,(p[1]+q[1])/2+(q[0]-p[0])/L*b],
       cut=(z,k)=>{const D=Math.hypot(c[0]-z[0],c[1]-z[1]);return[z[0]+(c[0]-z[0])/D*k,z[1]+(c[1]-z[1])/D*k]},s=cut(p,Array.isArray(f)?4:13),e=cut(q,Array.isArray(t)?6:13),g=Math.atan2(e[1]-c[1],e[0]-c[0]),k=d=>`${e[0]-8*Math.cos(g+d)} ${e[1]-8*Math.sin(g+d)}`;
-    h+=`<path d="M${s}Q${c} ${e}" class="arr" fill="none" stroke="var(--no)" stroke-width="2"/><path d="M${k(.45)}L${e}L${k(-.45)}" class="arr" fill="none" stroke="var(--no)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`}
-  const v=document.createElementNS('http://www.w3.org/2000/svg','svg');v.setAttribute('viewBox','0 0 320 124');v.setAttribute('role','img');v.setAttribute('aria-label','반응 mechanism 그림: '+st.p.replaceAll('*',''));v.style.cssText='width:100%;max-height:150px';v.innerHTML=h;return v}
+    h+=`<path d="M${s}Q${c} ${e}" class="arr" fill="none" stroke="${tone}" stroke-width="2"/><path d="M${k(.45)}L${e}L${k(-.45)}" class="arr" fill="none" stroke="${tone}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`}
+  const v=document.createElementNS('http://www.w3.org/2000/svg','svg');v.setAttribute('viewBox',st.lp?'0 -8 320 140':'0 0 320 124');v.setAttribute('role','img');v.setAttribute('aria-label','반응 mechanism 그림: '+st.p.replaceAll('*',''));v.style.cssText='width:100%;max-height:150px';v.innerHTML=h;return v}
 
 // 설명용 그림: 원자 번호, 숨은 수소, 전자쌍, 강조, 누를 수 있는 자리. 좌표는 smiles-drawer가 잡고 글자와 선은 여기서 그림
 const HV={C:4,N:3,O:2,S:2,F:1,Cl:1,Br:1,I:1,H:1};
