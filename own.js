@@ -16,4 +16,5 @@ window.claude={use:async n=>tools[n]||null};
 addEventListener('hashchange',()=>{if(location.hash.startsWith('#r='))location.reload()});
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.ASK=e});
 navigator.storage?.persist?.().catch(()=>{});
-if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});}
+// 새 버전을 받으면, 막 연 참이고 아직 아무것도 누르지 않았을 때만 바로 바꿔 보여 줌
+if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&performance.now()<2e4&&history.state?.g!==1)location.reload()});navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{})}}
