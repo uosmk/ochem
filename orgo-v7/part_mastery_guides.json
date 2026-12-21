@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "6.0.0",
+  "totalParts": 15,
+  "parts": [
+    {
+      "part": 1,
+      "title": "1부 결합과 구조",
+      "course": "유기화학1",
+      "totalQuestions": 606,
+      "estimatedTotalMinutes": 662.8,
+      "capstoneQuestionId": "05-V60-C01",
+      "topHighYieldSections": [
+        "McMurry 10e §1.2–1.5",
+        "McMurry 10e §1.12",
+        "McMurry 10e §1.6–1.10",
+        "McMurry 10e §1.12, §3.2",
+        "McMurry 10e §1.7–1.9"
+      ],
+      "topStudentTraps": [
+        "고리 융합 탄소나 이중결합 탄소에 H를 2개씩 세는 실수예요.",
+        "두 원자 사이에 σ 결합이 2개 이상 들어갈 수 있다고 착각하는 실수예요.",
+        "공명하는 비공유 전자쌍을 입체수에 그대로 넣어 sp³로 오판하는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:pka-master-table",
+        "ref:question-type-guides"
+      ]
+    },
+    {
+      "part": 2,
+      "title": "2부 전자와 작용기",
+      "course": "유기화학1",
+      "totalQuestions": 473,
+      "estimatedTotalMinutes": 486.8,
+      "capstoneQuestionId": "09-V60-C02",
+      "topHighYieldSections": [
+        "McMurry 10e §2.3",
+        "McMurry 10e §2.4–2.6",
+        "McMurry 10e §2.7–2.10",
+        "McMurry 10e §3.1",
+        "McMurry 10e Ch.2–3.1"
+      ],
+      "topStudentTraps": [
+        "반응물 pKa에서 생성물 pKa를 빼서 부호를 반대로 적는 실수",
+        "산소(2번)를 누르는 실수예요.",
+        "메틸 탄소를 누르는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:pka-master-table",
+        "ref:question-type-guides"
+      ]
+    },
+    {
+      "part": 3,
+      "title": "3부 이름과 입체",
+      "course": "유기화학1",
+      "totalQuestions": 369,
+      "estimatedTotalMinutes": 388.2,
+      "capstoneQuestionId": "12-V60-C03",
+      "topHighYieldSections": [
+        "McMurry 10e §3.4, §4.1, §7.3",
+        "McMurry 10e §3.6–3.7, §4.4–4.8",
+        "McMurry 10e §5.1–5.5",
+        "McMurry 10e Ch.3–5",
+        "McMurry 10e §4.4"
+      ],
+      "topStudentTraps": [
+        "cis-1,4를 trans-1,4처럼 두 A-값을 합산하는 실수",
+        "두 값을 더해 30.4라고 적는 실수예요.",
+        "괄호 속 숫자 4만 보고 butane이라고 답하는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 4,
+      "title": "4부 반응",
+      "course": "유기화학1",
+      "totalQuestions": 475,
+      "estimatedTotalMinutes": 490.7,
+      "capstoneQuestionId": "14-V60-C04",
+      "topHighYieldSections": [
+        "McMurry 10e §6.1–6.5",
+        "McMurry 10e §11.1–11.5",
+        "McMurry 10e §11.7–11.10",
+        "McMurry 10e §7.7–7.11",
+        "McMurry 10e Ch.6–7, 11"
+      ],
+      "topStudentTraps": [
+        "고리 밖 메틸 탄소(0번)를 누르지 않도록 주의해요.",
+        "치환 반응과 혼동하지 않도록 원자 수가 늘어난 점을 확인해요.",
+        "KOH가 있으면 무조건 치환이라고 단정 짓지 말고 생성물을 꼭 확인해요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 5,
+      "title": "5부 에너지와 입체",
+      "course": "유기화학1",
+      "totalQuestions": 495,
+      "estimatedTotalMinutes": 502.9,
+      "capstoneQuestionId": "20-V60-C05",
+      "topHighYieldSections": [
+        "McMurry 10e §7.4–7.6",
+        "McMurry 10e §6.6–6.10",
+        "McMurry 10e §5.6–5.10",
+        "McMurry 10e §4.2–4.8",
+        "McMurry 10e Ch.4–7"
+      ],
+      "topStudentTraps": [
+        "cis-1,4를 trans-1,4처럼 두 A-값을 합산하는 실수",
+        "말단 탄소에 Br을 붙이는 실수예요.",
+        "50% ee를 50:50으로 착각하는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 6,
+      "title": "6부 alkene과 alkyne",
+      "course": "유기화학1",
+      "totalQuestions": 591,
+      "estimatedTotalMinutes": 593.1,
+      "capstoneQuestionId": "22-V60-C06",
+      "topHighYieldSections": [
+        "McMurry 10e §8.2–8.5",
+        "McMurry 10e §8.6–8.9",
+        "McMurry 10e §9.2–9.6",
+        "McMurry 10e §9.7–9.9",
+        "McMurry 10e §6.2, §10.3–10.4"
+      ],
+      "topStudentTraps": [
+        "단일결합 탄소를 탭하는 실수예요.",
+        "=CH- 탄소를 탭하는 실수예요.",
+        "말단 탄소(인덱스 4)를 탭하는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 7,
+      "title": "7부 치환과 제거 심화",
+      "course": "유기화학1",
+      "totalQuestions": 372,
+      "estimatedTotalMinutes": 376.9,
+      "capstoneQuestionId": "27-V60-C07",
+      "topHighYieldSections": [
+        "McMurry 10e §11.12",
+        "McMurry 10e §10.5–10.8",
+        "McMurry 10e §9.9, §11.12",
+        "McMurry 10e Ch.10–11",
+        "McMurry 10e §10.1"
+      ],
+      "topStudentTraps": [
+        "O–H(넓음)와 ≡C–H(날카로움)처럼 파수대가 비슷한 피크 모양을 혼동함",
+        "알켄(4.5–6.5), 방향족(6.5–8.5), 알데하이드(9.5–10) 경계 혼동",
+        "1차 할라이드 제거에 NaOEt를 쓰는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:spectroscopy-master",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 8,
+      "title": "8부 합성과 총정리",
+      "course": "유기화학1",
+      "totalQuestions": 245,
+      "estimatedTotalMinutes": 254.8,
+      "capstoneQuestionId": "28-V60-C08",
+      "topHighYieldSections": [
+        "McMurry 10e Ch.1–11",
+        "McMurry 10e §2.12",
+        "McMurry 10e §2.2",
+        "McMurry 10e §2.1",
+        "McMurry 10e §3.5"
+      ],
+      "topStudentTraps": [
+        "탄소 원자를 탭하는 실수예요.",
+        "산소 원자를 탭하는 실수예요.",
+        "산소 원자를 공격 자리로 탭하는 실수예요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:spectroscopy-master"
+      ]
+    },
+    {
+      "part": 9,
+      "title": "9부 산소, 방향족, 분석",
+      "course": "유기화학2",
+      "totalQuestions": 619,
+      "estimatedTotalMinutes": 636.8,
+      "capstoneQuestionId": "34-V60-C09",
+      "topHighYieldSections": [
+        "McMurry 10e §14.5",
+        "McMurry 10e §15.5",
+        "McMurry 10e §13.11",
+        "McMurry 10e §18.5",
+        "McMurry 10e §12.8"
+      ],
+      "topStudentTraps": [
+        "알데하이드 접미사(-al)와 알코올 접미사(-ol)를 혼동하는 실수를 조심하세요.",
+        "전체 탄소 수(4개)를 보고 4차라고 착각하지 않도록 주의하세요.",
+        "에터에 산소가 있으니 에터끼리도 수소결합한다고 오해하기 쉬워요."
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:spectroscopy-master"
+      ]
+    },
+    {
+      "part": 10,
+      "title": "10부 carbonyl의 시작",
+      "course": "유기화학2",
+      "totalQuestions": 475,
+      "estimatedTotalMinutes": 572.5,
+      "capstoneQuestionId": "36-V60-C10",
+      "topHighYieldSections": [
+        "McMurry 10e §19.10",
+        "McMurry 10e §17.5",
+        "McMurry 10e §19.3",
+        "McMurry 10e §19.13",
+        "McMurry 10e §19.11"
+      ],
+      "topStudentTraps": [
+        "케톤 카보닐 탄소(1번)를 누르는 실수",
+        "알켄의 첨가 반응과 혼동하여 다이브로모사이클로헥사다이엔이 주생성물이라 착각함",
+        "FeBr3가 반응 중 소모되는 화학량론적 산화제라고 오해하는 실수"
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 11,
+      "title": "11부 carboxylic acid 식구",
+      "course": "유기화학2",
+      "totalQuestions": 355,
+      "estimatedTotalMinutes": 379.2,
+      "capstoneQuestionId": "41-V60-C11",
+      "topHighYieldSections": [
+        "McMurry 10e §21.6",
+        "McMurry 10e §21.7",
+        "McMurry 10e §21.3",
+        "McMurry 10e §21.4",
+        "McMurry 10e §20.5"
+      ],
+      "topStudentTraps": [
+        "탄소 1개 산을 ethanoic acid와 혼동하는 실수",
+        "formic acid(C1)와 acetic acid(C2)의 탄소 수를 거꾸로 외우는 실수",
+        "butyric(C4)과 valeric(C5)의 탄소 개수를 헷갈리는 실수"
+      ],
+      "recommendedReferenceCards": [
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia"
+      ]
+    },
+    {
+      "part": 12,
+      "title": "12부 alpha 탄소와 amine",
+      "course": "유기화학2",
+      "totalQuestions": 467,
+      "estimatedTotalMinutes": 540.5,
+      "capstoneQuestionId": "43-V60-C12",
+      "topHighYieldSections": [
+        "McMurry 10e §22.7",
+        "McMurry 10e §23.5",
+        "McMurry 10e §24.9",
+        "McMurry 10e §23.7",
+        "McMurry 10e §23.3"
+      ],
+      "topStudentTraps": [
+        "케토와 엔올을 공명 구조로 혼동하는 실수",
+        "카보닐 탄소 자체를 α-탄소로 세는 실수",
+        "엔올이 항상 절반 가까이 존재한다고 오해하는 실수"
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia"
+      ]
+    },
+    {
+      "part": 13,
+      "title": "13부 탄수화물과 아미노산·펩타이드",
+      "course": "유기화학 심화(생유기)",
+      "totalQuestions": 185,
+      "estimatedTotalMinutes": 163.8,
+      "capstoneQuestionId": "47-V60-C13",
+      "topHighYieldSections": [
+        "McMurry 10e §25.6",
+        "McMurry 10e §25.5",
+        "McMurry 10e §26.1",
+        "McMurry 10e §26.2",
+        "McMurry 10e §25.1"
+      ],
+      "topStudentTraps": [
+        "글루코스(알도헥소스)와 프럭토스(케토헥소스)를 혼동하지 마세요.",
+        "설탕(수크로스)과 과당(프럭토스)을 같은 것으로 착각하지 마세요.",
+        "DNA의 2-deoxy-D-ribose는 C2에서 산소가 하나 빠진 C5H10O4입니다."
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:bioorganic-and-polymers",
+        "ref:pka-master-table",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia",
+        "ref:stereochem-and-sn-e-matrix"
+      ]
+    },
+    {
+      "part": 14,
+      "title": "14부 고리협동반응과 오비탈 대칭성",
+      "course": "유기화학 심화(고리협동)",
+      "totalQuestions": 99,
+      "estimatedTotalMinutes": 92.5,
+      "capstoneQuestionId": "49-V60-C14",
+      "topHighYieldSections": [
+        "McMurry 10e §30.1",
+        "McMurry 10e §30.3",
+        "McMurry 10e §30.5",
+        "McMurry 10e §30.6",
+        "McMurry 10e §30.8"
+      ],
+      "topStudentTraps": [
+        "열(Δ)과 빛(hν)에 따라 입체화학이 정확히 반대로 뒤집히는 것이 가장 놀라운 특징입니다.",
+        "마디 수가 홀수이면 양 끝 p 오비탈의 위상이 서로 반대(C2 대칭), 짝수이면 서로 같음(거울면 m 대칭)!",
+        "양 끝 위상(같음 vs 반대)이 바로 전자고리화 회전 방향(disrotatory vs conrotatory)을 즉시 결정합니다!"
+      ],
+      "recommendedReferenceCards": [
+        "ref:advanced-named-reactions",
+        "ref:pericyclic-woodward-hoffmann",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia"
+      ]
+    },
+    {
+      "part": 15,
+      "title": "15부 지질·핵산·대사경로·합성고분자",
+      "course": "유기화학 심화(생체·고분자)",
+      "totalQuestions": 121,
+      "estimatedTotalMinutes": 94.1,
+      "capstoneQuestionId": "52-V60-C15",
+      "topHighYieldSections": [
+        "McMurry 10e §31.1",
+        "McMurry 10e §31.4",
+        "McMurry 10e §31.2",
+        "McMurry 10e §31.7",
+        "McMurry 10e §31.3"
+      ],
+      "topStudentTraps": [
+        "자연계 지방산은 아세틸 CoA(2탄소) 단위로 생합성되므로 대부분 짝수 개(C12–C20) 탄소를 가집니다.",
+        "트랜스 지방(trans fat)은 불포화이지만 사슬이 직선이라 고체에 가깝고 LDL 콜레스테롤을 높입니다.",
+        "완전 수소화를 하면 이중결합이 0개가 되어 트랜스 지방은 없지만 너무 딱딱한 포화 지방이 됩니다."
+      ],
+      "recommendedReferenceCards": [
+        "ref:bioorganic-and-polymers",
+        "ref:question-type-guides",
+        "ref:reagent-encyclopedia"
+      ]
+    }
+  ]
+}
