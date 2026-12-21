@@ -1,0 +1,336 @@
+{
+  "id": "ref:pka-master-table",
+  "slug": "pka-master-table",
+  "category": "acid-base",
+  "titleEn": "Organic Chemistry pKa Master Table (26 Essential Acids)",
+  "titleKo": "유기화학 핵심 작용기 pKa 마스터 테이블 (26종)",
+  "summaryEn": "26 benchmark organic acids from HI (-10) to alkanes (50) with conjugate bases and synthetic applications.",
+  "summaryKo": "강산 HI(-10)부터 알케인(50)까지 유기합성과 산-염기 평형 판단의 기준이 되는 26종 pKa 및 짝염기 총정리.",
+  "topics": [
+    0,
+    2,
+    6,
+    7,
+    9,
+    10,
+    24,
+    31,
+    37,
+    40,
+    41,
+    42,
+    43,
+    44,
+    48
+  ],
+  "tags": [
+    "pka",
+    "acid-base",
+    "equilibrium",
+    "enolate",
+    "deprotonation"
+  ],
+  "format": "table",
+  "rules": [
+    "평형 방향: 항상 더 강한 산(낮은 pKa) → 더 약한 산(높은 pKa) 방향으로 진행합니다.",
+    "정량 공식: log10(Keq) = pKa(생성물 산) − pKa(반응물 산). ΔpKa ≥ 2이면 정반응이 99% 이상 우세합니다.",
+    "ARIO 우선순위: Atom(원자 크기/전기음성도) → Resonance(공명) → Induction(유도) → Orbital(혼성 s-성격: sp > sp2 > sp3)."
+  ],
+  "columns": [
+    "id",
+    "nameEn",
+    "nameKo",
+    "formula",
+    "pKa",
+    "conjugateBase",
+    "syntheticUseKo"
+  ],
+  "rows": [
+    {
+      "id": "PKA-01",
+      "nameEn": "Hydriodic acid",
+      "nameKo": "아이오딘화 수소산",
+      "formula": "HI",
+      "pKa": -10.0,
+      "conjugateBase": "I⁻",
+      "syntheticUseKo": "최강 할로젠화 수소산; 에터 절단, 알코올 SN1/SN2 치환"
+    },
+    {
+      "id": "PKA-02",
+      "nameEn": "Hydrobromic acid",
+      "nameKo": "브로민화 수소산",
+      "formula": "HBr",
+      "pKa": -9.0,
+      "conjugateBase": "Br⁻",
+      "syntheticUseKo": "알켄 친전자성 첨가 및 과산화물(ROOR) 라디칼 anti-Markovnikov 첨가"
+    },
+    {
+      "id": "PKA-03",
+      "nameEn": "Sulfuric acid",
+      "nameKo": "황산",
+      "formula": "H2SO4",
+      "pKa": -9.0,
+      "conjugateBase": "HSO4⁻",
+      "syntheticUseKo": "알켄 수화, 알코올 E1 탈수, 방향족 니트로화(HNO3/H2SO4) 강산 촉매"
+    },
+    {
+      "id": "PKA-04",
+      "nameEn": "Hydrochloric acid",
+      "nameKo": "염산",
+      "formula": "HCl",
+      "pKa": -7.0,
+      "conjugateBase": "Cl⁻",
+      "syntheticUseKo": "알켄 첨가, 아민 염 형성, 산성 워크업"
+    },
+    {
+      "id": "PKA-05",
+      "nameEn": "p-Toluenesulfonic acid",
+      "nameKo": "p-톨루엔설폰산",
+      "formula": "TsOH",
+      "pKa": -2.8,
+      "conjugateBase": "TsO⁻",
+      "syntheticUseKo": "비친핵성 유기 강산 촉매(아세탈 보호/탈보호, 피셔 에스터화)"
+    },
+    {
+      "id": "PKA-06",
+      "nameEn": "Protonated alcohol",
+      "nameKo": "양성자화 알코올",
+      "formula": "ROH2⁺",
+      "pKa": -2.4,
+      "conjugateBase": "ROH",
+      "syntheticUseKo": "나쁜 이탈기 OH⁻를 좋은 이탈기 H2O로 변환"
+    },
+    {
+      "id": "PKA-07",
+      "nameEn": "Hydronium ion",
+      "nameKo": "하이드로늄 이온",
+      "formula": "H3O⁺",
+      "pKa": -1.74,
+      "conjugateBase": "H2O",
+      "syntheticUseKo": "수용액에서 존재 가능한 가장 강한 산(평탄화 효과 기준)"
+    },
+    {
+      "id": "PKA-08",
+      "nameEn": "Trifluoroacetic acid",
+      "nameKo": "트라이플루오로아세트산(TFA)",
+      "formula": "CF3CO2H",
+      "pKa": 0.2,
+      "conjugateBase": "CF3CO2⁻",
+      "syntheticUseKo": "F 3개의 강한 유발효과(-I); 펩타이드 Boc 보호기 선택 탈보호"
+    },
+    {
+      "id": "PKA-09",
+      "nameEn": "Hydrofluoric acid",
+      "nameKo": "플루오린화 수소",
+      "formula": "HF",
+      "pKa": 3.2,
+      "conjugateBase": "F⁻",
+      "syntheticUseKo": "작은 F 원자 반지름과 강한 H–F 결합 때문에 할로젠산 중 유일한 약산"
+    },
+    {
+      "id": "PKA-10",
+      "nameEn": "Benzoic acid",
+      "nameKo": "벤조산",
+      "formula": "PhCO2H",
+      "pKa": 4.2,
+      "conjugateBase": "PhCO2⁻",
+      "syntheticUseKo": "NaHCO3 수용액에 녹아 페놀(pKa 10)과 액-액 추출 분리 가능"
+    },
+    {
+      "id": "PKA-11",
+      "nameEn": "Acetic acid (Carboxylic acid)",
+      "nameKo": "아세트산 (카복실산)",
+      "formula": "CH3CO2H",
+      "pKa": 4.76,
+      "conjugateBase": "CH3CO2⁻",
+      "syntheticUseKo": "동등한 2개 산소 공명 안정화; NaHCO3와 반응해 CO2 기체 발생"
+    },
+    {
+      "id": "PKA-12",
+      "nameEn": "Pyridinium ion",
+      "nameKo": "피리디늄 이온",
+      "formula": "C5H5NH⁺",
+      "pKa": 5.25,
+      "conjugateBase": "Pyridine",
+      "syntheticUseKo": "토실화(TsCl)·아실화(RCOCl) 반응 중 생성되는 HCl 포획용 약염기"
+    },
+    {
+      "id": "PKA-13",
+      "nameEn": "Carbonic acid",
+      "nameKo": "탄산",
+      "formula": "H2CO3",
+      "pKa": 6.35,
+      "conjugateBase": "HCO3⁻",
+      "syntheticUseKo": "카복실산(pKa ~4.8)과 페놀(pKa ~10)을 추출로 가르는 핵심 기준선"
+    },
+    {
+      "id": "PKA-14",
+      "nameEn": "β-Diketone (2,4-Pentanedione)",
+      "nameKo": "β-다이케톤",
+      "formula": "CH2(COCH3)2",
+      "pKa": 9.0,
+      "conjugateBase": "2중 공명 엔올레이트",
+      "syntheticUseKo": "두 카보닐 사이 α-H; NaOEt로 정량적 탈양성자화 후 알킬화/마이클 첨가"
+    },
+    {
+      "id": "PKA-15",
+      "nameEn": "Ammonium ion",
+      "nameKo": "암모늄 이온",
+      "formula": "NH4⁺",
+      "pKa": 9.24,
+      "conjugateBase": "NH3",
+      "syntheticUseKo": "아민 염기성 기준(알킬아민 RNH3⁺ ≈ 10.6 > 아닐리늄 PhNH3⁺ ≈ 4.6)"
+    },
+    {
+      "id": "PKA-16",
+      "nameEn": "Phenol",
+      "nameKo": "페놀",
+      "formula": "PhOH",
+      "pKa": 10.0,
+      "conjugateBase": "PhO⁻",
+      "syntheticUseKo": "벤젠 고리 공명 안정화; NaOH에는 녹지만 NaHCO3에는 녹지 않음"
+    },
+    {
+      "id": "PKA-17",
+      "nameEn": "Thiol",
+      "nameKo": "티올",
+      "formula": "RSH",
+      "pKa": 10.5,
+      "conjugateBase": "RS⁻",
+      "syntheticUseKo": "S 원자의 큰 크기와 편극성 → 알코올보다 산성, 뛰어난 연성 친핵체"
+    },
+    {
+      "id": "PKA-18",
+      "nameEn": "Diethyl malonate",
+      "nameKo": "다이에틸 말로네이트",
+      "formula": "CH2(CO2Et)2",
+      "pKa": 13.3,
+      "conjugateBase": "말로네이트 음이온",
+      "syntheticUseKo": "말로닉 에스터 합성(치환 아세트산 제조); NaOEt/EtOH로 완전 탈양성자화"
+    },
+    {
+      "id": "PKA-19",
+      "nameEn": "Water",
+      "nameKo": "물",
+      "formula": "H2O",
+      "pKa": 15.7,
+      "conjugateBase": "OH⁻",
+      "syntheticUseKo": "Grignard/RLi 가수분해 경계; 수분 혼입 시 유기금속 즉시 소멸"
+    },
+    {
+      "id": "PKA-20",
+      "nameEn": "Ethanol (1° Alcohol)",
+      "nameKo": "에탄올 (1차 알코올)",
+      "formula": "CH3CH2OH",
+      "pKa": 16.0,
+      "conjugateBase": "EtO⁻",
+      "syntheticUseKo": "용매화 효과로 MeOH(15.5) > EtOH(16.0) > t-BuOH(18.0) 순 산성도"
+    },
+    {
+      "id": "PKA-21",
+      "nameEn": "Aldehyde α-H (Acetaldehyde)",
+      "nameKo": "알데하이드 α-수소",
+      "formula": "CH3CHO",
+      "pKa": 16.7,
+      "conjugateBase": "알데하이드 엔올레이트",
+      "syntheticUseKo": "알돌 반응 친핵체; 케톤보다 알킬 전자주개 적어 약간 더 산성"
+    },
+    {
+      "id": "PKA-22",
+      "nameEn": "Ketone α-H (Acetone)",
+      "nameKo": "케톤 α-수소",
+      "formula": "CH3COCH3",
+      "pKa": 19.3,
+      "conjugateBase": "케톤 엔올레이트",
+      "syntheticUseKo": "LDA(짝산 pKa 36)로 비가역·정량적 속도론적 엔올레이트 생성"
+    },
+    {
+      "id": "PKA-23",
+      "nameEn": "Ester α-H (Ethyl acetate)",
+      "nameKo": "에스터 α-수소",
+      "formula": "CH3CO2Et",
+      "pKa": 25.0,
+      "conjugateBase": "에스터 엔올레이트",
+      "syntheticUseKo": "알콕시 공명 경쟁으로 케톤보다 덜 산성; Claisen 축합은 마지막 탈양성자화로 구동"
+    },
+    {
+      "id": "PKA-24",
+      "nameEn": "Terminal alkyne",
+      "nameKo": "말단 알카인",
+      "formula": "RC≡CH",
+      "pKa": 25.0,
+      "conjugateBase": "RC≡C⁻",
+      "syntheticUseKo": "sp 탄소(50% s-성격); NaNH2(pKa 38)로 정량적 아세틸라이드 생성"
+    },
+    {
+      "id": "PKA-25",
+      "nameEn": "Ammonia / Diisopropylamine",
+      "nameKo": "암모니아 / 다이아이소프로필아민",
+      "formula": "NH3 / i-Pr2NH",
+      "pKa": 36.0,
+      "conjugateBase": "NH2⁻ / LDA",
+      "syntheticUseKo": "초강염기 NaNH2(38), 입체장애 비친핵성 강염기 LDA(36)"
+    },
+    {
+      "id": "PKA-26",
+      "nameEn": "Alkene / Alkane",
+      "nameKo": "알켄 / 알케인",
+      "formula": "C2H4 / CH4",
+      "pKa": 50.0,
+      "conjugateBase": "Vinyl⁻ / R⁻",
+      "syntheticUseKo": "알켄 pKa 44, 알케인 pKa 50; RLi/RMgBr의 극단적 염기성 근거"
+    }
+  ],
+  "commonTraps": [
+    {
+      "en": "Lower pKa means STRONGER acid and WEAKER conjugate base.",
+      "ko": "pKa가 낮을수록 더 강한 산이며, 그 짝염기는 더 안정하고 약한 염기입니다."
+    },
+    {
+      "en": "NaOH (H2O pKa 15.7) CANNOT quantitatively deprotonate a terminal alkyne (pKa 25).",
+      "ko": "NaOH로는 말단 알카인(pKa 25)을 탈양성자화할 수 없고 반드시 NaNH2(짝산 38)를 써야 합니다."
+    }
+  ],
+  "schemaVersion": "6.0.0",
+  "updatedAt": "2026-12-19",
+  "workedExamples": [
+    {
+      "titleKo": "산·염기 평형 방향 및 log10(Keq) 즉시 판정",
+      "problem": "CH3COOH (pKa 4.76) + NaHCO3 → CH3COONa + H2CO3 (pKa 6.35)",
+      "solutionSteps": [
+        "반응물 산 pKa = 4.76, 생성물 짝산(H2CO3) pKa = 6.35",
+        "log10(Keq) = pKa(생성물 짝산) − pKa(반응물 산) = 6.35 − 4.76 = +1.59",
+        "Keq ≈ 39 > 1이므로 정반응(생성물 쪽)이 우세하며 CO2 기포가 발생해요."
+      ]
+    },
+    {
+      "titleKo": "말단 알카인 탈양성자화 염기 선택",
+      "problem": "RC≡CH (pKa 25)에 NaOH(짝산 H2O, pKa 15.7) vs NaNH2(짝산 NH3, pKa 38)",
+      "solutionSteps": [
+        "NaOH 사용 시 log10(Keq) = 15.7 − 25 = −9.3 (거의 반응 안 함)",
+        "NaNH2 사용 시 log10(Keq) = 38 − 25 = +13 (정량적 탈양성자화 성공)"
+      ]
+    }
+  ],
+  "quickMnemonics": [
+    "ARIO 순서: Atom(크기/전기음성도) → Resonance → Inductive → Orbital(s-성격)",
+    "약산 쪽으로 평형 이동(큰 pKa 쪽 우세)"
+  ],
+  "commonExamTraps": [
+    "pKa 숫자가 작을수록 강산인데 클수록 강산으로 착각",
+    "sp 탄소(알카인 pKa 25)보다 sp³ 질소(아민 pKa 38)가 더 약산임을 혼동"
+  ],
+  "linkedQuestionCount": 1646,
+  "sampleQuestionIds": [
+    "00-01",
+    "00-02",
+    "00-03",
+    "00-04",
+    "00-05",
+    "00-06",
+    "00-07",
+    "00-08",
+    "00-09",
+    "00-10"
+  ]
+}

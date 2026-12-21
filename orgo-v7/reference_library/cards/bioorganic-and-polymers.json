@@ -1,0 +1,309 @@
+{
+  "id": "ref:bioorganic-and-polymers",
+  "slug": "bioorganic-and-polymers",
+  "category": "bioorganic-polymers",
+  "titleEn": "Bioorganic Chemistry (20 Amino Acids, Carbohydrates, Nucleic Acids) & Synthetic Polymers",
+  "titleKo": "생유기화학 (20종 아미노산 pKa/pI · 탄수화물 · 핵산) 및 합성 고분자 마스터표",
+  "summaryEn": "Complete 20 standard amino acids table, carbohydrate linkages & reducing status, DNA/RNA pairing, and 10 synthetic polymers.",
+  "summaryKo": "표준 20종 아미노산(3문자/1문자/pKa/pI), 단당·이당류 아노머와 환원당 판별, 핵산 염기쌍, 대표 10종 고분자 총정리.",
+  "topics": [
+    47,
+    48,
+    50,
+    51,
+    52
+  ],
+  "tags": [
+    "amino-acids",
+    "carbohydrates",
+    "lipids",
+    "nucleic-acids",
+    "polymers"
+  ],
+  "format": "sections",
+  "amino_acids": [
+    {
+      "name": "Glycine",
+      "c3": "Gly",
+      "c1": "G",
+      "class": "Nonpolar (achiral)",
+      "pKaR": null,
+      "pI": 5.97
+    },
+    {
+      "name": "Alanine",
+      "c3": "Ala",
+      "c1": "A",
+      "class": "Nonpolar",
+      "pKaR": null,
+      "pI": 6.0
+    },
+    {
+      "name": "Valine",
+      "c3": "Val",
+      "c1": "V",
+      "class": "Nonpolar",
+      "pKaR": null,
+      "pI": 5.96
+    },
+    {
+      "name": "Leucine",
+      "c3": "Leu",
+      "c1": "L",
+      "class": "Nonpolar",
+      "pKaR": null,
+      "pI": 5.98
+    },
+    {
+      "name": "Isoleucine",
+      "c3": "Ile",
+      "c1": "I",
+      "class": "Nonpolar (2 chiral C)",
+      "pKaR": null,
+      "pI": 6.02
+    },
+    {
+      "name": "Proline",
+      "c3": "Pro",
+      "c1": "P",
+      "class": "Nonpolar (2° amine ring)",
+      "pKaR": null,
+      "pI": 6.3
+    },
+    {
+      "name": "Phenylalanine",
+      "c3": "Phe",
+      "c1": "F",
+      "class": "Nonpolar aromatic",
+      "pKaR": null,
+      "pI": 5.48
+    },
+    {
+      "name": "Tryptophan",
+      "c3": "Trp",
+      "c1": "W",
+      "class": "Nonpolar aromatic (indole)",
+      "pKaR": null,
+      "pI": 5.89
+    },
+    {
+      "name": "Methionine",
+      "c3": "Met",
+      "c1": "M",
+      "class": "Nonpolar (thioether)",
+      "pKaR": null,
+      "pI": 5.74
+    },
+    {
+      "name": "Serine",
+      "c3": "Ser",
+      "c1": "S",
+      "class": "Polar uncharged (-OH)",
+      "pKaR": null,
+      "pI": 5.68
+    },
+    {
+      "name": "Threonine",
+      "c3": "Thr",
+      "c1": "T",
+      "class": "Polar uncharged (2 chiral C)",
+      "pKaR": null,
+      "pI": 5.6
+    },
+    {
+      "name": "Cysteine",
+      "c3": "Cys",
+      "c1": "C",
+      "class": "Polar (-SH, R-config!)",
+      "pKaR": 8.18,
+      "pI": 5.07
+    },
+    {
+      "name": "Tyrosine",
+      "c3": "Tyr",
+      "c1": "Y",
+      "class": "Polar aromatic (phenol)",
+      "pKaR": 10.07,
+      "pI": 5.66
+    },
+    {
+      "name": "Asparagine",
+      "c3": "Asn",
+      "c1": "N",
+      "class": "Polar amide",
+      "pKaR": null,
+      "pI": 5.41
+    },
+    {
+      "name": "Glutamine",
+      "c3": "Gln",
+      "c1": "Q",
+      "class": "Polar amide",
+      "pKaR": null,
+      "pI": 5.65
+    },
+    {
+      "name": "Aspartic acid",
+      "c3": "Asp",
+      "c1": "D",
+      "class": "Acidic (-CO2H)",
+      "pKaR": 3.65,
+      "pI": 2.77
+    },
+    {
+      "name": "Glutamic acid",
+      "c3": "Glu",
+      "c1": "E",
+      "class": "Acidic (-CO2H)",
+      "pKaR": 4.25,
+      "pI": 3.22
+    },
+    {
+      "name": "Lysine",
+      "c3": "Lys",
+      "c1": "K",
+      "class": "Basic (ε-NH2)",
+      "pKaR": 10.53,
+      "pI": 9.74
+    },
+    {
+      "name": "Arginine",
+      "c3": "Arg",
+      "c1": "R",
+      "class": "Basic (guanidinium)",
+      "pKaR": 12.48,
+      "pI": 10.76
+    },
+    {
+      "name": "Histidine",
+      "c3": "His",
+      "c1": "H",
+      "class": "Basic (imidazole)",
+      "pKaR": 6.0,
+      "pI": 7.59
+    }
+  ],
+  "disaccharides": [
+    {
+      "name": "Maltose (말토스)",
+      "units": "D-Glc + D-Glc",
+      "linkage": "α-1,4-glycosidic",
+      "reducing": true,
+      "noteKo": "자유 헤미아세탈 보유 → 변광회전·Tollens 양성"
+    },
+    {
+      "name": "Cellobiose (셀로비오스)",
+      "units": "D-Glc + D-Glc",
+      "linkage": "β-1,4-glycosidic",
+      "reducing": true,
+      "noteKo": "셀룰로스의 반복 단위; 자유 헤미아세탈 보유"
+    },
+    {
+      "name": "Lactose (락토스)",
+      "units": "D-Gal + D-Glc",
+      "linkage": "β-1,4-glycosidic",
+      "reducing": true,
+      "noteKo": "포도당 C1이 자유 헤미아세탈 → 환원당"
+    },
+    {
+      "name": "Sucrose (수크로스)",
+      "units": "D-Glc + D-Fru",
+      "linkage": "α-1,β-2-glycosidic",
+      "reducing": false,
+      "noteKo": "양쪽 아노머 탄소가 모두 결합에 참여 → 비환원당, 변광회전 없음"
+    }
+  ],
+  "polymers": [
+    {
+      "name": "PE (Polyethylene)",
+      "monomer": "CH2=CH2",
+      "type": "Chain-growth (radical/Ziegler-Natta)"
+    },
+    {
+      "name": "PP (Polypropylene)",
+      "monomer": "CH2=CHCH3",
+      "type": "Chain-growth (isotactic via Ziegler-Natta)"
+    },
+    {
+      "name": "PS (Polystyrene)",
+      "monomer": "CH2=CHPh",
+      "type": "Chain-growth (radical)"
+    },
+    {
+      "name": "PVC",
+      "monomer": "CH2=CHCl",
+      "type": "Chain-growth (radical)"
+    },
+    {
+      "name": "PTFE (Teflon)",
+      "monomer": "CF2=CF2",
+      "type": "Chain-growth (radical, 내열·비점착)"
+    },
+    {
+      "name": "PMMA (Plexiglas)",
+      "monomer": "CH2=C(Me)CO2Me",
+      "type": "Chain-growth (투명 아크릴)"
+    },
+    {
+      "name": "Nylon-6,6",
+      "monomer": "Adipic acid + 1,6-Hexanediamine",
+      "type": "Step-growth polyamide"
+    },
+    {
+      "name": "PET (Dacron)",
+      "monomer": "Terephthalic acid + Ethylene glycol",
+      "type": "Step-growth polyester"
+    },
+    {
+      "name": "Kevlar",
+      "monomer": "Terephthaloyl chloride + p-Phenylenediamine",
+      "type": "Step-growth aramid (수소결합 초고강도)"
+    },
+    {
+      "name": "SBR (Synthetic rubber)",
+      "monomer": "1,3-Butadiene (75%) + Styrene (25%)",
+      "type": "Random copolymer (황 가황 타이어)"
+    }
+  ],
+  "schemaVersion": "6.0.0",
+  "updatedAt": "2026-12-19",
+  "workedExamples": [
+    {
+      "titleKo": "아미노산 등전점(pI) 계산",
+      "problem": "Glutamic acid (pKa1=2.19, pKa2=9.67, pKaR=4.25)의 pI",
+      "solutionSteps": [
+        "산성 아미노산은 중성 쌍성이온 양쪽의 두 낮은 pKa를 평균해요.",
+        "pI = (2.19 + 4.25) / 2 = 3.22"
+      ]
+    },
+    {
+      "titleKo": "환원당 vs 비환원당 판별",
+      "problem": "Maltose vs Sucrose의 Tollens 시약 반응",
+      "solutionSteps": [
+        "Maltose는 자유 헤미아세탈 탄소(α-1,4)가 있어 변선광 및 은거울 반응 양성(환원당)",
+        "Sucrose는 두 아노머 탄소가 모두 글리코사이드 결합(α-1,β-2)에 잠겨 비환원당"
+      ]
+    }
+  ],
+  "quickMnemonics": [
+    "α-D-피라노스: C1–OH가 아래(축, trans to C6) / β: 위(적도, cis to C6)",
+    "산성 아미노산 pI = 낮은 두 pKa 평균 / 염기성 pI = 높은 두 pKa 평균"
+  ],
+  "commonExamTraps": [
+    "설탕(수크로스)을 환원당으로 오해",
+    "아미노산 pI를 무조건 세 pKa 전체 평균으로 계산"
+  ],
+  "linkedQuestionCount": 306,
+  "sampleQuestionIds": [
+    "47-01",
+    "47-02",
+    "47-03",
+    "47-04",
+    "47-05",
+    "47-06",
+    "47-07",
+    "47-08",
+    "47-09",
+    "47-10"
+  ]
+}

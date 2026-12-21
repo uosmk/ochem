@@ -1,0 +1,160 @@
+{
+  "id": "ref:stereochem-and-sn-e-matrix",
+  "slug": "stereochem-and-sn-e-matrix",
+  "category": "stereochemistry-mechanisms",
+  "titleEn": "Stereochemistry, Chair A-Values & SN1/SN2/E1/E2 Decision Matrix",
+  "titleKo": "입체화학 · 의자형 A-값 · SN1/SN2/E1/E2 통합 의사결정 매트릭스",
+  "summaryEn": "CIP R/S & E/Z rules, cyclohexane A-values, Fischer-Haworth conversion, and complete 4-way substitution/elimination matrix.",
+  "summaryKo": "CIP 우선순위, 의자형 1,3-다이액시얼 A-값, Fischer↔Haworth 변환 및 SN1/SN2/E1/E2 4경로 판별표.",
+  "topics": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25
+  ],
+  "tags": [
+    "stereochemistry",
+    "cip",
+    "chair",
+    "sn1",
+    "sn2",
+    "e1",
+    "e2"
+  ],
+  "format": "sections",
+  "cip_rules": [
+    "1. 입체중심에 직접 결합한 원자의 원자번호(Z)가 클수록 높은 우선순위(I > Br > Cl > S > F > O > N > C > D > H).",
+    "2. 첫 원자가 같으면 결합한 다음 원자들을 원자번호 내림차순으로 비교(첫 번째 차이점에서 즉시 결정).",
+    "3. 이중결합(C=O)은 같은 원자에 2번 결합한 것(C–(O,O))으로 간주.",
+    "4. 4번(최저 우선순위)을 뒤(dash)로 보냈을 때 1→2→3이 시계방향=R, 반시계=S (4번이 앞(wedge)이면 결과를 반전)."
+  ],
+  "chair_a_values_kcal": [
+    {
+      "group": "F",
+      "kcal": 0.15,
+      "kJ": 0.6
+    },
+    {
+      "group": "Cl / Br / I",
+      "kcal": 0.48,
+      "kJ": 2.0
+    },
+    {
+      "group": "OH",
+      "kcal": 0.87,
+      "kJ": 3.6
+    },
+    {
+      "group": "CH3 (Me)",
+      "kcal": 1.74,
+      "kJ": 7.3
+    },
+    {
+      "group": "CH2CH3 (Et)",
+      "kcal": 1.79,
+      "kJ": 7.5
+    },
+    {
+      "group": "CH(CH3)2 (i-Pr)",
+      "kcal": 2.15,
+      "kJ": 9.0
+    },
+    {
+      "group": "C6H5 (Ph)",
+      "kcal": 3.0,
+      "kJ": 12.6
+    },
+    {
+      "group": "C(CH3)3 (t-Bu)",
+      "kcal": 4.9,
+      "kJ": 20.5
+    }
+  ],
+  "sn_e_matrix": [
+    {
+      "pathway": "SN2",
+      "rate": "k[RX][Nu]",
+      "substrate": "CH3 > 1° > 2° (3° 불가)",
+      "reagent": "강한 친핵체 (CN⁻, I⁻, RS⁻, N3⁻, RO⁻)",
+      "solvent": "극성 비양성자성 (DMSO, DMF, acetone)",
+      "stereo": "100% Walden 반전 (배면공격)",
+      "rearrangement": "없음"
+    },
+    {
+      "pathway": "E2",
+      "rate": "k[RX][Base]",
+      "substrate": "3° > 2° > 1°",
+      "reagent": "강염기 (NaOEt→Zaitsev, t-BuOK→Hofmann)",
+      "solvent": "극성 비양성자성/알코올",
+      "stereo": "anti-periplanar (180°) 필수",
+      "rearrangement": "없음"
+    },
+    {
+      "pathway": "SN1",
+      "rate": "k[RX]",
+      "substrate": "3° > allylic/benzylic > 2° (1° 불가)",
+      "reagent": "약한 친핵체 / 중성 용매 (H2O, ROH)",
+      "solvent": "극성 양성자성 (H2O, EtOH, AcOH)",
+      "stereo": "라세미화 (약간의 반전 우세)",
+      "rearrangement": "탄소양이온 자리옮김 가능"
+    },
+    {
+      "pathway": "E1",
+      "rate": "k[RX]",
+      "substrate": "3° > 2° (알코올 산촉매 탈수)",
+      "reagent": "약염기 + 가열(Δ), H2SO4/H3PO4",
+      "solvent": "극성 양성자성",
+      "stereo": "비특이적 (Zaitsev 다치환 E 우세)",
+      "rearrangement": "탄소양이온 자리옮김 가능"
+    }
+  ],
+  "schemaVersion": "6.0.0",
+  "updatedAt": "2026-12-19",
+  "workedExamples": [
+    {
+      "titleKo": "2차 알킬할라이드 SN2 vs E2 판별",
+      "problem": "(R)-2-bromobutane + NaCN (DMSO) vs KOtBu (tBuOH)",
+      "solutionSteps": [
+        "NaCN/DMSO: 강친핵체·약염기 + 극성 비양성자성 용매 → SN2 입체 반전 (S)-2-methylbutanenitrile",
+        "KOtBu: 부피 큰 강염기 → E2 Hofmann 제거 주생성물 1-butene"
+      ]
+    },
+    {
+      "titleKo": "시클로헥세인 의자형 안정성(A-value) 비교",
+      "problem": "cis-1-tert-butyl-4-methylcyclohexane의 최저에너지 형태",
+      "solutionSteps": [
+        "tert-butyl(A ≈ 4.9 kcal/mol)은 반드시 적도(equatorial)에 고정돼요.",
+        "cis-1,4 관계이므로 메틸기(A ≈ 1.7 kcal/mol)는 축(axial)에 놓여요."
+      ]
+    }
+  ],
+  "quickMnemonics": [
+    "SN2=극성 비양성자성·1°·반전 / SN1=극성 양성자성·3°·라세미",
+    "부피 큰 염기(KOtBu) → 덜 치환된 Hofmann 알켄"
+  ],
+  "commonExamTraps": [
+    "2차 할라이드+강염기에서 SN2와 E2 경쟁을 무시",
+    "시클로헥세인 E2에서 trans-이축(axial-axial) 필수 조건 누락"
+  ],
+  "linkedQuestionCount": 1465,
+  "sampleQuestionIds": [
+    "11-01",
+    "11-02",
+    "11-03",
+    "11-04",
+    "11-05",
+    "11-06",
+    "11-07",
+    "11-08",
+    "11-09",
+    "11-10"
+  ]
+}
