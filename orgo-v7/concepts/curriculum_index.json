@@ -1,0 +1,3775 @@
+{
+  "schemaVersion": "2.0.0",
+  "compatibleDbVersion": "6.0.0-R100",
+  "textbook": "John McMurry — Organic Chemistry: A Tenth Edition (OpenStax, 2023)",
+  "totalChapters": 32,
+  "textbookChapters": 31,
+  "zeroBasePreFlightChapter": 0,
+  "totalLessons": 310,
+  "textbookSections": 306,
+  "totalMappedQuestions": 5947,
+  "zeroGapVerified": true,
+  "gatingRule": "Unlock a question ONLY when at least one of its mapped sections in question_to_lesson.min.json is marked completed by the learner.",
+  "reverseLookupFile": "concepts/question_to_lesson.min.json",
+  "chapters": [
+    {
+      "chapter": 0,
+      "title_ko": "유기화학 완전 입문 프리플라이트 (기초 0% 출발선)",
+      "title_en": "Zero-Base Pre-Flight: Organic Chemistry From Scratch",
+      "semester": "Pre-Flight",
+      "file": "concepts/ch00.min.json",
+      "sectionCount": 4,
+      "totalLinkedQuestions": 60,
+      "sections": [
+        {
+          "section": "0.1",
+          "title_ko": "유기화학은 '전자 이야기' — 탄소가 4개의 손을 갖는 이유",
+          "title_en": "Organic Chemistry Is About Electrons: Why Carbon Forms 4 Bonds",
+          "questionCount": 15
+        },
+        {
+          "section": "0.2",
+          "title_ko": "전기음성도 줄다리기 — δ+와 δ-만 표시해도 반응이 보인다",
+          "title_en": "Electronegativity Tug-of-War: Reading δ+ and δ−",
+          "questionCount": 15
+        },
+        {
+          "section": "0.3",
+          "title_ko": "지그재그(골격 구조식) 3초 해독법",
+          "title_en": "Reading Skeletal (Bond-Line) Structures in 3 Seconds",
+          "questionCount": 15
+        },
+        {
+          "section": "0.4",
+          "title_ko": "굽은 화살표(Curved Arrow) 문법 — 전자의 이동을 읽는 법",
+          "title_en": "Curved Arrow Notation: Following the Electrons",
+          "questionCount": 15
+        }
+      ],
+      "visualAssetIds": [
+        "V01",
+        "V02"
+      ],
+      "faqCount": 2,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 1,
+      "title_ko": "구조와 결합",
+      "title_en": "Structure and Bonding",
+      "semester": "Orgo 1",
+      "file": "concepts/ch01.min.json",
+      "sectionCount": 12,
+      "totalLinkedQuestions": 867,
+      "sections": [
+        {
+          "section": "1.1",
+          "title_ko": "원자 구조: 원자핵",
+          "title_en": "Atomic Structure: The Nucleus",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 51
+        },
+        {
+          "section": "1.2",
+          "title_ko": "원자 구조: 오비탈",
+          "title_en": "Atomic Structure: Orbitals",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 59
+        },
+        {
+          "section": "1.3",
+          "title_ko": "원자 구조: 전자 배치",
+          "title_en": "Atomic Structure: Electron Configurations",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced"
+          ],
+          "questionCount": 26
+        },
+        {
+          "section": "1.4",
+          "title_ko": "화학 결합 이론의 발전",
+          "title_en": "Development of Chemical Bonding Theory",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 96
+        },
+        {
+          "section": "1.5",
+          "title_ko": "화학 결합의 기술: 원자가 결합 이론",
+          "title_en": "Describing Chemical Bonds: Valence Bond Theory",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "1.6",
+          "title_ko": "$sp^3$ 혼성 오비탈과 메테인의 구조",
+          "title_en": "$sp^3$ Hybrid Orbitals and the Structure of Methane",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 68
+        },
+        {
+          "section": "1.7",
+          "title_ko": "$sp^3$ 혼성 오비탈과 에테인의 구조",
+          "title_en": "$sp^3$ Hybrid Orbitals and the Structure of Ethane",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 35
+        },
+        {
+          "section": "1.8",
+          "title_ko": "$sp^2$ 혼성 오비탈과 에틸렌의 구조",
+          "title_en": "$sp^2$ Hybrid Orbitals and the Structure of Ethylene",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 178
+        },
+        {
+          "section": "1.9",
+          "title_ko": "$sp$ 혼성 오비탈과 아세틸렌의 구조",
+          "title_en": "$sp$ Hybrid Orbitals and the Structure of Acetylene",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 107
+        },
+        {
+          "section": "1.10",
+          "title_ko": "질소, 산소, 인, 황의 혼성화",
+          "title_en": "Hybridization of Nitrogen, Oxygen, Phosphorus, and Sulfur",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 338
+        },
+        {
+          "section": "1.11",
+          "title_ko": "화학 결합의 기술: 분자 오비탈 이론",
+          "title_en": "Describing Chemical Bonds: Molecular Orbital Theory",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "1.12",
+          "title_ko": "화학 구조 그리기",
+          "title_en": "Drawing Chemical Structures",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 206
+        }
+      ],
+      "visualAssetIds": [
+        "V01",
+        "V02"
+      ],
+      "faqCount": 2,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 2,
+      "title_ko": "극성 공유 결합; 산과 염기",
+      "title_en": "Polar Covalent Bonds; Acids and Bases",
+      "semester": "Orgo 1",
+      "file": "concepts/ch02.min.json",
+      "sectionCount": 12,
+      "totalLinkedQuestions": 447,
+      "sections": [
+        {
+          "section": "2.1",
+          "title_ko": "극성 공유 결합과 전기음성도",
+          "title_en": "Polar Covalent Bonds and Electronegativity",
+          "difficultyRange": [
+            "foundation",
+            "advanced"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "2.2",
+          "title_ko": "극성 공유 결합과 쌍극자 모멘트",
+          "title_en": "Polar Covalent Bonds and Dipole Moments",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 30
+        },
+        {
+          "section": "2.3",
+          "title_ko": "형식 전하",
+          "title_en": "Formal Charges",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 100
+        },
+        {
+          "section": "2.4",
+          "title_ko": "공명",
+          "title_en": "Resonance",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 106
+        },
+        {
+          "section": "2.5",
+          "title_ko": "공명 구조의 규칙",
+          "title_en": "Rules for Resonance Forms",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 14
+        },
+        {
+          "section": "2.6",
+          "title_ko": "공명 구조 그리기",
+          "title_en": "Drawing Resonance Forms",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 18
+        },
+        {
+          "section": "2.7",
+          "title_ko": "산과 염기: 브뢴스테드-로우리 정의",
+          "title_en": "Acids and Bases: The Brønsted–Lowry Definition",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 48
+        },
+        {
+          "section": "2.8",
+          "title_ko": "산과 염기의 세기",
+          "title_en": "Acid and Base Strength",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 100
+        },
+        {
+          "section": "2.9",
+          "title_ko": "$\\text{p}K_a$ 값으로 산-염기 반응 예측하기",
+          "title_en": "Predicting Acid–Base Reactions from $\\text{p}K_a$ Values",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 14
+        },
+        {
+          "section": "2.10",
+          "title_ko": "유기산과 유기염기",
+          "title_en": "Organic Acids and Organic Bases",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "2.11",
+          "title_ko": "산과 염기: 루이스 정의",
+          "title_en": "Acids and Bases: The Lewis Definition",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 11
+        },
+        {
+          "section": "2.12",
+          "title_ko": "분자 간 비공유 상호작용",
+          "title_en": "Noncovalent Interactions between Molecules",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 63
+        }
+      ],
+      "visualAssetIds": [
+        "V03"
+      ],
+      "faqCount": 2,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 3,
+      "title_ko": "유기 화합물: 알케인과 입체화학",
+      "title_en": "Organic Compounds: Alkanes and Their Stereochemistry",
+      "semester": "Orgo 1",
+      "file": "concepts/ch03.min.json",
+      "sectionCount": 7,
+      "totalLinkedQuestions": 538,
+      "sections": [
+        {
+          "section": "3.1",
+          "title_ko": "작용기",
+          "title_en": "Functional Groups",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 139
+        },
+        {
+          "section": "3.2",
+          "title_ko": "알케인과 알케인 이성질체",
+          "title_en": "Alkanes and Alkane Isomers",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 100
+        },
+        {
+          "section": "3.3",
+          "title_ko": "알킬기",
+          "title_en": "Alkyl Groups",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 30
+        },
+        {
+          "section": "3.4",
+          "title_ko": "알케인의 명명법",
+          "title_en": "Naming Alkanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 126
+        },
+        {
+          "section": "3.5",
+          "title_ko": "알케인의 성질",
+          "title_en": "Properties of Alkanes",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "3.6",
+          "title_ko": "에테인의 형태",
+          "title_en": "Conformations of Ethane",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 51
+        },
+        {
+          "section": "3.7",
+          "title_ko": "다른 알케인의 형태",
+          "title_en": "Conformations of Other Alkanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 118
+        }
+      ],
+      "visualAssetIds": [
+        "V04"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 4,
+      "title_ko": "유기 화합물: 사이클로알케인과 입체화학",
+      "title_en": "Organic Compounds: Cycloalkanes and Their Stereochemistry",
+      "semester": "Orgo 1",
+      "file": "concepts/ch04.min.json",
+      "sectionCount": 9,
+      "totalLinkedQuestions": 298,
+      "sections": [
+        {
+          "section": "4.1",
+          "title_ko": "사이클로알케인의 명명법",
+          "title_en": "Naming Cycloalkanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 61
+        },
+        {
+          "section": "4.2",
+          "title_ko": "사이클로알케인의 시스-트랜스 이성질현상",
+          "title_en": "Cis–Trans Isomerism in Cycloalkanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 53
+        },
+        {
+          "section": "4.3",
+          "title_ko": "사이클로알케인의 안정성: 고리 무리",
+          "title_en": "Stability of Cycloalkanes: Ring Strain",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 19
+        },
+        {
+          "section": "4.4",
+          "title_ko": "사이클로알케인의 형태",
+          "title_en": "Conformations of Cycloalkanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "4.5",
+          "title_ko": "사이클로헥세인의 형태",
+          "title_en": "Conformations of Cyclohexane",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 90
+        },
+        {
+          "section": "4.6",
+          "title_ko": "사이클로헥세인의 축 방향 및 적도 방향 결합",
+          "title_en": "Axial and Equatorial Bonds in Cyclohexane",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 80
+        },
+        {
+          "section": "4.7",
+          "title_ko": "일치환 사이클로헥세인의 형태",
+          "title_en": "Conformations of Monosubstituted Cyclohexanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 33
+        },
+        {
+          "section": "4.8",
+          "title_ko": "이치환 사이클로헥세인의 형태",
+          "title_en": "Conformations of Disubstituted Cyclohexanes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 89
+        },
+        {
+          "section": "4.9",
+          "title_ko": "다고리 분자의 형태",
+          "title_en": "Conformations of Polycyclic Molecules",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 10
+        }
+      ],
+      "visualAssetIds": [
+        "V04"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 5,
+      "title_ko": "사면체 중심에서의 입체화학",
+      "title_en": "Stereochemistry at Tetrahedral Centers",
+      "semester": "Orgo 1",
+      "file": "concepts/ch05.min.json",
+      "sectionCount": 12,
+      "totalLinkedQuestions": 264,
+      "sections": [
+        {
+          "section": "5.1",
+          "title_ko": "거울상 이성질체와 사면체 탄소",
+          "title_en": "Enantiomers and the Tetrahedral Carbon",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 35
+        },
+        {
+          "section": "5.2",
+          "title_ko": "분자 손대칭성의 이유: 카이랄성",
+          "title_en": "The Reason for Handedness in Molecules: Chirality",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 74
+        },
+        {
+          "section": "5.3",
+          "title_ko": "광학 활성",
+          "title_en": "Optical Activity",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "5.4",
+          "title_ko": "파스퇴르의 거울상 이성질체 발견",
+          "title_en": "Pasteur's Discovery of Enantiomers",
+          "difficultyRange": [
+            "foundation",
+            "advanced"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "5.5",
+          "title_ko": "배열 지정을 위한 순위 규칙, CIP",
+          "title_en": "Sequence Rules for Specifying Configuration",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 56
+        },
+        {
+          "section": "5.6",
+          "title_ko": "부분입체 이성질체",
+          "title_en": "Diastereomers",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 46
+        },
+        {
+          "section": "5.7",
+          "title_ko": "메소 화합물",
+          "title_en": "Meso Compounds",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 48
+        },
+        {
+          "section": "5.8",
+          "title_ko": "라세미 혼합물과 거울상 이성질체의 분할",
+          "title_en": "Racemic Mixtures and the Resolution of Enantiomers",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 42
+        },
+        {
+          "section": "5.9",
+          "title_ko": "이성질현상 총정리",
+          "title_en": "A Review of Isomerism",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "5.10",
+          "title_ko": "질소, 인, 황에서의 카이랄성",
+          "title_en": "Chirality at Nitrogen, Phosphorus, and Sulfur",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "5.11",
+          "title_ko": "프로카이랄성",
+          "title_en": "Prochirality",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "5.12",
+          "title_ko": "자연계에서의 카이랄성과 카이랄 환경",
+          "title_en": "Chirality in Nature and Chiral Environments",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V05"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 6,
+      "title_ko": "유기 반응의 개요",
+      "title_en": "An Overview of Organic Reactions",
+      "semester": "Orgo 1",
+      "file": "concepts/ch06.min.json",
+      "sectionCount": 11,
+      "totalLinkedQuestions": 296,
+      "sections": [
+        {
+          "section": "6.1",
+          "title_ko": "유기 반응의 종류",
+          "title_en": "Kinds of Organic Reactions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 57
+        },
+        {
+          "section": "6.2",
+          "title_ko": "유기 반응의 진행 방식: 메커니즘",
+          "title_en": "How Organic Reactions Occur: Mechanisms",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 117
+        },
+        {
+          "section": "6.3",
+          "title_ko": "극성 반응",
+          "title_en": "Polar Reactions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "6.4",
+          "title_ko": "극성 반응의 예: 에틸렌에 대한 HBr 첨가",
+          "title_en": "An Example of a Polar Reaction: Addition of HBr to Ethylene",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "6.5",
+          "title_ko": "극성 반응 메커니즘에서의 굽은 화살표 사용",
+          "title_en": "Using Curved Arrows in Polar Reaction Mechanisms",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "6.6",
+          "title_ko": "라디칼 반응",
+          "title_en": "Radical Reactions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 32
+        },
+        {
+          "section": "6.7",
+          "title_ko": "반응의 기술: 평형, 속도, 에너지 변화",
+          "title_en": "Describing a Reaction: Equilibria, Rates, and Energy Changes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 68
+        },
+        {
+          "section": "6.8",
+          "title_ko": "반응의 기술: 결합 해리 에너지",
+          "title_en": "Describing a Reaction: Bond Dissociation Energies",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "6.9",
+          "title_ko": "반응의 기술: 에너지 도표와 전이 상태",
+          "title_en": "Describing a Reaction: Energy Diagrams and Transition States",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 24
+        },
+        {
+          "section": "6.10",
+          "title_ko": "반응의 기술: 반응 중간체",
+          "title_en": "Describing a Reaction: Intermediates",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 23
+        },
+        {
+          "section": "6.11",
+          "title_ko": "생체 반응과 실험실 반응의 비교",
+          "title_en": "A Comparison Between Biological Reactions and Laboratory Reactions",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V02",
+        "V06"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 7,
+      "title_ko": "알켄: 구조와 반응성",
+      "title_en": "Alkenes: Structure and Reactivity",
+      "semester": "Orgo 1",
+      "file": "concepts/ch07.min.json",
+      "sectionCount": 11,
+      "totalLinkedQuestions": 238,
+      "sections": [
+        {
+          "section": "7.1",
+          "title_ko": "알켄의 산업적 제조와 이용",
+          "title_en": "Industrial Preparation and Use of Alkenes",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "7.2",
+          "title_ko": "불포화도 계산",
+          "title_en": "Calculating the Degree of Unsaturation",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 5
+        },
+        {
+          "section": "7.3",
+          "title_ko": "알켄의 명명법",
+          "title_en": "Naming Alkenes",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "7.4",
+          "title_ko": "알켄의 시스-트랜스 이성질현상",
+          "title_en": "Cis–Trans Isomerism in Alkenes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 46
+        },
+        {
+          "section": "7.5",
+          "title_ko": "알켄의 입체화학과 E,Z 명명법",
+          "title_en": "Alkene Stereochemistry and the E,Z Designation",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 79
+        },
+        {
+          "section": "7.6",
+          "title_ko": "알켄의 안정성",
+          "title_en": "Stability of Alkenes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 29
+        },
+        {
+          "section": "7.7",
+          "title_ko": "알켄의 친전자성 첨가 반응",
+          "title_en": "Electrophilic Addition Reactions of Alkenes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 57
+        },
+        {
+          "section": "7.8",
+          "title_ko": "친전자성 첨가의 배향성: 마르코프니코프 규칙",
+          "title_en": "Orientation of Electrophilic Additions: Markovnikov's Rule",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 87
+        },
+        {
+          "section": "7.9",
+          "title_ko": "탄소양이온의 구조와 안정성",
+          "title_en": "Carbocation Structure and Stability",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "7.10",
+          "title_ko": "해먼드 가설",
+          "title_en": "The Hammond Postulate",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "7.11",
+          "title_ko": "친전자성 첨가 메커니즘의 증거: 탄소양이온 재배열",
+          "title_en": "Evidence for the Mechanism of Electrophilic Additions: Carbocation Rearrangements",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 18
+        }
+      ],
+      "visualAssetIds": [
+        "V06",
+        "V07"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 8,
+      "title_ko": "알켄: 반응과 합성",
+      "title_en": "Alkenes: Reactions and Synthesis",
+      "semester": "Orgo 1",
+      "file": "concepts/ch08.min.json",
+      "sectionCount": 13,
+      "totalLinkedQuestions": 264,
+      "sections": [
+        {
+          "section": "8.1",
+          "title_ko": "알켄의 제조: 제거 반응 미리보기",
+          "title_en": "Preparing Alkenes: A Preview of Elimination Reactions",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "8.2",
+          "title_ko": "알켄의 할로젠화: $\\text{X}_2$ 첨가",
+          "title_en": "Halogenation of Alkenes: Addition of $\\text{X}_2$",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 31
+        },
+        {
+          "section": "8.3",
+          "title_ko": "알켄으로부터 할로하이드린 생성: $\\text{HO-X}$ 첨가",
+          "title_en": "Halohydrins from Alkenes: Addition of $\\text{HO-X}$",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 29
+        },
+        {
+          "section": "8.4",
+          "title_ko": "알켄의 수화: 옥시수은화 반응",
+          "title_en": "Hydration of Alkenes: Addition of $\\text{H}_2\\text{O}$ by Oxymercuration",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 36
+        },
+        {
+          "section": "8.5",
+          "title_ko": "알켄의 수화: 수소붕소화 반응",
+          "title_en": "Hydration of Alkenes: Addition of $\\text{H}_2\\text{O}$ by Hydroboration",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 50
+        },
+        {
+          "section": "8.6",
+          "title_ko": "알켄의 환원: 수소화 반응",
+          "title_en": "Reduction of Alkenes: Hydrogenation",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 37
+        },
+        {
+          "section": "8.7",
+          "title_ko": "알켄의 산화: 에폭시화 및 하이드록실화",
+          "title_en": "Oxidation of Alkenes: Epoxidation and Hydroxylation",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 62
+        },
+        {
+          "section": "8.8",
+          "title_ko": "알켄의 산화: 카보닐 화합물로의 절단",
+          "title_en": "Oxidation of Alkenes: Cleavage to Carbonyl Compounds",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 46
+        },
+        {
+          "section": "8.9",
+          "title_ko": "알켄에 대한 카벤 첨가: 사이클로프로페인 합성",
+          "title_en": "Addition of Carbenes to Alkenes: Cyclopropane Synthesis",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "8.10",
+          "title_ko": "알켄에 대한 라디칼 첨가: 사슬 성장 고분자",
+          "title_en": "Radical Additions to Alkenes: Chain-Growth Polymers",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "8.11",
+          "title_ko": "알켄에 대한 생체 내 라디칼 첨가",
+          "title_en": "Biological Additions of Radicals to Alkenes",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "8.12",
+          "title_ko": "반응 입체화학: 비카이랄 알켄에 대한 물 첨가",
+          "title_en": "Reaction Stereochemistry: Addition of $\\text{H}_2\\text{O}$ to an Achiral Alkene",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "8.13",
+          "title_ko": "반응 입체화학: 카이랄 알켄에 대한 물 첨가",
+          "title_en": "Reaction Stereochemistry: Addition of $\\text{H}_2\\text{O}$ to a Chiral Alkene",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V07"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 9,
+      "title_ko": "알카인: 유기 합성의 입문",
+      "title_en": "Alkynes: An Introduction to Organic Synthesis",
+      "semester": "Orgo 1",
+      "file": "concepts/ch09.min.json",
+      "sectionCount": 9,
+      "totalLinkedQuestions": 318,
+      "sections": [
+        {
+          "section": "9.1",
+          "title_ko": "알카인의 명명법",
+          "title_en": "Naming Alkynes",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "9.2",
+          "title_ko": "알카인의 제조: 이할로젠화물의 제거 반응",
+          "title_en": "Preparation of Alkynes: Elimination Reactions of Dihalides",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 35
+        },
+        {
+          "section": "9.3",
+          "title_ko": "알카인의 반응: $\\text{HX}$ 및 $\\text{X}_2$ 첨가",
+          "title_en": "Reactions of Alkynes: Addition of $\\text{HX}$ and $\\text{X}_2$",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 40
+        },
+        {
+          "section": "9.4",
+          "title_ko": "알카인의 수화",
+          "title_en": "Hydration of Alkynes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 30
+        },
+        {
+          "section": "9.5",
+          "title_ko": "알카인의 환원",
+          "title_en": "Reduction of Alkynes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 28
+        },
+        {
+          "section": "9.6",
+          "title_ko": "알카인의 산화적 절단",
+          "title_en": "Oxidative Cleavage of Alkynes",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "9.7",
+          "title_ko": "알카인의 산성도: 아세틸라이드 음이온 생성",
+          "title_en": "Alkyne Acidity: Formation of Acetylide Anions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 100
+        },
+        {
+          "section": "9.8",
+          "title_ko": "아세틸라이드 음이온의 알킬화",
+          "title_en": "Alkylation of Acetylide Anions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 38
+        },
+        {
+          "section": "9.9",
+          "title_ko": "유기 합성의 입문",
+          "title_en": "An Introduction to Organic Synthesis",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 104
+        }
+      ],
+      "visualAssetIds": [
+        "V03",
+        "V07"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 10,
+      "title_ko": "유기할로젠화물",
+      "title_en": "Organohalides",
+      "semester": "Orgo 1",
+      "file": "concepts/ch10.min.json",
+      "sectionCount": 8,
+      "totalLinkedQuestions": 227,
+      "sections": [
+        {
+          "section": "10.1",
+          "title_ko": "알킬 할라이드의 명명과 구조",
+          "title_en": "Names and Structures of Alkyl Halides",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "10.2",
+          "title_ko": "알케인으로부터 알킬 할라이드 제조: 라디칼 할로젠화",
+          "title_en": "Preparing Alkyl Halides from Alkanes: Radical Halogenation",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "10.3",
+          "title_ko": "알켄으로부터 알킬 할라이드 제조: 알릴 브로민화",
+          "title_en": "Preparing Alkyl Halides from Alkenes: Allylic Bromination",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 97
+        },
+        {
+          "section": "10.4",
+          "title_ko": "알릴 라디칼의 안정성: 공명 다시 보기",
+          "title_en": "Stability of the Allyl Radical: Resonance Revisited",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "10.5",
+          "title_ko": "알코올로부터 알킬 할라이드 제조",
+          "title_en": "Preparing Alkyl Halides from Alcohols",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 60
+        },
+        {
+          "section": "10.6",
+          "title_ko": "알킬 할라이드의 반응: 그리냐르 시약",
+          "title_en": "Reactions of Alkyl Halides: Grignard Reagents",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 67
+        },
+        {
+          "section": "10.7",
+          "title_ko": "유기금속 짝지음 반응",
+          "title_en": "Organometallic Coupling Reactions",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 23
+        },
+        {
+          "section": "10.8",
+          "title_ko": "유기화학에서의 산화와 환원",
+          "title_en": "Oxidation and Reduction in Organic Chemistry",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V08"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 11,
+      "title_ko": "알킬 할라이드의 반응: 친핵성 치환과 제거",
+      "title_en": "Reactions of Alkyl Halides: Nucleophilic Substitutions and Eliminations",
+      "semester": "Orgo 1",
+      "file": "concepts/ch11.min.json",
+      "sectionCount": 12,
+      "totalLinkedQuestions": 461,
+      "sections": [
+        {
+          "section": "11.1",
+          "title_ko": "친핵성 치환 반응의 발견",
+          "title_en": "The Discovery of Nucleophilic Substitution Reactions",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "11.2",
+          "title_ko": "$\\text{S}_\\text{N}2$ 반응",
+          "title_en": "The $\\text{S}_\\text{N}2$ Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 79
+        },
+        {
+          "section": "11.3",
+          "title_ko": "$\\text{S}_\\text{N}2$ 반응의 특성",
+          "title_en": "Characteristics of the $\\text{S}_\\text{N}2$ Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 39
+        },
+        {
+          "section": "11.4",
+          "title_ko": "$\\text{S}_\\text{N}1$ 반응",
+          "title_en": "The $\\text{S}_\\text{N}1$ Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 44
+        },
+        {
+          "section": "11.5",
+          "title_ko": "$\\text{S}_\\text{N}1$ 반응의 특성",
+          "title_en": "Characteristics of the $\\text{S}_\\text{N}1$ Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "11.6",
+          "title_ko": "생체 내 치환 반응",
+          "title_en": "Biological Substitution Reactions",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "11.7",
+          "title_ko": "제거 반응: 자이체프 규칙",
+          "title_en": "Elimination Reactions: Zaitsev's Rule",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 52
+        },
+        {
+          "section": "11.8",
+          "title_ko": "E2 반응과 중수소 동위원소 효과",
+          "title_en": "The E2 Reaction and the Deuterium Isotope Effect",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 72
+        },
+        {
+          "section": "11.9",
+          "title_ko": "E2 반응과 사이클로헥세인 형태",
+          "title_en": "The E2 Reaction and Cyclohexane Conformation",
+          "difficultyRange": [
+            "core",
+            "advanced"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "11.10",
+          "title_ko": "E1 및 E1cB 반응",
+          "title_en": "The E1 and E1cB Reactions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 35
+        },
+        {
+          "section": "11.11",
+          "title_ko": "생체 내 제거 반응",
+          "title_en": "Biological Elimination Reactions",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "11.12",
+          "title_ko": "반응성 총정리: $\\text{S}_\\text{N}1$, $\\text{S}_\\text{N}2$, E1, E1cB, E2",
+          "title_en": "A Summary of Reactivity: $\\text{S}_\\text{N}1$, $\\text{S}_\\text{N}2$, E1, E1cB, and E2",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 213
+        }
+      ],
+      "visualAssetIds": [
+        "V06",
+        "V08"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 12,
+      "title_ko": "구조 결정: 질량 분석법과 적외선 분광법",
+      "title_en": "Structure Determination: Mass Spectrometry and Infrared Spectroscopy",
+      "semester": "Orgo 1",
+      "file": "concepts/ch12.min.json",
+      "sectionCount": 8,
+      "totalLinkedQuestions": 87,
+      "sections": [
+        {
+          "section": "12.1",
+          "title_ko": "저분자 질량 분석법: 자기 섹터 기기",
+          "title_en": "Mass Spectrometry of Small Molecules: Magnetic-Sector Instruments",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "12.2",
+          "title_ko": "질량 스펙트럼 해석",
+          "title_en": "Interpreting Mass Spectra",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "12.3",
+          "title_ko": "주요 작용기의 질량 분석",
+          "title_en": "Mass Spectrometry of Some Common Functional Groups",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 14
+        },
+        {
+          "section": "12.4",
+          "title_ko": "생화학에서의 질량 분석법: TOF 기기",
+          "title_en": "Mass Spectrometry in Biological Chemistry: Time-of-Flight (TOF) Instruments",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "12.5",
+          "title_ko": "분광학과 전자기 스펙트럼",
+          "title_en": "Spectroscopy and the Electromagnetic Spectrum",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "12.6",
+          "title_ko": "적외선 분광법, IR",
+          "title_en": "Infrared Spectroscopy",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "12.7",
+          "title_ko": "적외선 스펙트럼 해석",
+          "title_en": "Interpreting Infrared Spectra",
+          "difficultyRange": [
+            "foundation",
+            "core"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "12.8",
+          "title_ko": "주요 작용기의 적외선 스펙트럼",
+          "title_en": "Infrared Spectra of Some Common Functional Groups",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 28
+        }
+      ],
+      "visualAssetIds": [
+        "V09"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 13,
+      "title_ko": "구조 결정: 핵자기 공명 분광법, NMR",
+      "title_en": "Structure Determination: Nuclear Magnetic Resonance Spectroscopy",
+      "semester": "Orgo 1",
+      "file": "concepts/ch13.min.json",
+      "sectionCount": 13,
+      "totalLinkedQuestions": 175,
+      "sections": [
+        {
+          "section": "13.1",
+          "title_ko": "핵자기 공명 분광법",
+          "title_en": "Nuclear Magnetic Resonance Spectroscopy",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "13.2",
+          "title_ko": "NMR 흡수의 본질",
+          "title_en": "The Nature of NMR Absorptions",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "13.3",
+          "title_ko": "화학적 이동",
+          "title_en": "Chemical Shifts",
+          "difficultyRange": [
+            "foundation",
+            "core"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "13.4",
+          "title_ko": "$^1\\text{H}$ NMR 분광법의 화학적 이동",
+          "title_en": "Chemical Shifts in $^1\\text{H}$ NMR Spectroscopy",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 55
+        },
+        {
+          "section": "13.5",
+          "title_ko": "$^1\\text{H}$ NMR 흡수 적분: 양성자 개수 세기",
+          "title_en": "Integration of $^1\\text{H}$ NMR Absorptions: Proton Counting",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "13.6",
+          "title_ko": "$^1\\text{H}$ NMR 스펙트럼의 스핀-스핀 갈라짐",
+          "title_en": "Spin–Spin Splitting in $^1\\text{H}$ NMR Spectra",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "13.7",
+          "title_ko": "$^1\\text{H}$ NMR 분광법과 양성자 등가성",
+          "title_en": "$^1\\text{H}$ NMR Spectroscopy and Proton Equivalence",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "13.8",
+          "title_ko": "복잡한 스핀-스핀 갈라짐 패턴",
+          "title_en": "More Complex Spin–Spin Splitting Patterns",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 26
+        },
+        {
+          "section": "13.9",
+          "title_ko": "$^1\\text{H}$ NMR 분광법의 활용",
+          "title_en": "Uses of $^1\\text{H}$ NMR Spectroscopy",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 24
+        },
+        {
+          "section": "13.10",
+          "title_ko": "$^{13}\\text{C}$ NMR 분광법: 신호 평균화와 FT-NMR",
+          "title_en": "$^{13}\\text{C}$ NMR Spectroscopy: Signal Averaging and FT–NMR",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "13.11",
+          "title_ko": "$^{13}\\text{C}$ NMR 분광법의 특성",
+          "title_en": "Characteristics of $^{13}\\text{C}$ NMR Spectroscopy",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 31
+        },
+        {
+          "section": "13.12",
+          "title_ko": "DEPT $^{13}\\text{C}$ NMR 분광법",
+          "title_en": "DEPT $^{13}\\text{C}$ NMR Spectroscopy",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 26
+        },
+        {
+          "section": "13.13",
+          "title_ko": "$^{13}\\text{C}$ NMR 분광법의 활용",
+          "title_en": "Uses of $^{13}\\text{C}$ NMR Spectroscopy",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V09"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 14,
+      "title_ko": "컨쥬게이션 화합물과 자외선 분광법",
+      "title_en": "Conjugated Compounds and Ultraviolet Spectroscopy",
+      "semester": "Orgo 2",
+      "file": "concepts/ch14.min.json",
+      "sectionCount": 9,
+      "totalLinkedQuestions": 117,
+      "sections": [
+        {
+          "section": "14.1",
+          "title_ko": "컨쥬게이션 다이엔의 안정성: 분자 오비탈 이론",
+          "title_en": "Stability of Conjugated Dienes: Molecular Orbital Theory",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "14.2",
+          "title_ko": "컨쥬게이션 다이엔의 친전자성 첨가: 알릴 탄소양이온",
+          "title_en": "Electrophilic Additions to Conjugated Dienes: Allylic Carbocations",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "14.3",
+          "title_ko": "반응의 속도론적 제어 대 열역학적 제어",
+          "title_en": "Kinetic versus Thermodynamic Control of Reactions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "14.4",
+          "title_ko": "딜스-알더 고리화 첨가 반응",
+          "title_en": "The Diels–Alder Cycloaddition Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "14.5",
+          "title_ko": "딜스-알더 반응의 특성",
+          "title_en": "Characteristics of the Diels–Alder Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 44
+        },
+        {
+          "section": "14.6",
+          "title_ko": "다이엔 고분자: 천연 고무와 합성 고무",
+          "title_en": "Diene Polymers: Natural and Synthetic Rubbers",
+          "difficultyRange": [
+            "foundation",
+            "advanced"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "14.7",
+          "title_ko": "자외선 분광법, UV",
+          "title_en": "Ultraviolet Spectroscopy",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "14.8",
+          "title_ko": "자외선 스펙트럼 해석: 컨쥬게이션 효과",
+          "title_en": "Interpreting Ultraviolet Spectra: The Effect of Conjugation",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "14.9",
+          "title_ko": "컨쥬게이션, 색깔, 그리고 시각의 화학",
+          "title_en": "Conjugation, Color, and the Chemistry of Vision",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V06",
+        "V10"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 15,
+      "title_ko": "벤젠과 방향족성",
+      "title_en": "Benzene and Aromaticity",
+      "semester": "Orgo 2",
+      "file": "concepts/ch15.min.json",
+      "sectionCount": 7,
+      "totalLinkedQuestions": 112,
+      "sections": [
+        {
+          "section": "15.1",
+          "title_ko": "방향족 화합물의 명명법",
+          "title_en": "Naming Aromatic Compounds",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced"
+          ],
+          "questionCount": 14
+        },
+        {
+          "section": "15.2",
+          "title_ko": "벤젠의 구조와 안정성",
+          "title_en": "Structure and Stability of Benzene",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "15.3",
+          "title_ko": "방향족성과 휘켈 $4n + 2$ 규칙",
+          "title_en": "Aromaticity and the Hückel $4n + 2$ Rule",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "15.4",
+          "title_ko": "방향족 이온",
+          "title_en": "Aromatic Ions",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 22
+        },
+        {
+          "section": "15.5",
+          "title_ko": "방향족 헤테로고리: 피리딘과 피롤",
+          "title_en": "Aromatic Heterocycles: Pyridine and Pyrrole",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 33
+        },
+        {
+          "section": "15.6",
+          "title_ko": "다고리 방향족 화합물",
+          "title_en": "Polycyclic Aromatic Compounds",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "15.7",
+          "title_ko": "방향족 화합물의 분광학",
+          "title_en": "Spectroscopy of Aromatic Compounds",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 7
+        }
+      ],
+      "visualAssetIds": [
+        "V10"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 16,
+      "title_ko": "벤젠의 화학: 친전자성 방향족 치환",
+      "title_en": "Chemistry of Benzene: Electrophilic Aromatic Substitution",
+      "semester": "Orgo 2",
+      "file": "concepts/ch16.min.json",
+      "sectionCount": 10,
+      "totalLinkedQuestions": 117,
+      "sections": [
+        {
+          "section": "16.1",
+          "title_ko": "친전자성 방향족 치환 반응: 브로민화",
+          "title_en": "Electrophilic Aromatic Substitution Reactions: Bromination",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 14
+        },
+        {
+          "section": "16.2",
+          "title_ko": "기타 방향족 치환 반응: 염소화, 플루오린화, 아이오딘화, 나이트로화, 설폰화 등",
+          "title_en": "Other Aromatic Substitutions",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 22
+        },
+        {
+          "section": "16.3",
+          "title_ko": "방향족 고리의 알킬화와 아실화: 프리델-크래프츠 반응",
+          "title_en": "Alkylation and Acylation of Aromatic Rings: The Friedel–Crafts Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 19
+        },
+        {
+          "section": "16.4",
+          "title_ko": "친전자성 치환에서의 치환기 효과",
+          "title_en": "Substituent Effects in Electrophilic Substitutions",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "16.5",
+          "title_ko": "삼치환 벤젠: 치환기 효과의 가산성",
+          "title_en": "Trisubstituted Benzenes: Additivity of Effects",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "16.6",
+          "title_ko": "친핵성 방향족 치환 반응, $\\text{S}_\\text{N}\\text{Ar}$",
+          "title_en": "Nucleophilic Aromatic Substitution",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 18
+        },
+        {
+          "section": "16.7",
+          "title_ko": "벤자인",
+          "title_en": "Benzyne",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "16.8",
+          "title_ko": "방향족 화합물의 산화",
+          "title_en": "Oxidation of Aromatic Compounds",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "16.9",
+          "title_ko": "방향족 화합물의 환원",
+          "title_en": "Reduction of Aromatic Compounds",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 16
+        },
+        {
+          "section": "16.10",
+          "title_ko": "다치환 벤젠의 합성",
+          "title_en": "Synthesis of Polysubstituted Benzenes",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 7
+        }
+      ],
+      "visualAssetIds": [
+        "V10"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 17,
+      "title_ko": "알코올과 페놀",
+      "title_en": "Alcohols and Phenols",
+      "semester": "Orgo 2",
+      "file": "concepts/ch17.min.json",
+      "sectionCount": 11,
+      "totalLinkedQuestions": 185,
+      "sections": [
+        {
+          "section": "17.1",
+          "title_ko": "알코올과 페놀의 명명법",
+          "title_en": "Naming Alcohols and Phenols",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "17.2",
+          "title_ko": "알코올과 페놀의 성질",
+          "title_en": "Properties of Alcohols and Phenols",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "17.3",
+          "title_ko": "알코올의 제조: 복습",
+          "title_en": "Preparation of Alcohols: A Review",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "17.4",
+          "title_ko": "카보닐 화합물로부터 알코올 제조: 환원",
+          "title_en": "Alcohols from Carbonyl Compounds: Reduction",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 36
+        },
+        {
+          "section": "17.5",
+          "title_ko": "카보닐 화합물로부터 알코올 제조: 그리냐르 반응",
+          "title_en": "Alcohols from Carbonyl Compounds: Grignard Reaction",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 38
+        },
+        {
+          "section": "17.6",
+          "title_ko": "알코올의 반응",
+          "title_en": "Reactions of Alcohols",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "17.7",
+          "title_ko": "알코올의 산화",
+          "title_en": "Oxidation of Alcohols",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "17.8",
+          "title_ko": "알코올의 보호기",
+          "title_en": "Protection of Alcohols",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 18
+        },
+        {
+          "section": "17.9",
+          "title_ko": "페놀과 그 용도",
+          "title_en": "Phenols and Their Uses",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 24
+        },
+        {
+          "section": "17.10",
+          "title_ko": "페놀의 반응",
+          "title_en": "Reactions of Phenols",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "17.11",
+          "title_ko": "알코올과 페놀의 분광학",
+          "title_en": "Spectroscopy of Alcohols and Phenols",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V03",
+        "V11"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 18,
+      "title_ko": "에터와 에폭사이드; 싸이올과 설파이드",
+      "title_en": "Ethers and Epoxides; Thiols and Sulfides",
+      "semester": "Orgo 2",
+      "file": "concepts/ch18.min.json",
+      "sectionCount": 8,
+      "totalLinkedQuestions": 77,
+      "sections": [
+        {
+          "section": "18.1",
+          "title_ko": "에터의 명명과 성질",
+          "title_en": "Names and Properties of Ethers",
+          "difficultyRange": [
+            "foundation",
+            "core"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "18.2",
+          "title_ko": "에터의 제조",
+          "title_en": "Preparing Ethers",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "18.3",
+          "title_ko": "에터의 반응: 산성 절단",
+          "title_en": "Reactions of Ethers: Acidic Cleavage",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "18.4",
+          "title_ko": "고리형 에터: 에폭사이드",
+          "title_en": "Cyclic Ethers: Epoxides",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "18.5",
+          "title_ko": "에폭사이드의 반응: 고리 열림",
+          "title_en": "Reactions of Epoxides: Ring-Opening",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 26
+        },
+        {
+          "section": "18.6",
+          "title_ko": "크라운 에터",
+          "title_en": "Crown Ethers",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "18.7",
+          "title_ko": "싸이올과 설파이드",
+          "title_en": "Thiols and Sulfides",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "18.8",
+          "title_ko": "에터의 분광학",
+          "title_en": "Spectroscopy of Ethers",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V11"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 19,
+      "title_ko": "알데하이드와 케톤: 친핵성 첨가 반응",
+      "title_en": "Aldehydes and Ketones: Nucleophilic Addition Reactions",
+      "semester": "Orgo 2",
+      "file": "concepts/ch19.min.json",
+      "sectionCount": 14,
+      "totalLinkedQuestions": 251,
+      "sections": [
+        {
+          "section": "19.1",
+          "title_ko": "알데하이드와 케톤의 명명법",
+          "title_en": "Naming Aldehydes and Ketones",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "19.2",
+          "title_ko": "알데하이드와 케톤의 제조",
+          "title_en": "Preparing Aldehydes and Ketones",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "19.3",
+          "title_ko": "알데하이드와 케톤의 산화",
+          "title_en": "Oxidation of Aldehydes and Ketones",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 33
+        },
+        {
+          "section": "19.4",
+          "title_ko": "알데하이드와 케톤의 친핵성 첨가 반응",
+          "title_en": "Nucleophilic Addition Reactions of Aldehydes and Ketones",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 22
+        },
+        {
+          "section": "19.5",
+          "title_ko": "$\\text{H}_2\\text{O}$의 친핵성 첨가: 수화",
+          "title_en": "Nucleophilic Addition of $\\text{H}_2\\text{O}$: Hydration",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "19.6",
+          "title_ko": "$\\text{HCN}$의 친핵성 첨가: 사이아노하이드린 생성",
+          "title_en": "Nucleophilic Addition of $\\text{HCN}$: Cyanohydrin Formation",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 16
+        },
+        {
+          "section": "19.7",
+          "title_ko": "하이드라이드 및 그리냐르 시약의 첨가: 알코올 생성",
+          "title_en": "Nucleophilic Addition of Hydride and Grignard Reagents: Alcohol Formation",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 18
+        },
+        {
+          "section": "19.8",
+          "title_ko": "아민의 친핵성 첨가: 이민과 엔아민 생성",
+          "title_en": "Nucleophilic Addition of Amines: Imine and Enamine Formation",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 19
+        },
+        {
+          "section": "19.9",
+          "title_ko": "하이드라진의 첨가: 볼프-키슈너 반응",
+          "title_en": "Nucleophilic Addition of Hydrazine: The Wolff–Kishner Reaction",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "19.10",
+          "title_ko": "알코올의 친핵성 첨가: 아세탈 생성",
+          "title_en": "Nucleophilic Addition of Alcohols: Acetal Formation",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 43
+        },
+        {
+          "section": "19.11",
+          "title_ko": "인 일라이드의 첨가: 비티히 반응",
+          "title_en": "Nucleophilic Addition of Phosphorus Ylides: The Wittig Reaction",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 31
+        },
+        {
+          "section": "19.12",
+          "title_ko": "생체 내 환원 반응",
+          "title_en": "Biological Reductions",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "19.13",
+          "title_ko": "$\\alpha,\\beta$-불포화 알데하이드와 케톤에 대한 짝첨가",
+          "title_en": "Conjugate Nucleophilic Addition to $\\alpha,\\beta$-Unsaturated Aldehydes and Ketones",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 30
+        },
+        {
+          "section": "19.14",
+          "title_ko": "알데하이드와 케톤의 분광학",
+          "title_en": "Spectroscopy of Aldehydes and Ketones",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V12"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 20,
+      "title_ko": "카복실산과 나이트릴",
+      "title_en": "Carboxylic Acids and Nitriles",
+      "semester": "Orgo 2",
+      "file": "concepts/ch20.min.json",
+      "sectionCount": 8,
+      "totalLinkedQuestions": 121,
+      "sections": [
+        {
+          "section": "20.1",
+          "title_ko": "카복실산과 나이트릴의 명명법",
+          "title_en": "Naming Carboxylic Acids and Nitriles",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 18
+        },
+        {
+          "section": "20.2",
+          "title_ko": "카복실산의 구조와 성질",
+          "title_en": "Structure and Properties of Carboxylic Acids",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "20.3",
+          "title_ko": "생체 산과 헨더슨-하셀바흐 식",
+          "title_en": "Biological Acids and the Henderson–Hasselbalch Equation",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "20.4",
+          "title_ko": "산성도에 미치는 치환기 효과",
+          "title_en": "Substituent Effects on Acidity",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "20.5",
+          "title_ko": "카복실산의 제조",
+          "title_en": "Preparing Carboxylic Acids",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 23
+        },
+        {
+          "section": "20.6",
+          "title_ko": "카복실산의 반응 개요",
+          "title_en": "Reactions of Carboxylic Acids: An Overview",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "20.7",
+          "title_ko": "나이트릴의 화학",
+          "title_en": "Chemistry of Nitriles",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 19
+        },
+        {
+          "section": "20.8",
+          "title_ko": "카복실산과 나이트릴의 분광학",
+          "title_en": "Spectroscopy of Carboxylic Acids and Nitriles",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 7
+        }
+      ],
+      "visualAssetIds": [
+        "V03",
+        "V12"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 21,
+      "title_ko": "카복실산 유도체: 친핵성 아실 치환 반응",
+      "title_en": "Carboxylic Acid Derivatives: Nucleophilic Acyl Substitution Reactions",
+      "semester": "Orgo 2",
+      "file": "concepts/ch21.min.json",
+      "sectionCount": 10,
+      "totalLinkedQuestions": 225,
+      "sections": [
+        {
+          "section": "21.1",
+          "title_ko": "카복실산 유도체의 명명법",
+          "title_en": "Naming Carboxylic Acid Derivatives",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 17
+        },
+        {
+          "section": "21.2",
+          "title_ko": "친핵성 아실 치환 반응",
+          "title_en": "Nucleophilic Acyl Substitution Reactions",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 23
+        },
+        {
+          "section": "21.3",
+          "title_ko": "카복실산의 반응",
+          "title_en": "Reactions of Carboxylic Acids",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 28
+        },
+        {
+          "section": "21.4",
+          "title_ko": "산 할로젠화물의 화학",
+          "title_en": "Chemistry of Acid Halides",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 24
+        },
+        {
+          "section": "21.5",
+          "title_ko": "산 무수물의 화학",
+          "title_en": "Chemistry of Acid Anhydrides",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "21.6",
+          "title_ko": "에스터의 화학",
+          "title_en": "Chemistry of Esters",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 46
+        },
+        {
+          "section": "21.7",
+          "title_ko": "아마이드의 화학",
+          "title_en": "Chemistry of Amides",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 42
+        },
+        {
+          "section": "21.8",
+          "title_ko": "싸이오에스터와 아실 포스페이트: 생체 카복실산 유도체",
+          "title_en": "Chemistry of Thioesters and Acyl Phosphates: Biological Carboxylic Acid Derivatives",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 11
+        },
+        {
+          "section": "21.9",
+          "title_ko": "폴리아마이드와 폴리에스터: 단계 성장 고분자",
+          "title_en": "Polyamides and Polyesters: Step-Growth Polymers",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "21.10",
+          "title_ko": "카복실산 유도체의 분광학",
+          "title_en": "Spectroscopy of Carboxylic Acid Derivatives",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V12"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 22,
+      "title_ko": "카보닐 알파-치환 반응",
+      "title_en": "Carbonyl Alpha-Substitution Reactions",
+      "semester": "Orgo 2",
+      "file": "concepts/ch22.min.json",
+      "sectionCount": 7,
+      "totalLinkedQuestions": 114,
+      "sections": [
+        {
+          "section": "22.1",
+          "title_ko": "케토-엔올 토토머화",
+          "title_en": "Keto–Enol Tautomerism",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 20
+        },
+        {
+          "section": "22.2",
+          "title_ko": "엔올의 반응성: $\\alpha$-치환 반응",
+          "title_en": "Reactivity of Enols: $\\alpha$-Substitution Reactions",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "22.3",
+          "title_ko": "알데하이드와 케톤의 알파 할로젠화",
+          "title_en": "Alpha Halogenation of Aldehydes and Ketones",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "22.4",
+          "title_ko": "카복실산의 알파 브로민화, HVZ",
+          "title_en": "Alpha Bromination of Carboxylic Acids",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "22.5",
+          "title_ko": "알파 수소의 산성도: 엔올레이트 이온 생성",
+          "title_en": "Acidity of Alpha Hydrogen Atoms: Enolate Ion Formation",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 20
+        },
+        {
+          "section": "22.6",
+          "title_ko": "엔올레이트 이온의 반응성",
+          "title_en": "Reactivity of Enolate Ions",
+          "difficultyRange": [
+            "foundation",
+            "core"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "22.7",
+          "title_ko": "엔올레이트 이온의 알킬화",
+          "title_en": "Alkylation of Enolate Ions",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 45
+        }
+      ],
+      "visualAssetIds": [
+        "V03",
+        "V13"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 23,
+      "title_ko": "카보닐 축합 반응",
+      "title_en": "Carbonyl Condensation Reactions",
+      "semester": "Orgo 2",
+      "file": "concepts/ch23.min.json",
+      "sectionCount": 13,
+      "totalLinkedQuestions": 228,
+      "sections": [
+        {
+          "section": "23.1",
+          "title_ko": "카보닐 축합: 알돌 반응",
+          "title_en": "Carbonyl Condensations: The Aldol Reaction",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 17
+        },
+        {
+          "section": "23.2",
+          "title_ko": "카보닐 축합 대 알파 치환",
+          "title_en": "Carbonyl Condensations versus Alpha Substitutions",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "23.3",
+          "title_ko": "알돌 생성물의 탈수: 엔온 합성",
+          "title_en": "Dehydration of Aldol Products: Synthesis of Enones",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 25
+        },
+        {
+          "section": "23.4",
+          "title_ko": "합성에서의 알돌 반응 활용",
+          "title_en": "Using Aldol Reactions in Synthesis",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "23.5",
+          "title_ko": "혼합 알돌 반응",
+          "title_en": "Mixed Aldol Reactions",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "23.6",
+          "title_ko": "분자 내 알돌 반응",
+          "title_en": "Intramolecular Aldol Reactions",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "23.7",
+          "title_ko": "클라이젠 축합 반응",
+          "title_en": "The Claisen Condensation Reaction",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "23.8",
+          "title_ko": "혼합 클라이젠 축합",
+          "title_en": "Mixed Claisen Condensations",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "23.9",
+          "title_ko": "분자 내 클라이젠 축합: 디크만 고리화",
+          "title_en": "Intramolecular Claisen Condensations: The Dieckmann Cyclization",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 16
+        },
+        {
+          "section": "23.10",
+          "title_ko": "카보닐 짝첨가: 마이클 반응",
+          "title_en": "Conjugate Carbonyl Additions: The Michael Reaction",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 24
+        },
+        {
+          "section": "23.11",
+          "title_ko": "엔아민을 이용한 카보닐 축합: 스톡 엔아민 반응",
+          "title_en": "Carbonyl Condensations with Enamines: The Stork Enamine Reaction",
+          "difficultyRange": [
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 25
+        },
+        {
+          "section": "23.12",
+          "title_ko": "로빈슨 고리화 반응",
+          "title_en": "The Robinson Annulation Reaction",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "23.13",
+          "title_ko": "생체 내 카보닐 축합 반응",
+          "title_en": "Some Biological Carbonyl Condensation Reactions",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V13"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 24,
+      "title_ko": "아민과 헤테로고리 화합물",
+      "title_en": "Amines and Heterocycles",
+      "semester": "Orgo 2",
+      "file": "concepts/ch24.min.json",
+      "sectionCount": 10,
+      "totalLinkedQuestions": 126,
+      "sections": [
+        {
+          "section": "24.1",
+          "title_ko": "아민의 명명법",
+          "title_en": "Naming Amines",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "24.2",
+          "title_ko": "아민의 구조와 성질",
+          "title_en": "Structure and Properties of Amines",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "24.3",
+          "title_ko": "아민의 염기도",
+          "title_en": "Basicity of Amines",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "24.4",
+          "title_ko": "아릴아민의 염기도",
+          "title_en": "Basicity of Arylamines",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "24.5",
+          "title_ko": "생체 아민과 헨더슨-하셀바흐 식",
+          "title_en": "Biological Amines and the Henderson–Hasselbalch Equation",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "24.6",
+          "title_ko": "아민의 합성",
+          "title_en": "Synthesis of Amines",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "24.7",
+          "title_ko": "아민의 반응",
+          "title_en": "Reactions of Amines",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "24.8",
+          "title_ko": "아릴아민의 반응: 다이아조늄 염 등",
+          "title_en": "Reactions of Arylamines",
+          "difficultyRange": [
+            "foundation",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 21
+        },
+        {
+          "section": "24.9",
+          "title_ko": "헤테로고리 아민",
+          "title_en": "Heterocyclic Amines",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 27
+        },
+        {
+          "section": "24.10",
+          "title_ko": "아민의 분광학",
+          "title_en": "Spectroscopy of Amines",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V03",
+        "V14"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 25,
+      "title_ko": "생체분자: 탄수화물",
+      "title_en": "Biomolecules: Carbohydrates",
+      "semester": "Orgo 2",
+      "file": "concepts/ch25.min.json",
+      "sectionCount": 10,
+      "totalLinkedQuestions": 94,
+      "sections": [
+        {
+          "section": "25.1",
+          "title_ko": "탄수화물의 분류",
+          "title_en": "Classification of Carbohydrates",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "25.2",
+          "title_ko": "탄수화물 입체화학 표현: 피셔 투영식",
+          "title_en": "Representing Carbohydrate Stereochemistry: Fischer Projections",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "25.3",
+          "title_ko": "D,L 당",
+          "title_en": "D,L Sugars",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "25.4",
+          "title_ko": "알도스의 입체배열",
+          "title_en": "Configurations of the Aldoses",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "25.5",
+          "title_ko": "단당류의 고리 구조: 아노머",
+          "title_en": "Cyclic Structures of Monosaccharides: Anomers",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 11
+        },
+        {
+          "section": "25.6",
+          "title_ko": "단당류의 반응",
+          "title_en": "Reactions of Monosaccharides",
+          "difficultyRange": [
+            "foundation",
+            "core",
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 15
+        },
+        {
+          "section": "25.7",
+          "title_ko": "8가지 필수 단당류",
+          "title_en": "The Eight Essential Monosaccharides",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "25.8",
+          "title_ko": "이당류",
+          "title_en": "Disaccharides",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "25.9",
+          "title_ko": "다당류와 그 합성",
+          "title_en": "Polysaccharides and Their Synthesis",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "25.10",
+          "title_ko": "기타 중요 탄수화물",
+          "title_en": "Some Other Important Carbohydrates",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 8
+        }
+      ],
+      "visualAssetIds": [
+        "V05",
+        "V15"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 26,
+      "title_ko": "생체분자: 아미노산, 펩타이드, 단백질",
+      "title_en": "Biomolecules: Amino Acids, Peptides, and Proteins",
+      "semester": "Orgo 2",
+      "file": "concepts/ch26.min.json",
+      "sectionCount": 11,
+      "totalLinkedQuestions": 91,
+      "sections": [
+        {
+          "section": "26.1",
+          "title_ko": "아미노산의 구조",
+          "title_en": "Structures of Amino Acids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "26.2",
+          "title_ko": "아미노산과 헨더슨-하셀바흐 식: 등전점",
+          "title_en": "Amino Acids and the Henderson–Hasselbalch Equation: Isoelectric Points",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "26.3",
+          "title_ko": "아미노산의 합성",
+          "title_en": "Synthesis of Amino Acids",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "26.4",
+          "title_ko": "펩타이드와 단백질",
+          "title_en": "Peptides and Proteins",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "26.5",
+          "title_ko": "펩타이드의 아미노산 분석",
+          "title_en": "Amino Acid Analysis of Peptides",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 7
+        },
+        {
+          "section": "26.6",
+          "title_ko": "펩타이드 서열 결정: 에드만 분해",
+          "title_en": "Peptide Sequencing: The Edman Degradation",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 9
+        },
+        {
+          "section": "26.7",
+          "title_ko": "펩타이드 합성",
+          "title_en": "Peptide Synthesis",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "26.8",
+          "title_ko": "자동화 펩타이드 합성: 메리필드 고체상 합성법",
+          "title_en": "Automated Peptide Synthesis: The Merrifield Solid-Phase Method",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "26.9",
+          "title_ko": "단백질 구조",
+          "title_en": "Protein Structure",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "26.10",
+          "title_ko": "효소와 조효소",
+          "title_en": "Enzymes and Coenzymes",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "26.11",
+          "title_ko": "효소의 작용 원리: 시트르산 합성효소",
+          "title_en": "How Do Enzymes Work? Citrate Synthase",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 6
+        }
+      ],
+      "visualAssetIds": [
+        "V15"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 27,
+      "title_ko": "생체분자: 지질",
+      "title_en": "Biomolecules: Lipids",
+      "semester": "Orgo 2",
+      "file": "concepts/ch27.min.json",
+      "sectionCount": 7,
+      "totalLinkedQuestions": 20,
+      "sections": [
+        {
+          "section": "27.1",
+          "title_ko": "왁스, 지방, 기름",
+          "title_en": "Waxes, Fats, and Oils",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "27.2",
+          "title_ko": "비누",
+          "title_en": "Soap",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "27.3",
+          "title_ko": "인지질",
+          "title_en": "Phospholipids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "27.4",
+          "title_ko": "프로스타글란딘과 기타 에이코사노이드",
+          "title_en": "Prostaglandins and Other Eicosanoids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 2
+        },
+        {
+          "section": "27.5",
+          "title_ko": "터페노이드",
+          "title_en": "Terpenoids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "27.6",
+          "title_ko": "스테로이드",
+          "title_en": "Steroids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "27.7",
+          "title_ko": "스테로이드의 생합성",
+          "title_en": "Biosynthesis of Steroids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        }
+      ],
+      "visualAssetIds": [
+        "V15"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 28,
+      "title_ko": "생체분자: 핵산",
+      "title_en": "Biomolecules: Nucleic Acids",
+      "semester": "Orgo 2",
+      "file": "concepts/ch28.min.json",
+      "sectionCount": 8,
+      "totalLinkedQuestions": 20,
+      "sections": [
+        {
+          "section": "28.1",
+          "title_ko": "뉴클레오타이드와 핵산",
+          "title_en": "Nucleotides and Nucleic Acids",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "28.2",
+          "title_ko": "DNA의 염기쌍 결합",
+          "title_en": "Base Pairing in DNA",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "28.3",
+          "title_ko": "DNA 복제",
+          "title_en": "Replication of DNA",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 2
+        },
+        {
+          "section": "28.4",
+          "title_ko": "DNA 전사",
+          "title_en": "Transcription of DNA",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 2
+        },
+        {
+          "section": "28.5",
+          "title_ko": "RNA 번역: 단백질 생합성",
+          "title_en": "Translation of RNA: Protein Biosynthesis",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        },
+        {
+          "section": "28.6",
+          "title_ko": "DNA 염기서열 분석",
+          "title_en": "DNA Sequencing",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 2
+        },
+        {
+          "section": "28.7",
+          "title_ko": "DNA 합성",
+          "title_en": "DNA Synthesis",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 2
+        },
+        {
+          "section": "28.8",
+          "title_ko": "중합효소 연쇄 반응, PCR",
+          "title_en": "The Polymerase Chain Reaction",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 3
+        }
+      ],
+      "visualAssetIds": [
+        "V15"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 29,
+      "title_ko": "대사 경로의 유기화학",
+      "title_en": "The Organic Chemistry of Metabolic Pathways",
+      "semester": "Orgo 2",
+      "file": "concepts/ch29.min.json",
+      "sectionCount": 10,
+      "totalLinkedQuestions": 40,
+      "sections": [
+        {
+          "section": "29.1",
+          "title_ko": "대사와 생화학적 에너지 개요",
+          "title_en": "An Overview of Metabolism and Biochemical Energy",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.2",
+          "title_ko": "트라이아실글리세롤 이화작용: 글리세롤의 경로",
+          "title_en": "Catabolism of Triacylglycerols: The Fate of Glycerol",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.3",
+          "title_ko": "트라이아실글리세롤 이화작용: $\\beta$-산화",
+          "title_en": "Catabolism of Triacylglycerols: $\\beta$-Oxidation",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.4",
+          "title_ko": "지방산의 생합성",
+          "title_en": "Biosynthesis of Fatty Acids",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.5",
+          "title_ko": "탄수화물 이화작용: 해당과정",
+          "title_en": "Catabolism of Carbohydrates: Glycolysis",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.6",
+          "title_ko": "피루브산의 아세틸 CoA 전환",
+          "title_en": "Conversion of Pyruvate to Acetyl CoA",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.7",
+          "title_ko": "시트르산 회로, TCA",
+          "title_en": "The Citric Acid Cycle",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.8",
+          "title_ko": "탄수화물 생합성: 포도당 신생합성",
+          "title_en": "Carbohydrate Biosynthesis: Gluconeogenesis",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.9",
+          "title_ko": "단백질 이화작용: 탈아미노 반응",
+          "title_en": "Catabolism of Proteins: Deamination",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 4
+        },
+        {
+          "section": "29.10",
+          "title_ko": "생화학에 대한 결론",
+          "title_en": "Some Conclusions about Biological Chemistry",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 4
+        }
+      ],
+      "visualAssetIds": [
+        "V15"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 30,
+      "title_ko": "오비탈과 유기화학: 고리협동 반응",
+      "title_en": "Orbitals and Organic Chemistry: Pericyclic Reactions",
+      "semester": "Orgo 2",
+      "file": "concepts/ch30.min.json",
+      "sectionCount": 9,
+      "totalLinkedQuestions": 99,
+      "sections": [
+        {
+          "section": "30.1",
+          "title_ko": "컨쥬게이션 $\\pi$ 계의 분자 오비탈",
+          "title_en": "Molecular Orbitals of Conjugated Pi Systems",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "30.2",
+          "title_ko": "전자고리화 반응",
+          "title_en": "Electrocyclic Reactions",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "30.3",
+          "title_ko": "열적 전자고리화 반응의 입체화학",
+          "title_en": "Stereochemistry of Thermal Electrocyclic Reactions",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "30.4",
+          "title_ko": "광화학적 전자고리화 반응",
+          "title_en": "Photochemical Electrocyclic Reactions",
+          "difficultyRange": [
+            "advanced"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "30.5",
+          "title_ko": "고리화 첨가 반응",
+          "title_en": "Cycloaddition Reactions",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "30.6",
+          "title_ko": "고리화 첨가 반응의 입체화학",
+          "title_en": "Stereochemistry of Cycloadditions",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "30.7",
+          "title_ko": "시그마트로픽 재배열",
+          "title_en": "Sigmatropic Rearrangements",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 10
+        },
+        {
+          "section": "30.8",
+          "title_ko": "시그마트로픽 재배열의 예",
+          "title_en": "Some Examples of Sigmatropic Rearrangements",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 13
+        },
+        {
+          "section": "30.9",
+          "title_ko": "고리협동 반응 규칙 총정리",
+          "title_en": "A Summary of Rules for Pericyclic Reactions",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 8
+        }
+      ],
+      "visualAssetIds": [
+        "V16"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    },
+    {
+      "chapter": 31,
+      "title_ko": "합성 고분자",
+      "title_en": "Synthetic Polymers",
+      "semester": "Orgo 2",
+      "file": "concepts/ch31.min.json",
+      "sectionCount": 7,
+      "totalLinkedQuestions": 51,
+      "sections": [
+        {
+          "section": "31.1",
+          "title_ko": "사슬 성장 고분자",
+          "title_en": "Chain-Growth Polymers",
+          "difficultyRange": [
+            "foundation",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "31.2",
+          "title_ko": "중합의 입체화학: 지글러-나타 촉매",
+          "title_en": "Stereochemistry of Polymerization: Ziegler–Natta Catalysts",
+          "difficultyRange": [
+            "foundation"
+          ],
+          "questionCount": 6
+        },
+        {
+          "section": "31.3",
+          "title_ko": "공중합체",
+          "title_en": "Copolymers",
+          "difficultyRange": [
+            "core"
+          ],
+          "questionCount": 5
+        },
+        {
+          "section": "31.4",
+          "title_ko": "단계 성장 고분자",
+          "title_en": "Step-Growth Polymers",
+          "difficultyRange": [
+            "advanced",
+            "synthesis"
+          ],
+          "questionCount": 8
+        },
+        {
+          "section": "31.5",
+          "title_ko": "올레핀 복분해 중합",
+          "title_en": "Olefin Metathesis Polymerization",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 5
+        },
+        {
+          "section": "31.6",
+          "title_ko": "분자 내 올레핀 복분해",
+          "title_en": "Intramolecular Olefin Metathesis",
+          "difficultyRange": [
+            "synthesis"
+          ],
+          "questionCount": 12
+        },
+        {
+          "section": "31.7",
+          "title_ko": "고분자 구조와 물리적 성질",
+          "title_en": "Polymer Structure and Physical Properties",
+          "difficultyRange": [
+            "core",
+            "synthesis"
+          ],
+          "questionCount": 7
+        }
+      ],
+      "visualAssetIds": [
+        "V16"
+      ],
+      "faqCount": 1,
+      "edgeCaseCount": 2
+    }
+  ],
+  "masteryTarget": "Beginner (0%) -> Semi-Proficient (University Orgo 1 & 2 Problem Solving)",
+  "visualIndexFile": "visual_assets/visual_index.json",
+  "totalVisualAssets": 16,
+  "unifiedTocFile": "MASTER_TOC_WITH_PROBLEM_BANK.md"
+}
