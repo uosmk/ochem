@@ -1,0 +1,324 @@
+{
+  "schemaVersion": "1.0.0",
+  "totalVisuals": 16,
+  "chaptersCovered": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "visuals": [
+    {
+      "id": "V01",
+      "slug": "V01_hybridization_geometry",
+      "title_ko": "혼성 오비탈(sp³·sp²·sp)과 분자 기하·결합 세기",
+      "title_en": "Hybridization, Geometry & Bond Strength",
+      "chapters": [
+        0,
+        1
+      ],
+      "png": "visual_assets/V01_hybridization_geometry.png",
+      "svg": "visual_assets/V01_hybridization_geometry.svg",
+      "caption_ko": "단일·이중·삼중 결합에 따른 혼성화, 결합각, s-성격, 결합 길이 및 세기를 한눈에 비교합니다.",
+      "keyPoints": [
+        "sp³(109.5°, 25% s), sp²(120°, 33% s), sp(180°, 50% s)",
+        "s-성격이 클수록 결합이 짧고 강해짐"
+      ]
+    },
+    {
+      "id": "V02",
+      "slug": "V02_skeletal_and_arrows",
+      "title_ko": "골격 구조식 3초 해독법 & 굽은 화살표 4대 패턴",
+      "title_en": "Skeletal Structures & Curved Arrows",
+      "chapters": [
+        0,
+        1,
+        6
+      ],
+      "png": "visual_assets/V02_skeletal_and_arrows.png",
+      "svg": "visual_assets/V02_skeletal_and_arrows.svg",
+      "caption_ko": "골격 구조식에서 숨은 수소를 계산하는 공식과 유기 반응 메커니즘의 4가지 기본 굽은 화살표 패턴을 정리합니다.",
+      "keyPoints": [
+        "숨은 H = 4 − 그려진 결합 수",
+        "화살표 꼬리는 항상 전자쌍, 머리는 전자 부족 중심"
+      ]
+    },
+    {
+      "id": "V03",
+      "slug": "V03_pka_ario_ladder",
+      "title_ko": "유기화학 필수 pKa 사다리 & ARIO 산도 판단법",
+      "title_en": "pKa Ladder & ARIO Framework",
+      "chapters": [
+        2,
+        9,
+        17,
+        20,
+        22,
+        24
+      ],
+      "png": "visual_assets/V03_pka_ario_ladder.png",
+      "svg": "visual_assets/V03_pka_ario_ladder.svg",
+      "caption_ko": "시험에 반복 출제되는 10개 핵심 작용기의 pKa 사다리와 짝염기 안정성 판단 4단계(ARIO)를 시각화합니다.",
+      "keyPoints": [
+        "평형은 항상 pKa가 더 큰(약산) 쪽으로 치우침",
+        "ARIO는 항상 짝염기(A⁻) 기준으로 적용"
+      ]
+    },
+    {
+      "id": "V04",
+      "slug": "V04_newman_chair_flip",
+      "title_ko": "뉴먼 투영식 에너지 곡선 & 사이클로헥세인 의자 뒤집기",
+      "title_en": "Newman Energy & Cyclohexane Chair Flip",
+      "chapters": [
+        3,
+        4
+      ],
+      "png": "visual_assets/V04_newman_chair_flip.png",
+      "svg": "visual_assets/V04_newman_chair_flip.svg",
+      "caption_ko": "뷰테인의 회전 에너지 곡선과 사이클로헥세인의 의자 뒤집기(축↔적도, 위/아래 보존) 원리를 시각화합니다.",
+      "keyPoints": [
+        "안티(180°)가 가장 안정, 완전가리움(0°)이 가장 불안정",
+        "의자 뒤집기 시 축↔적도는 바뀌지만 위/아래는 유지"
+      ]
+    },
+    {
+      "id": "V05",
+      "slug": "V05_stereochem_decision_tree",
+      "title_ko": "이성질체 분류 의사결정 트리 & CIP R/S 판정법",
+      "title_en": "Stereochemistry Decision Tree & R/S Rules",
+      "chapters": [
+        5,
+        25
+      ],
+      "png": "visual_assets/V05_stereochem_decision_tree.png",
+      "svg": "visual_assets/V05_stereochem_decision_tree.svg",
+      "caption_ko": "구조·부분입체·거울상·메소 이성질체 판별 흐름도와 CIP R/S 배위 결정 3단계를 한 장에 담았습니다.",
+      "keyPoints": [
+        "내부 대칭면이 있으면 카이랄 중심이 있어도 비카이랄(Meso)",
+        "4번 기가 쐐기(앞)에 있으면 R/S 결과를 반전"
+      ]
+    },
+    {
+      "id": "V06",
+      "slug": "V06_energy_diagram_kinetics",
+      "title_ko": "반응 에너지 도표: 1단계 vs 2단계 & 속도론 vs 열역학",
+      "title_en": "Energy Diagrams & Kinetic vs Thermodynamic Control",
+      "chapters": [
+        6,
+        7,
+        11,
+        14
+      ],
+      "png": "visual_assets/V06_energy_diagram_kinetics.png",
+      "svg": "visual_assets/V06_energy_diagram_kinetics.svg",
+      "caption_ko": "1단계·2단계 반응의 전이상태와 중간체, 그리고 저온(속도론적) vs 고온(열역학적) 제어의 차이를 비교합니다.",
+      "keyPoints": [
+        "봉우리 수 = 단계 수, 가장 높은 봉우리 = 속도 결정 단계(RDS)",
+        "저온·비가역 = 속도론적, 고온·가역 = 열역학적"
+      ]
+    },
+    {
+      "id": "V07",
+      "slug": "V07_alkene_alkyne_roadmap",
+      "title_ko": "알켄(C=C)·알카인(C≡C) 반응 선택성 총정리 맵",
+      "title_en": "Alkene & Alkyne Selectivity Roadmap",
+      "chapters": [
+        7,
+        8,
+        9
+      ],
+      "png": "visual_assets/V07_alkene_alkyne_roadmap.png",
+      "svg": "visual_assets/V07_alkene_alkyne_roadmap.svg",
+      "caption_ko": "알켄·알카인의 핵심 7대 반응의 위치선택성, 입체선택성, 재배열 여부와 예외 조건을 한 표로 정리합니다.",
+      "keyPoints": [
+        "재배열 없는 Markovnikov = 옥시수은화, anti-Markovnikov syn = 수소붕소화",
+        "알카인 부분 환원: Lindlar(cis) vs Na/NH₃(trans)"
+      ]
+    },
+    {
+      "id": "V08",
+      "slug": "V08_sn1_sn2_e1_e2_matrix",
+      "title_ko": "SN2 · SN1 · E2 · E1 4-Way 의사결정 매트릭스",
+      "title_en": "SN2 / SN1 / E2 / E1 Decision Matrix",
+      "chapters": [
+        10,
+        11
+      ],
+      "png": "visual_assets/V08_sn1_sn2_e1_e2_matrix.png",
+      "svg": "visual_assets/V08_sn1_sn2_e1_e2_matrix.svg",
+      "caption_ko": "기질(1°/2°/3°), 친핵체/염기 세기, 입체 장애, 용매, 온도에 따른 치환·제거 반응 주경로를 한눈에 판별합니다.",
+      "keyPoints": [
+        "3차 기질에서는 SN2 불가, 1차 기질에서는 SN1/E1 불가",
+        "부피 큰 염기(t-BuOK)는 항상 호프만(덜 치환된) E2 알켄 생성"
+      ]
+    },
+    {
+      "id": "V09",
+      "slug": "V09_spectroscopy_ir_nmr_chart",
+      "title_ko": "적외선(IR) 핵심 흡수 띠 & ¹H NMR 화학적 이동(δ) 차트",
+      "title_en": "IR & ¹H NMR Chemical Shift Chart",
+      "chapters": [
+        12,
+        13
+      ],
+      "png": "visual_assets/V09_spectroscopy_ir_nmr_chart.png",
+      "svg": "visual_assets/V09_spectroscopy_ir_nmr_chart.svg",
+      "caption_ko": "IR의 주요 작용기 흡수 파수와 ¹H NMR의 0–12 ppm 화학적 이동 구간 및 대표 n+1 갈라짐 패턴을 한눈에 봅니다.",
+      "keyPoints": [
+        "IR: O–H(넓은 3300), C=O(강한 1715), C≡C/C≡N(2200)",
+        "¹H NMR: 알킬(1) < α-C=O(2) < C–O(3.5–4) < 알켄(5–6) < 방향족(7–8) < CHO(9–10)"
+      ]
+    },
+    {
+      "id": "V10",
+      "slug": "V10_aromaticity_eas_directors",
+      "title_ko": "휘켈(4n+2) 방향족성 판별 & 벤젠 EAS 지향성 차트",
+      "title_en": "Aromaticity & EAS Directing Chart",
+      "chapters": [
+        14,
+        15,
+        16
+      ],
+      "png": "visual_assets/V10_aromaticity_eas_directors.png",
+      "svg": "visual_assets/V10_aromaticity_eas_directors.svg",
+      "caption_ko": "방향족·반방향족·비방향족 판정 기준과 벤젠 친전자성 치환의 활성화/지향성 서열(할로젠 예외 포함)을 정리합니다.",
+      "keyPoints": [
+        "할로젠은 유일하게 '비활성화 + o,p-지향' 치환기",
+        "강한 비활성화기(–NO₂ 등)가 붙은 고리에서는 Friedel-Crafts 불가"
+      ]
+    },
+    {
+      "id": "V11",
+      "slug": "V11_alcohol_ether_epoxide_map",
+      "title_ko": "알코올 산화 사다리 · 보호기(TBS) · 에폭사이드 고리 열림",
+      "title_en": "Alcohol Oxidation, TBS & Epoxide Opening",
+      "chapters": [
+        17,
+        18
+      ],
+      "png": "visual_assets/V11_alcohol_ether_epoxide_map.png",
+      "svg": "visual_assets/V11_alcohol_ether_epoxide_map.svg",
+      "caption_ko": "알코올 산화 시약 선택, TBS 보호기 전략, 그리고 비대칭 에폭사이드의 산/염기 고리 열림 위치선택성을 비교합니다.",
+      "keyPoints": [
+        "PCC/DMP = 알데하이드 정지, Jones = 카복실산까지 산화",
+        "에폭사이드: 염기/강친핵체 = 덜 치환된 C, 산 촉매 = 더 치환된 C"
+      ]
+    },
+    {
+      "id": "V12",
+      "slug": "V12_carbonyl_reactivity_ladder",
+      "title_ko": "카보닐 & 카복실산 유도체 반응성 사다리",
+      "title_en": "Carbonyl Reactivity Ladder",
+      "chapters": [
+        19,
+        20,
+        21
+      ],
+      "png": "visual_assets/V12_carbonyl_reactivity_ladder.png",
+      "svg": "visual_assets/V12_carbonyl_reactivity_ladder.svg",
+      "caption_ko": "이탈기 염기도(짝산 pKa)에 따른 카복실산 유도체 반응성 서열과 상호 변환 방향을 계단식으로 정리합니다.",
+      "keyPoints": [
+        "반응성: 산 염화물 > 산 무수물 > 싸이오에스터 > 에스터 > 아마이드",
+        "R₂CuLi + 산 염화물 = 케톤 정지, RMgX = 3차 알코올"
+      ]
+    },
+    {
+      "id": "V13",
+      "slug": "V13_enolate_condensation_map",
+      "title_ko": "에놀레이트 제어 & 알돌·클라이젠·마이클·로빈슨 통합 지도",
+      "title_en": "Enolate & Condensation Map",
+      "chapters": [
+        22,
+        23
+      ],
+      "png": "visual_assets/V13_enolate_condensation_map.png",
+      "svg": "visual_assets/V13_enolate_condensation_map.svg",
+      "caption_ko": "속도론적(LDA)·열역학적(NaOEt) 에놀레이트 선택과 4대 축합 반응의 1,3 / 1,5 역합성 패턴을 정리합니다.",
+      "keyPoints": [
+        "LDA(-78°C) = 덜 치환된 에놀레이트, NaOEt = 더 치환된 에놀레이트",
+        "1,3-패턴 = 알돌/클라이젠, 1,5-패턴 = 마이클 첨가"
+      ]
+    },
+    {
+      "id": "V14",
+      "slug": "V14_amine_diazonium_map",
+      "title_ko": "아민 염기도 · 깔끔한 합성법 · 아릴 다이아조늄염 7대 치환",
+      "title_en": "Amine Basicity & Diazonium Map",
+      "chapters": [
+        24
+      ],
+      "png": "visual_assets/V14_amine_diazonium_map.png",
+      "svg": "visual_assets/V14_amine_diazonium_map.svg",
+      "caption_ko": "아민의 염기도 서열, 과알킬화를 피하는 선택적 합성법, 그리고 아릴 다이아조늄염의 7가지 치환 경로를 시각화합니다.",
+      "keyPoints": [
+        "염기도: 지방족 아민 > 피리딘 > 아닐린 >> 피롤 ≈ 아마이드",
+        "Ar–N₂⁺ + H₃PO₂로 지향용 아미노기를 깔끔히 제거(Ar–H) 가능"
+      ]
+    },
+    {
+      "id": "V15",
+      "slug": "V15_biomolecules_metabolism_map",
+      "title_ko": "생체분자 4대 계열 & 대사 경로의 유기화학 연결 지도",
+      "title_en": "Biomolecules & Metabolism Organic Map",
+      "chapters": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "png": "visual_assets/V15_biomolecules_metabolism_map.png",
+      "svg": "visual_assets/V15_biomolecules_metabolism_map.svg",
+      "caption_ko": "탄수화물·아미노산·지질·핵산의 핵심 구조 원리와 대사 경로(알돌·클라이젠·하이드라이드 전달)의 유기화학적 연결을 정리합니다.",
+      "keyPoints": [
+        "해당과정 절단 = 역-알돌, 지방산 β-산화 = 역-클라이젠",
+        "아미노산 전하 상태는 pH vs pI 비교로 즉시 결정"
+      ]
+    },
+    {
+      "id": "V16",
+      "slug": "V16_pericyclic_polymer_chart",
+      "title_ko": "Woodward-Hoffmann 고리협동 규칙 & 합성 고분자 비교",
+      "title_en": "Pericyclic Rules & Synthetic Polymers",
+      "chapters": [
+        30,
+        31
+      ],
+      "png": "visual_assets/V16_pericyclic_polymer_chart.png",
+      "svg": "visual_assets/V16_pericyclic_polymer_chart.svg",
+      "caption_ko": "Woodward-Hoffmann FMO 대칭성 표(열/광, 4n/4n+2)와 연쇄·단계 중합 및 고분자 물성 차이를 한눈에 정리합니다.",
+      "keyPoints": [
+        "[4+2]는 열 허용, [2+2]는 광(hν) 허용",
+        "양이온 중합 = EDG 단량체, 음이온 중합 = EWG 단량체"
+      ]
+    }
+  ]
+}
