@@ -1,0 +1,150 @@
+## 40
+= COOH의 이름과 성격 | Carboxylic acids | after:0
+- 옛 이름 다섯 :: 개미, 식초처럼 나온 곳에서 온 옛 이름이 아직도 널리 쓰여요. formic은 개미, acetic은 식초, butyric은 버터에서 왔어요. COOH가 둘인 것은 oxalic, malonic, succinic, glutaric, adipic 차례로 탄소 2, 3, 4, 5, 6개예요.
+t 탄소 수|COOH 하나|COOH 둘 // 1|formic acid| // 2|acetic acid|oxalic acid // 3|propionic acid|malonic acid // 4|butyric acid|succinic acid // 6|caproic acid|adipic acid
+- 둘씩 붙어 다녀요 :: COOH는 C=O로 받고 O–H로 내밀 수 있어서 둘이 마주 보고 hydrogen bond를 두 개나 만들어요. 이 짝을 *dimer*라고 해요. 그래서 비슷한 크기의 alcohol보다도 끓는점이 높아요. IR에서 O–H가 2500까지 넓게 퍼지는 것도 이 때문이에요.
+Q COOH가 IR에서 아주 넓은 O–H를 보이는 까닭은? ; dimer의 hydrogen bond ; 분자가 작아서 ; 탄소가 많아서
+! 옛 이름과 COOH가 둘인 다섯을 외워요. COOH는 둘씩 짝을 지어 끓는점이 높아요.
+W carboxyl group|COOH|carbonyl과 hydroxyl을 합친 이름이에요.|~CC(=O)O
+W dicarboxylic acid|COOH가 둘인 산|oxalic, malonic, succinic이 여기에 들어가요.|~OC(=O)CC(=O)O
+= 산의 세기를 가지로 조절 | Tuning acidity | after:2
+- 당기면 세지고 주면 약해져요 :: COO⁻의 −를 가지가 당겨 주면 편해져서 센 산이 돼요. 가까울수록, 많을수록 세요. 2-chlorobutanoic acid는 2.9, 3-chloro는 4.0, 4-chloro는 4.5예요. 한 칸 멀어질 때마다 힘이 뚝 떨어져요.
+f @bar:2-chloro,2.86;3-chloro,4.05;4-chloro,4.52;butanoic,4.82|::pKa, 작을수록 센 산
+- benzoic acid에서도 :: para에 NO2처럼 당기는 것이 있으면 더 센 산(3.4), OCH3처럼 주는 것이 있으면 약한 산(4.5)이에요. 36번에서 배운 활성화와 정반대로 기억하면 돼요. 고리를 느리게 하는 가지가 산을 세게 해요.
+t para의 가지|pKa // NO2|3.41 // Cl|3.96 // H|4.19 // CH3|4.34 // OCH3|4.46
+Q 가장 센 산은? ; p-nitrobenzoic acid ; benzoic acid ; p-methoxybenzoic acid
+! 전자를 당기는 가지는 산을 세게, 주는 가지는 약하게 해요. 가까울수록 효과가 커요.
+= 산으로 가는 세 길 | Routes to acids | after:3
+- 탄소 수로 고르세요 :: 탄소 수가 그대로면 산화, 하나 늘리려면 두 길이 있어요. halide를 NaCN으로 바꾸고 물로 쪼개거나, Grignard에 CO2를 붙여요. 2차와 3차 halide는 CN⁻이 E2를 일으키니 Grignard를 쓰세요.
+t 길|탄소 수|되는 재료 // 1차 alcohol 산화|그대로|1차 alcohol // NaCN 다음 H3O⁺|1개 늘어남|1차 halide // Mg 다음 CO2|1개 늘어남|거의 모든 halide, OH 없는 것
+X CCCBr ; NaCN; H3O⁺, 가열 ; CCCC(=O)O && Brc1ccccc1 ; Mg; CO2; H3O⁺ ; O=C(O)c1ccccc1
+- nitrile은 산의 사촌 :: C≡N은 C=O처럼 친핵체를 받아요. 물이 붙으면 amide를 거쳐 acid, LiAlH4면 1차 amine, RMgBr이면 ketone이 돼요. 세 줄 가운데 몇 번 붙는지로 이해하면 돼요.
+t 시약|nitrile에서 // H3O⁺, 가열|carboxylic acid // LiAlH4|1차 amine // RMgBr 다음 H3O⁺|ketone
+Q bromobenzene에서 benzoic acid를 얻으려면? ; Mg, CO2, H3O⁺ ; NaCN, H3O⁺ ; KMnO4
+! 탄소를 하나 늘리는 길은 NaCN과 CO2예요. aryl halide는 SN2가 안 되니 Grignard와 CO2를 써요.
+W carboxylation|CO2를 붙여 COOH를 만드는 일|Grignard에 CO2를 쓰면 돼요.|O=C(O)c1ccccc1
+## 41
+= 붙고 떠나는 반응 | Acyl substitution | after:1
+- 네모난 중간체를 거쳐요 :: 친핵체가 C=O에 붙어 O⁻가 있는 *tetrahedral intermediate*가 되고, O⁻가 다시 C=O로 돌아오면서 이탈기를 밀어내요. 결과만 보면 바꿔 끼우기지만 SN2와는 달라요. 두 걸음이고 뒤쪽 공격이 아니에요.
+F 친핵체가 C=O 탄소에 붙어요 > O⁻를 가진 중간체가 돼요 > O⁻가 내려와 C=O가 되살아나요 > 이탈기가 떠나요
+- 계단을 내려가는 것은 쉬워요 :: 이탈기가 잘 떠날수록 활발해요. acid chloride, anhydride, thioester, ester, amide 차례로 얌전해져요. 위에서 아래로는 쉽게 바꿀 수 있고, 거꾸로는 안 돼요. 올라가려면 acid로 갔다가 SOCl2로 맨 위에 다시 올라가야 해요.
+t 차례|구조|이탈기 // 1. acid chloride|[~CC(=O)Cl]|Cl⁻ // 2. anhydride|[~CC(=O)OC(C)=O]|RCO2⁻ // 3. ester|[~CC(=O)OC]|RO⁻ // 4. amide|[~CC(N)=O]|NH2⁻
+Q ester를 바로 만들 수 없는 재료는? ; amide ; acid chloride ; anhydride
+! 붙고 떠나는 두 걸음이에요. acid chloride, anhydride, ester, amide 차례로 얌전해지고, 내려가는 쪽만 쉬워요.
+W acylation|acyl group을 붙이는 일|acid chloride나 anhydride로 해요.|~CC(=O)NC
+W carboxylic acid derivative|carboxylic acid의 식구|OH 자리에 다른 것이 온 것들이에요.|~CC(=O)OC
+= acid chloride가 허브예요 | Acid chlorides as a hub | after:4
+- SOCl2 하나면 어디든 :: acid에 SOCl2를 쓰면 acid chloride가 돼요. 여기서 무엇을 넣느냐로 원하는 식구로 갈 수 있어요. HCl이 나오니 pyridine이나 NaOH 같은 염기를 함께 넣어요.
+t 넣는 것|생기는 것 // H2O|carboxylic acid // ROH|ester // NH3, RNH2|amide // RCO2⁻|anhydride // LiAlH4|1차 alcohol // R2CuLi|ketone // RMgBr 2당량|3차 alcohol
+X CC(=O)O ; SOCl2 ; CC(=O)Cl && CC(=O)Cl ; CH3CH2OH, pyridine ; CCOC(C)=O
+- Fischer: 산과 alcohol로 바로 :: acid와 alcohol에 센 산을 조금 넣고 끓이면 ester가 돼요. 평형이라 alcohol을 넘치게 넣거나 물을 빼 줘야 해요. ester의 O–R 산소는 alcohol에서 온 거예요. 산소에 표시를 해서 확인한 유명한 실험이 있어요.
+Q acid chloride에 NH3를 넣으면? ; amide ; amine ; nitrile
+! acid를 SOCl2로 acid chloride로 바꾸면 ester, amide, ketone 어디든 갈 수 있어요.
+## 42
+= ester를 바꾸는 표 | Reactions of esters | after:1
+- 네 가지만 기억해요 :: ester는 적당히 얌전해서 다루기 좋아요. 물로 쪼개고, 줄이고, Grignard를 붙이고, amine으로 바꿔요.
+t 시약|생기는 것|기억할 점 // NaOH, H2O 다음 H3O⁺|acid + alcohol|saponification, 되돌아가지 않음 // H3O⁺, H2O|acid + alcohol|Fischer의 거꾸로, 평형 // LiAlH4|1차 alcohol + alcohol|둘로 나뉨 // DIBAH, −78 °C|aldehyde + alcohol|중간에 멈춤 // RMgBr 2당량|3차 alcohol|같은 R이 둘
+- 비누가 만들어지는 반응 :: 기름은 glycerol에 긴 acid 셋이 붙은 ester예요. NaOH로 쪼개면 긴 CO2⁻가 나오는데 이것이 비누예요. 그래서 염기로 ester를 쪼개는 일을 *saponification*(비누화)이라고 해요. 마지막에 생긴 산이 바로 H⁺를 빼앗겨 되돌아가지 못해요.
+Q ester에 CH3MgBr을 넘치게 쓰면? ; 3차 alcohol ; ketone ; aldehyde
+! 염기로 쪼개면 되돌아가지 않아요. LiAlH4는 alcohol, DIBAH는 aldehyde, RMgBr 둘은 3차 alcohol이에요.
+W glycerol|OH가 셋인 alcohol|기름의 뼈대예요.|~OCC(O)CO
+W triacylglycerol|glycerol에 acid 셋이 붙은 ester|기름과 지방이에요.|
+= amide와 고분자 | Amides and polymers | after:3
+- 단백질을 잇는 끈 :: amide는 질소의 전자쌍이 C=O로 퍼져 있어 가장 얌전해요. 쪼개려면 센 산이나 염기에 오래 끓여야 해요. 그래서 단백질이 몸속에서 쉽게 풀리지 않아요. LiAlH4를 쓰면 C=O가 통째로 CH2가 되어 amine이 돼요. ester와 다르니 조심하세요.
+X CC(=O)NC ; LiAlH4 ; CCNC ; C=O가 CH2로
+- 양쪽에 손이 있으면 길어져요 :: 양 끝에 COOH가 있는 것과 양 끝에 NH2가 있는 것을 섞으면 끝없이 이어져 *nylon*이 돼요. OH가 둘인 것과 섞으면 *polyester*예요. 이음매마다 작은 분자가 빠져요. 이런 고분자를 *step-growth polymer*라고 해요.
+t 고분자|재료|이음매 // nylon 66|adipic acid + hexamethylenediamine|amide // polyester(PET)|terephthalic acid + ethylene glycol|ester // polycarbonate|phosgene 대용품 + bisphenol A|carbonate
+Q amide에 LiAlH4를 쓰면? ; amine ; alcohol ; aldehyde
+! amide는 가장 얌전하고, LiAlH4로 줄이면 amine이 돼요. 손이 양쪽에 있는 둘을 섞으면 nylon과 polyester가 돼요.
+W hexamethylenediamine|NH2가 양 끝에 있는 탄소 6개 사슬|nylon 66의 재료예요.|~NCCCCCCN
+W terephthalic acid|para에 COOH가 둘인 benzene|PET의 재료예요.|O=C(O)c1ccc(C(=O)O)cc1
+## 43
+= C=O 옆자리가 특별해요 | The alpha position | after:-1
+- alpha, beta 이름 붙이기 :: C=O 바로 옆 탄소가 *alpha*, 그다음이 *beta*, 그다음이 *gamma*예요. alpha 탄소에 붙은 H를 alpha hydrogen이라고 해요. 반응하는 것은 이 H예요. CHO의 H는 alpha H가 아니니 조심하세요.
+f ~CCCC=O!!2=alpha;1=beta;0=gamma::butanal
+- 왜 이 H만 떨어질까 :: H⁺가 떠난 뒤의 −가 C=O로 퍼질 수 있기 때문이에요. 산소가 −를 나눠 져 줘서 훨씬 편해요. 보통 C–H가 50인데 ketone 옆은 19예요. C=O 둘 사이에 끼면 9까지 내려가요.
+t 자리|pKa // 보통 alkane|50 // ester의 alpha|25 // ketone의 alpha|19 // C=O 둘 사이(ester)|13 // C=O 둘 사이(ketone)|9
+Q alpha H가 없는 것은? ; benzaldehyde ; acetone ; butanal
+! C=O 바로 옆이 alpha예요. 그 H는 −가 산소로 퍼져서 pKa 19쯤으로 잘 떨어져요.
+W 1,3-dicarbonyl|C=O 둘 사이에 탄소가 하나 낀 것|가운데 H가 아주 잘 떨어져요.|~CC(=O)CC(C)=O
+W acetylacetone|2,4-pentanedione|C=O 둘 사이의 H가 pKa 9예요.|~CC(=O)CC(C)=O
+= enol과 enolate 구별하기 | Enol versus enolate | after:2
+- 둘은 다른 물질이에요 :: enol은 OH가 달린 중성이고 산 조건에서 생겨요. enolate는 O⁻가 달린 음이온이고 염기 조건에서 생겨요. 둘 다 친핵체지만 enolate가 훨씬 세요.
+t 견줄 점|enol|enolate // 전하|중성|− // 조건|산|염기 // 세기|약한 친핵체|센 친핵체 // 구조|[~CC(O)=C]|[C=C(C)[O-]]
+- 산이면 한 번, 염기면 여러 번 :: 산에서 Br을 붙이면 하나에서 멈춰요. 붙은 Br이 전자를 당겨 다음 enol이 잘 안 생기기 때문이에요. 염기에서는 거꾸로 Br이 붙을수록 H가 더 산성이 되어 다 붙을 때까지 가요. 그 끝이 haloform 반응이에요.
+Q 산 조건에서 ketone에 Br2를 넣으면 alpha에 Br이? ; 하나 붙고 멈춤 ; 셋 붙음 ; 안 붙음
+! enol은 산에서, enolate는 염기에서 생겨요. 산이면 halogen이 하나, 염기면 끝까지 붙어요.
+W kinetic enolate|빨리 생기는 enolate|덜 막힌 쪽 H를 떼어요. LDA와 −78 °C를 써요.|
+W thermodynamic enolate|더 편한 enolate|이중결합에 탄소가 더 많이 붙은 쪽이에요.|
+= 탄소를 붙이는 세 가지 방법 | Alkylating enolates | after:4
+- LDA로 한 번에 :: *LDA*는 덩치 크고 아주 센 염기라 H만 떼고 C=O를 공격하지 않아요. 모두 enolate로 바꾼 다음 1차 halide를 넣으면 SN2로 이어져요. 2차와 3차 halide는 E2가 나요.
+X CC(=O)c1ccccc1 ; LDA; CH3CH2Br ; CCCC(=O)c1ccccc1
+- malonic ester 길 :: diethyl malonate는 C=O 둘 사이의 H라 보통 염기로도 떼져요. R을 붙인 뒤 산과 열로 ester를 쪼개면 CO2 하나가 날아가요. 결국 halide가 "CH2COOH가 붙은 산"이 돼요. 탄소 2개를 늘리는 길이에요.
+F NaOEt로 가운데 H를 떼요 > RBr을 붙여요 > H3O⁺와 열로 쪼개요 > CO2가 빠지고 RCH2COOH가 돼요
+- acetoacetic ester 길 :: 한쪽이 ketone인 ethyl acetoacetate로 똑같이 하면 산 대신 methyl ketone이 나와요. halide가 "CH2COCH3가 붙은 ketone"이 돼요.
+t 재료|되는 것 // malonic ester + RBr|RCH2COOH // acetoacetic ester + RBr|RCH2COCH3
+Q hexanoic acid를 malonic ester로 만들려면 어떤 halide가 필요할까요? ; 1-bromobutane ; 1-bromohexane ; 1-bromopropane
+! LDA는 바로 붙이고, malonic ester는 RCH2COOH를, acetoacetic ester는 RCH2COCH3를 만들어요.
+## 44
+= aldol 풀이 시범 | Solving aldol problems | after:1
+- 한쪽은 주고 한쪽은 받아요 :: 같은 C=O 화합물 둘 가운데 하나는 enolate가 되어 친핵체가 되고, 다른 하나는 C=O로 받아요. 이어지는 자리는 한쪽의 alpha 탄소와 다른 쪽의 C=O 탄소예요. 그래서 beta 자리에 OH가 생겨요.
+F 둘 중 하나의 alpha 탄소를 찾아요 > 다른 하나의 C=O 탄소에 잇는 선을 그어요 > C=O였던 산소를 OH로 바꿔요 > 가열했으면 물을 빼 C=C로 만들어요
+X CC=O+CC=O ; NaOH ; CC(O)CC=O ; 3-hydroxybutanal && CC(O)CC=O ; 가열 ; CC=CC=O ; 물이 빠짐
+- 거꾸로 자르기 :: enone이나 beta-hydroxy C=O가 목표면 alpha와 beta 사이를 자르세요. beta 탄소에 =O를, alpha 탄소에 H를 달면 재료 둘이 나와요. C=C를 자르고 beta 쪽에 산소를 붙인다고 외워도 돼요.
+f ~CCC=C(C)C=O!!2=beta;3=alpha::여기 사이를 잘라요
+Q CH3CH=CHCHO를 만드는 재료는? ; ethanal 둘 ; propanal 둘 ; ethanal과 methanal
+! alpha 탄소와 다른 쪽 C=O 탄소를 이어요. 가열하면 물이 빠져 enone이 돼요.
+W aldol addition|둘이 붙는 데까지의 aldol|beta-hydroxy C=O가 나와요.|~CC(O)CC=O
+W aldol condensation|물까지 빠진 aldol|enone이나 enal이 나와요.|~CC=CC=O
+= 섞어 쓰는 aldol | Mixed aldol | after:4
+- 아무거나 섞으면 네 가지 :: alpha H가 있는 둘을 섞으면 주고받는 짝이 네 가지라 엉망이 돼요. 한쪽에 alpha H가 없으면 받기만 하니 깔끔해져요. benzaldehyde와 formaldehyde가 그런 짝이에요. 또는 LDA로 한쪽을 먼저 모두 enolate로 만들어도 돼요.
+X O=Cc1ccccc1+CC(C)=O ; NaOH ; CC(=O)C=Cc1ccccc1 ; 물이 빠짐
+- 안에서 만나면 고리 :: 한 분자에 C=O가 둘이면 안에서 이어져 고리가 돼요. 5각과 6각이 되는 길만 일어나요. 1,4로 떨어진 C=O 둘은 5각 enone, 1,5로 떨어진 둘은 6각 enone이 돼요.
+t C=O 둘의 거리|생기는 고리 // 1,4|5각, cyclopentenone // 1,5|6각, cyclohexenone
+Q hexane-2,5-dione을 염기로 처리하면? ; 5각 enone ; 6각 enone ; 3각 고리
+! 한쪽에 alpha H가 없으면 깔끔해요. 분자 안에서는 5각과 6각 고리가 생겨요.
+W mixed aldol|서로 다른 둘의 aldol|한쪽에 alpha H가 없을 때 잘 돼요.|
+W enal|C=C와 C=O가 이어진 aldehyde|aldol에서 물이 빠지면 생겨요.|~CC=CC=O
+## 45
+= aldol과 Claisen 견주기 | Aldol versus Claisen | after:1
+- ester면 하나가 떠나요 :: aldehyde와 ketone은 떠날 것이 없어 OH가 남아요(aldol). ester는 OR이 떠날 수 있어 C=O가 되살아나요. 그래서 *beta-keto ester*가 나와요. 이것이 *Claisen condensation*이에요.
+t 견줄 점|aldol|Claisen // 재료|aldehyde, ketone|ester // 떠나는 것|없음|RO⁻ // 생성물|beta-hydroxy C=O, enone|beta-keto ester // 염기|조금|ester와 같은 RO⁻로 1당량
+X CC(=O)OCC+CC(=O)OCC ; NaOEt; H3O⁺ ; CC(=O)CC(=O)OCC ; ethyl acetoacetate
+- 염기를 1당량 넣는 까닭 :: 마지막에 C=O 둘 사이의 H가 떼여 아주 편한 음이온이 돼요. 이 걸음이 전체를 끌고 가요. 그래서 염기가 촉매량이 아니라 1당량 필요하고, 출발 ester에 alpha H가 둘 이상 있어야 해요.
+- 염기의 OR을 맞추는 까닭 :: ethyl ester면 NaOEt, methyl ester면 NaOMe를 써요. 다른 것을 쓰면 OR이 서로 바뀌어 섞여요. NaOH를 쓰면 ester가 그냥 쪼개져요.
+Q ethyl acetate의 Claisen에 쓸 염기는? ; NaOCH2CH3 ; NaOH ; NaOCH3
+! ester끼리는 OR이 떠나 beta-keto ester가 돼요. 염기는 ester와 같은 RO⁻를 1당량 써요.
+= Michael과 Robinson | Michael and Robinson | after:3
+- 두 칸 건너에 붙어요 :: enone에는 공격받는 자리가 둘이에요. C=O 탄소에 바로 붙으면 1,2, 끝의 beta 탄소에 붙으면 1,4예요. 안정한 enolate나 R2CuLi, amine은 1,4로 가요. enolate가 1,4로 붙는 것을 *Michael reaction*이라고 해요. 생성물은 C=O 둘이 1,5로 떨어진 *1,5-dicarbonyl*이에요.
+t 친핵체|붙는 곳 // RMgBr, RLi, LiAlH4|1,2, C=O 탄소 // R2CuLi|1,4, beta 탄소 // 안정한 enolate|1,4, beta 탄소 // amine, CN⁻, RSH|1,4, beta 탄소
+- 이어서 고리까지: Robinson :: Michael로 1,5-dicarbonyl을 만들면 바로 안에서 aldol이 일어나 6각 enone이 생겨요. 두 반응을 잇달아 하는 이것이 *Robinson annulation*이에요. annulation은 고리를 만든다는 뜻이에요. 스테로이드를 만드는 데 써요.
+F enolate가 enone의 beta 탄소에 붙어요 > 1,5로 떨어진 C=O 둘이 생겨요 > 안에서 aldol이 일어나요 > 물이 빠져 cyclohexenone이 돼요
+Q (CH3)2CuLi는 enone의 어디에 붙을까요? ; beta 탄소 ; C=O 탄소 ; alpha 탄소
+! 안정한 enolate와 R2CuLi는 beta 탄소에 붙어요. Michael 다음 aldol이 이어지면 6각 enone이 생겨요.
+W Michael acceptor|1,4로 받는 쪽|enone처럼 C=C와 C=O가 이어진 것이에요.|~C=CC(C)=O
+W Michael donor|1,4로 주는 쪽|C=O 둘 사이의 H가 떼인 안정한 enolate예요.|~CC(=O)CC(C)=O
+W methyl vinyl ketone|가장 흔한 Michael acceptor|MVK라고 줄여 적어요. Robinson에 써요.|~C=CC(C)=O
+## 46
+= amine의 염기 세기 | Basicity of amines | after:1
+- 전자쌍을 내줄 여유가 있나 :: amine이 염기인 것은 질소의 lone pair 덕분이에요. 이 전자쌍이 놀고 있으면 센 염기, 다른 데서 일하고 있으면 약한 염기예요. 짝산의 pKa가 클수록 센 염기예요.
+t amine|구조|짝산의 pKa|까닭 // ethylamine|[~CCN]|10.8|놀고 있음 // ammonia|[N]|9.3|놀고 있음 // pyridine|[c1ccncc1]|5.3|sp2라 꽉 붙잡힘 // aniline|[Nc1ccccc1]|4.6|고리로 퍼짐 // pyrrole|[c1cc[nH]c1]|0.4|방향족에 쓰임
+- amide는 염기가 아니에요 :: C=O 옆의 질소는 전자쌍이 C=O로 퍼져 바빠요. H⁺를 받으면 질소가 아니라 산소가 받아요. 이름이 비슷한 amine과 amide를 여기서 꼭 가르세요.
+Q 가장 센 염기는? ; ethylamine ; aniline ; pyridine
+! lone pair가 놀고 있으면 센 염기, 고리나 C=O로 퍼져 있으면 약한 염기예요.
+W pyridinium|H⁺를 받은 pyridine|pKa 5.3이에요.|c1cc[nH+]cc1
+W trimethylamine|탄소 셋이 붙은 3차 amine|생선 비린내의 정체예요.|~CN(C)C
+= 1차 amine만 깔끔하게 | Making primary amines | after:2
+- 바로 붙이면 멈추지 않아요 :: NH3에 RBr을 넣으면 1차 amine이 나오는데, 이것이 NH3보다 센 친핵체라 또 붙어요. 2차, 3차, 4차까지 섞여요. 그래서 한 번만 붙는 길을 써요.
+t 길|시약|탄소 수 // azide|NaN3, 다음 LiAlH4|그대로 // *Gabriel*|phthalimide, KOH, RX, NaOH|그대로 // nitrile|NaCN, 다음 LiAlH4|1개 늘어남 // *Hofmann* 자리옮김|amide에 Br2, NaOH|1개 줄어듦 // *reductive amination*|C=O + amine + NaBH4|그대로
+X CCCBr ; NaN3; LiAlH4 ; CCCN && CCCBr ; NaCN; LiAlH4 ; CCCCN ; 탄소 하나 늘어남 && CCCC(N)=O ; Br2, NaOH ; CCCN ; CO2가 빠짐
+Q 탄소가 하나 줄어든 amine을 얻으려면? ; amide에 Br2, NaOH ; NaCN 다음 LiAlH4 ; NaN3 다음 LiAlH4
+! azide와 Gabriel은 탄소 수 그대로, nitrile은 하나 늘고, Hofmann 자리옮김은 하나 줄어요.
+= diazonium: 만능 열쇠 | Diazonium salts | after:4
+- N2가 떠나고 싶어 해요 :: aniline을 차가운 HNO2(NaNO2와 HCl)로 처리하면 *diazonium salt*, ArN2⁺가 돼요. 아주 편한 N2 기체로 떠나려고 해서 거의 무엇으로든 바꿀 수 있어요. 0–5 °C에서 다뤄요.
+t 넣는 것|N2⁺ 자리에 오는 것 // CuCl, CuBr|Cl, Br // CuCN|CN // KI|I // Cu2O, 물|OH // H3PO2|H, 없던 것처럼 // phenol, aniline|N=N, azo 염료
+- H로 바꾸는 요령 :: NH2로 자리를 정한 다음 H3PO2로 지워 버릴 수 있어요. 1,3,5-tribromobenzene처럼 보통으로는 못 만드는 자리를 만들 때 써요. aniline에 Br 셋을 붙이고 NH2를 지우면 돼요.
+F HNO3, H2SO4로 NO2를 붙여요 > Fe, HCl로 NH2로 줄여요 > NaNO2, HCl로 diazonium을 만들어요 > 원하는 것으로 바꿔요
+Q ArN2⁺에 CuCN을 넣으면? ; ArCN ; ArNH2 ; ArOH
+! NO2, NH2, N2⁺ 차례로 바꾸면 Cl, Br, CN, I, OH, H 무엇이든 놓을 수 있어요.
+W HNO2|nitrous acid|NaNO2와 HCl로 그 자리에서 만들어요. aniline을 diazonium으로 바꿔요.|
+W H3PO2|diazonium을 H로 바꾸는 시약|자리만 정하고 지울 때 써요.|

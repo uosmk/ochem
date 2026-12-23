@@ -2,22 +2,24 @@
 // 문제 은행: Claude를 부르지 않고 내는 문제. ① 앱이 분자를 계산해 만드는 문제(정답도 계산) ② 미리 써 둔 개념 문제
 // ───────── 분자 계산 ─────────
 const VAL={C:4,N:3,O:2,Br:1,Cl:1,F:1};
+// 전하가 있을 때 맺을 수 있는 결합 수
+const VALQ=(e,c)=>!c?VAL[e]:e==='C'?3:c>0?VAL[e]+1:VAL[e]-1;
 function chem(s){ // 방향족·전하 없는 SMILES → 원자, 결합, 수소
   const A=[],st=[],ring={};let prev=-1,ord=1,end=0;
-  for(const m of s.matchAll(/Br|Cl|[CNOF]|[=#()]|\d/g)){const t=m[0];
+  for(const m of s.matchAll(/\[(?:Br|Cl|[CNOF])H?\d?[+-]?\]|Br|Cl|[CNOF]|[=#()]|\d/g)){const t=m[0];
     if(t==='=')ord=2;else if(t==='#')ord=3;else if(t==='(')st.push(prev);else if(t===')')prev=st.pop();
-    else if(/\d/.test(t)){if(ring[t]!=null){const o=ring[t];A[o].b.push([prev,ord]);A[prev].b.push([o,ord]);delete ring[t];ord=1}else ring[t]=prev;A[prev].end=m.index+1}
-    else{A.push({e:t,b:[],end:m.index+t.length});const i=A.length-1;if(prev>=0){A[i].b.push([prev,ord]);A[prev].b.push([i,ord])}prev=i;ord=1}}
+    else if(/^\d$/.test(t)){if(ring[t]!=null){const o=ring[t];A[o].b.push([prev,ord]);A[prev].b.push([o,ord]);delete ring[t];ord=1}else ring[t]=prev;A[prev].end=m.index+1}
+    else{A.push({e:t[0]==='['?t.match(/Br|Cl|[CNOF]/)[0]:t,q:/\+\]/.test(t)?1:/-\]/.test(t)?-1:0,b:[],end:m.index+t.length});const i=A.length-1;if(prev>=0){A[i].b.push([prev,ord]);A[prev].b.push([i,ord])}prev=i;ord=1}}
   const n={C:0,H:0,Br:0,Cl:0,F:0,N:0,O:0};let heavy=0,pi=0;const hyb={sp3:0,sp2:0,sp:0};
-  for(const a of A){const u=a.b.reduce((x,[,o])=>x+o,0),p=a.b.reduce((x,[,o])=>x+o-1,0);a.h=VAL[a.e]-u;n[a.e]++;n.H+=a.h;heavy+=a.b.length;pi+=p;if(a.e==='C')hyb[['sp3','sp2','sp'][p]]++}
+  for(const a of A){const u=a.b.reduce((x,[,o])=>x+o,0),p=a.b.reduce((x,[,o])=>x+o-1,0);a.h=VALQ(a.e,a.q)-u;n[a.e]++;n.H+=a.h;heavy+=a.b.length;pi+=p;if(a.e==='C')hyb[['sp3','sp2','sp'][p]]++}
   let full='',at=0;for(const a of A){full+=s.slice(at,a.end)+'([H])'.repeat(a.h);at=a.end}full+=s.slice(at);
   return{A,n,sigma:heavy/2+n.H,pi:pi/2,hyb,full,formula:['C','H','Br','Cl','F','N','O'].filter(k=>n[k]).map(k=>k+(n[k]>1?n[k]:'')).join('')}}
 // [SMILES, 영어 이름, 한국어 이름, 작용기]
-const M=[['CC','ethane','ethane','alkane'],['CCC','propane','propane','alkane'],['CCCC','butane','butane','alkane'],['CCCCC','pentane','pentane','alkane'],['CCCCCC','hexane','hexane','alkane'],['CC(C)C','2-methylpropane','2-methylpropane','alkane'],['CC(C)CC','2-methylbutane','2-methylbutane','alkane'],['CC(C)CCC','2-methylpentane','2-methylpentane','alkane'],['CCC(C)CC','3-methylpentane','3-methylpentane','alkane'],['CC(C)(C)C','2,2-dimethylpropane','2,2-다이methylpropane','alkane'],['CC(C)(C)CC','2,2-dimethylbutane','2,2-다이methylbutane','alkane'],['CC(C)C(C)C','2,3-dimethylbutane','2,3-다이methylbutane','alkane'],
+const M=[['CC','ethane','ethane','alkane'],['CCC','propane','propane','alkane'],['CCCC','butane','butane','alkane'],['CCCCC','pentane','pentane','alkane'],['CCCCCC','hexane','hexane','alkane'],['CC(C)C','2-methylpropane','2-methylpropane','alkane'],['CC(C)CC','2-methylbutane','2-methylbutane','alkane'],['CC(C)CCC','2-methylpentane','2-methylpentane','alkane'],['CCC(C)CC','3-methylpentane','3-methylpentane','alkane'],['CC(C)(C)C','2,2-dimethylpropane','2,2-dimethylpropane','alkane'],['CC(C)(C)CC','2,2-dimethylbutane','2,2-dimethylbutane','alkane'],['CC(C)C(C)C','2,3-dimethylbutane','2,3-dimethylbutane','alkane'],
 ['C=C','ethene','ethene','alkene'],['CC=C','propene','propene','alkene'],['C=CCC','but-1-ene','but-1-ene','alkene'],['CC=CC','but-2-ene','but-2-ene','alkene'],['C=CC=C','buta-1,3-diene','buta-1,3-diene','alkene'],['C=CCCC','pent-1-ene','pent-1-ene','alkene'],['CC=CCC','pent-2-ene','pent-2-ene','alkene'],['CC(C)=C','2-methylpropene','2-methylpropene','alkene'],
 ['C#C','ethyne','ethyne','alkyne'],['CC#C','propyne','propyne','alkyne'],['C#CCC','but-1-yne','but-1-yne','alkyne'],['CC#CC','but-2-yne','but-2-yne','alkyne'],
 ['CCO','ethanol','ethanol','alcohol'],['CCCO','propan-1-ol','propan-1-ol','alcohol'],['CC(O)C','propan-2-ol','propan-2-ol','alcohol'],['CCCCO','butan-1-ol','butan-1-ol','alcohol'],['CC(O)CC','butan-2-ol','butan-2-ol','alcohol'],['CC(C)(C)O','2-methylpropan-2-ol','2-methylpropan-2-ol','alcohol'],
-['COC','dimethyl ether','다이methyl ether','ether'],['CCOCC','diethyl ether','다이ethyl ether','ether'],['COCC','ethyl methyl ether','ethyl methyl ether','ether'],
+['COC','dimethyl ether','dimethyl ether','ether'],['CCOCC','diethyl ether','diethyl ether','ether'],['COCC','ethyl methyl ether','ethyl methyl ether','ether'],
 ['CC=O','ethanal','ethanal','aldehyde'],['CCC=O','propanal','propanal','aldehyde'],['CCCC=O','butanal','butanal','aldehyde'],['CC(C)=O','propanone','propanone','ketone'],['CCC(C)=O','butanone','butanone','ketone'],['CCC(=O)CC','pentan-3-one','pentan-3-one','ketone'],
 ['CC(=O)O','ethanoic acid','ethanoic acid','carboxylic acid'],['CCC(=O)O','propanoic acid','propanoic acid','carboxylic acid'],['CC(=O)OC','methyl ethanoate','methyl ethanoate','ester'],['CC(=O)OCC','ethyl ethanoate','ethyl ethanoate','ester'],['CC(N)=O','ethanamide','ethanamide','amide'],['CCC(N)=O','propanamide','propanamide','amide'],
 ['CN','methylamine','methylamine','amine'],['CCN','ethylamine','ethylamine','amine'],['CCCN','propylamine','propylamine','amine'],['CCBr','bromoethane','bromoethane','alkyl halide'],['CC(C)Br','2-bromopropane','2-bromopropane','alkyl halide'],['CCCCl','1-chloropropane','1-chloropropane','alkyl halide'],['CC(C)(C)Br','2-bromo-2-methylpropane','2-bromo-2-methylpropane','alkyl halide'],['C1CCCC1','cyclopentane','cyclopentane','cycloalkane'],['C1CCCCC1','cyclohexane','cyclohexane','cycloalkane']];
@@ -82,7 +84,7 @@ const TXT=[`1|Why does carbon form four bonds?|탄소는 왜 결합을 4개 만�
 1|What is the conjugate acid of NH3?|NH3의 짝산은 무엇일까요?|NH4⁺|NH2⁻~~이것은 conjugate base예요.|N2~~질소 분자예요.|NO2~~산소가 들어갈 수 없어요.|H+를 하나 더해 보세요.|ammonia가 H+를 얻으면 NH4⁺가 돼요.
 3|An acid–base equilibrium favors which side?|산·염기 평형은 어느 쪽으로 기울까요?|The weaker acid~더 약한 산 쪽|The stronger acid~더 강한 산 쪽~강한 산은 H+를 내놓고 사라져요.|The lower pKa~pKa가 작은 쪽~pKa가 작으면 강산이에요.|Always the left~언제나 왼쪽~pKa를 비교해야 해요.|안정한 쪽이 많이 남아요.|weaker acid(약한 산), 곧 pKa가 큰 쪽으로 가요.
 3|Why is acetic acid a stronger acid than ethanol?|acetic acid는 왜 ethanol보다 강한 산일까요?|Resonance in acetate~acetate의 공명|It has more hydrogens~수소가 더 많아서~개수와 상관없어요.|It has a C–C bond~C–C 결합이 있어서~ethanol에도 있어요.|It is a liquid~액체라서~상태와 상관없어요.|H+를 잃은 뒤의 음이온을 비교하세요.|acetate는 음전하가 산소 둘에 퍼져 안정해요.`,
-`2|Which substituent comes first in an IUPAC name?|IUPAC 이름에서 먼저 쓰는 치환기는 무엇일까요?|ethyl~ethyl|methyl~methyl~m은 e보다 뒤예요.|propyl~propyl~p는 e보다 뒤예요.|dimethyl~다이methyl~di-를 빼면 m이에요.|알파벳 순서예요. di-는 무시해요.|e가 가장 앞이라 ethyl이 먼저예요.
+`2|Which substituent comes first in an IUPAC name?|IUPAC 이름에서 먼저 쓰는 치환기는 무엇일까요?|ethyl~ethyl|methyl~methyl~m은 e보다 뒤예요.|propyl~propyl~p는 e보다 뒤예요.|dimethyl~dimethyl~di-를 빼면 m이에요.|알파벳 순서예요. di-는 무시해요.|e가 가장 앞이라 ethyl이 먼저예요.
 0|What does the suffix -ol tell you?|접미사 -ol은 무엇을 알려 줄까요?|An OH group~OH기|A double bond~이중결합~이중결합은 -ene이에요.|A triple bond~삼중결합~삼중결합은 -yne이에요.|A ring~고리~고리는 cyclo-예요.|ethanol을 떠올려 보세요.|-ol은 alcohol의 OH예요.`,
 `0|In a Newman projection, what is the circle?|Newman 투영에서 동그라미는 무엇일까요?|The back carbon~뒤 탄소|The front carbon~앞 탄소~앞 탄소는 가운데 점이에요.|A hydrogen~수소~수소는 글자로 써요.|A lone pair~비공유 전자쌍~전자쌍은 그리지 않아요.|점은 앞, 동그라미는?|circle(동그라미)은 뒤쪽 탄소예요.
 1|Which conformation of ethane is most stable?|ethane의 가장 안정한 형태는 무엇일까요?|Staggered~엇갈린 형태|Eclipsed~가려진 형태~torsional strain이 있어요.|Both are equal~둘 다 같음~약 12 kJ/mol 차이가 나요.|Boat~보트형~고리에서 쓰는 이름이에요.|결합끼리 멀리 있는 쪽이에요.|staggered는 C–H 결합끼리 가장 멀어요.
@@ -128,7 +130,7 @@ Why does an alkene react more easily than an alkane?|alkene은 왜 alkane보다 
 Explain why ethene is flat but ethane is not.|ethene은 평평한데 ethane은 아닌 이유를 설명하세요.|혼성 sp2와 sp3를 비교한다;결합각 120도와 109.5도를 말한다;pi 결합이 회전을 막음을 말한다|ethene 탄소는 sp2라 120°로 한 평면에 놓이고 pi 결합이 회전을 막아요. ethane은 sp3 정사면체라 입체로 퍼져요.
 Why is CH3+ so reactive?|CH3+는 왜 반응성이 클까요?|결합 3개와 전자 6개를 말한다;octet이 안 됨을 말한다;전자를 받으려 함을 말한다|탄소 둘레 전자가 6개뿐이라 octet이 차지 않고 빈 orbital이 있어요. 그래서 전자쌍을 주는 nucleophile과 곧바로 반응해요.
 Why are the two C–O bonds in acetate the same length?|acetate의 두 C–O 결합은 왜 길이가 같을까요?|공명 구조 두 개를 말한다;음전하가 퍼짐을 말한다;실제는 혼성체임을 말한다|동등한 공명 구조가 둘이라 음전하와 pi 전자가 두 산소에 똑같이 퍼져요. 실제 분자는 그 혼성이라 두 결합이 같아요.
-Why does ethanol boil much higher than dimethyl ether?|ethanol은 왜 다이methyl ether보다 훨씬 높은 온도에서 끓을까요?|O–H의 존재를 말한다;수소 결합을 말한다;ether에는 없음을 비교한다|ethanol은 O–H가 있어 분자끼리 수소 결합을 해요. ether는 산소에 H가 없어 서로 수소 결합을 못 해 쉽게 끓어요.
+Why does ethanol boil much higher than dimethyl ether?|ethanol은 왜 dimethyl ether보다 훨씬 높은 온도에서 끓을까요?|O–H의 존재를 말한다;수소 결합을 말한다;ether에는 없음을 비교한다|ethanol은 O–H가 있어 분자끼리 수소 결합을 해요. ether는 산소에 H가 없어 서로 수소 결합을 못 해 쉽게 끓어요.
 Why is acetic acid a stronger acid than ethanol?|acetic acid는 왜 ethanol보다 강한 산일까요?|짝염기의 안정성을 비교한다;공명을 말한다;pKa와 연결한다|acetate는 음전하가 공명으로 두 산소에 퍼져 안정하지만 ethoxide는 한 산소에 몰려요. 그래서 pKa가 4.8로 16보다 훨씬 작아요.
 Why do chemists need systematic names such as 2-methylpentane?|화학자에게 2-methylpentane 같은 체계적 이름이 왜 필요할까요?|이름 하나가 구조 하나임을 말한다;주사슬과 번호의 역할을 말한다;안전이나 산업의 예를 든다|이름만으로 구조를 하나로 정할 수 있어요. 주사슬과 번호가 위치를 알려 주어, 원료 주문이나 안전 자료에서 다른 이성질체와 섞이지 않아요.
 Why does a tert-butyl group strongly prefer the equatorial position?|tert-butyl group은 왜 적도 방향을 강하게 좋아할까요?|1,3-diaxial 부딪힘을 말한다;치환기의 크기를 말한다;에너지와 안정성을 잇는다|axial이면 같은 쪽 axial H 둘과 부딪혀 에너지가 크게 올라요. tert-butyl은 아주 커서 거의 전부 equatorial에 있어요.

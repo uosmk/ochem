@@ -1,0 +1,141 @@
+## 23
+= 세 줄은 두 번 붙을 수 있어요 | Alkynes as double alkenes | after:-1
+- π가 둘 :: 삼중결합은 σ 하나에 π 둘이에요. 그래서 alkene이 하던 첨가를 두 번 할 수 있어요. 한 번 붙으면 alkene, 두 번 붙으면 alkane 모습이 돼요. 문제에서 "1 equivalent"는 한 번만 붙을 만큼, "2 equivalents"나 "excess"는 두 번 다 붙을 만큼 넣었다는 뜻이에요.
+X CC#CC ; HBr, 1당량 ; CC(Br)=CC && CC#CC ; HBr, 2당량 ; CC(Br)(Br)CC
+- 둘째도 같은 탄소로 :: HBr이 두 번 붙으면 Br 둘이 같은 탄소에 모여요. 한 탄소에 둘이 붙은 것을 *geminal*, 이웃한 두 탄소에 하나씩 붙은 것을 *vicinal*이라고 해요. Br2가 붙으면 vicinal이 돼요.
+f ~CC(Br)(Br)C::geminal && ~CC(Br)C(Br)C::vicinal
+Q propyne에 HBr 2당량을 넣으면? ; 2,2-dibromopropane ; 1,2-dibromopropane ; 1-bromopropane
+! alkyne은 π가 둘이라 첨가가 두 번 돼요. HX 둘은 같은 탄소에, X2는 이웃한 탄소에 붙어요.
+W equivalent|당량|분자 하나에 시약이 몇 개꼴로 들어갔는지예요.|
+W excess|넘치게 넣은|필요한 것보다 많이 넣었다는 뜻이에요.|
+W geminal|한 탄소에 둘|gem이라고도 적어요.|~CC(Br)(Br)C
+W vicinal|이웃한 탄소에 하나씩|vic이라고도 적어요.|~CC(Br)C(Br)C
+= 물이 붙으면 왜 C=O가 될까 | Tautomerism | after:1
+- 먼저 enol이 생겨요 :: alkyne에 물이 붙으면 이중결합에 OH가 달린 *enol*이 돼요. ene와 ol을 합친 이름이에요. 그런데 enol은 불편해서 바로 모습을 바꿔요. H가 산소에서 탄소로 옮겨 가고 이중결합이 C=O 쪽으로 옮겨요. 바뀐 모습이 *keto* form이에요.
+X CC#C ; H2O, HgSO4 ; CC(O)=C ; enol && CC(O)=C ; 저절로 ; CC(C)=O ; keto
+- tautomer는 공명이 아니에요 :: H의 자리가 다르니 서로 다른 물질이에요. 그래서 ⇌로 적어요. 이런 짝을 *tautomer*라고 해요. 7번의 공명은 전자만 옮기는 것이고, 여기서는 H까지 옮겨요.
+t 견줄 점|tautomer|resonance // 옮기는 것|H와 이중결합|전자만 // 화살표|⇌|↔ // 실제로 바뀌나|예|아니요
+- 시약에 따라 C=O의 자리가 달라요 :: 끝 alkyne에 HgSO4와 산을 쓰면 가운데에 C=O가 생겨 methyl ketone이 돼요. 큰 borane 다음 H2O2를 쓰면 끝에 생겨 aldehyde가 돼요. 큰 borane은 9-BBN이나 Sia2BH예요.
+X CCC#C ; H2O, HgSO4 ; CCC(C)=O && CCC#C ; R2BH; H2O2 ; CCCC=O
+Q 끝 alkyne에서 aldehyde를 얻는 시약은? ; 9-BBN 다음 H2O2 ; HgSO4와 H2SO4 ; H2, Pd
+! 물이 붙으면 enol을 거쳐 C=O가 돼요. HgSO4는 ketone, borane은 aldehyde로 가요.
+W 9-BBN|덩치 큰 borane|끝 alkyne에 한 번만 붙어 aldehyde로 가게 해요.|
+W Sia2BH|덩치 큰 borane|disiamylborane이에요. 9-BBN과 하는 일이 같아요.|
+W keto|C=O가 있는 모습|enol의 짝이에요. 거의 언제나 이쪽이 편해요.|~CC(C)=O
+W tautomerization|H와 이중결합이 자리를 바꾸는 일|enol이 keto로 바뀌는 것이 대표예요.|~CC(C)=O
+= alkyne을 줄이는 세 길 | Three reductions | after:3
+- 어디서 멈출지 고를 수 있어요 :: 보통 Pd로 H2를 붙이면 alkane까지 단숨에 가요. *Lindlar catalyst*는 일부러 약하게 만든 Pd라 cis alkene에서 멈춰요. Na와 액체 NH3는 전자를 하나씩 주는 다른 길이라 trans alkene이 나와요.
+t 시약|멈추는 곳|모습 // H2, Pd/C|alkane|[~CCCC] // H2, Lindlar|cis alkene|[C/C=C\C] // Na, NH3|trans alkene|[C/C=C/C]
+Q but-2-yne에서 trans-but-2-ene을 얻으려면? ; Na, NH3 ; H2, Lindlar ; H2, Pd/C
+! Pd는 alkane까지, Lindlar는 cis alkene, Na와 NH3는 trans alkene이에요.
+W Lindlar|약하게 만든 Pd 촉매|alkyne을 cis alkene에서 멈추게 해요.|C/C=C\C
+## 24
+= 탄소 사슬을 늘리는 기술 | Making C–C bonds | after:-1
+- 가장 귀한 반응 :: 지금까지의 반응은 탄소 뼈대를 그대로 두고 옆만 바꿨어요. 이번에는 탄소와 탄소를 새로 이어요. 큰 분자를 만들려면 이것이 꼭 필요해요. 첫 번째 도구가 끝 alkyne이에요.
+X CC#C ; NaNH2 ; CC#[C-] ; acetylide && CC#[C-] ; CH3CH2Br ; CC#CCC ; Br⁻가 떠남
+- 왜 끝 H가 떨어질까 :: 끝 alkyne의 C–H는 pKa가 25예요. 보통 C–H가 50인 것에 견주면 아주 센 산이에요. 탄소가 sp라서 s의 몫이 50%, 남은 전자쌍이 핵 가까이 붙잡혀 편하기 때문이에요. 9번의 O에 해당해요.
+f @bar:alkane C–H,50;alkene C–H,44;alkyne C–H,25|::pKa, 작을수록 센 산
+- 염기는 충분히 세야 :: OH⁻는 짝산이 16이라 25짜리를 못 떼요. *NaNH2*는 짝산이 35라 완전히 떼요. NaH도 돼요. alcohol이나 물이 섞여 있으면 거기부터 떼니 반드시 마른 용매를 써요.
+Q 끝 alkyne을 acetylide로 만드는 염기는? ; NaNH2 ; NaOH ; NaHCO3
+! 끝 alkyne의 H(pKa 25)를 NaNH2로 떼면 탄소 친핵체인 acetylide가 돼요. 1차 halide에 SN2로 이어 사슬을 늘려요.
+= 어떤 halide가 되나 | Limits of alkylation | after:3
+- SN2의 규칙을 그대로 :: acetylide는 센 친핵체이면서 센 염기예요. 1차 halide와 methyl halide에서는 SN2로 이어져요. 2차와 3차에서는 염기로 굴어 E2로 HX를 빼 버려요. 그래서 1차만 쓴다고 기억하세요.
+t halide|결과 // CH3Br, 1차|이어짐, SN2 // 2차, 3차|alkene이 됨, E2 // vinyl, aryl halide|반응 안 함
+- 어느 쪽을 자를지 고르기 :: 내부 alkyne을 만들 때는 자르는 곳이 둘이에요. halide 쪽이 1차가 되게 자르세요. 4-methylpent-2-yne이라면 (CH3)2CH 쪽을 alkyne에, CH3 쪽을 halide로 하면 돼요.
+X CC(C)C#C ; NaNH2; CH3I ; CC(C)C#CC
+- alkyne을 만드는 다른 길 :: 이웃한 두 탄소에 Br이 있는 분자에서 HBr을 두 번 빼면 alkyne이 돼요. 센 염기를 넘치게 써요. alkene에 Br2를 붙인 다음 이렇게 하면 alkene이 alkyne으로 바뀌어요.
+X CC=C ; Br2 ; CC(Br)CBr && CC(Br)CBr ; NaNH2, 넘치게 ; CC#C
+Q acetylide와 2-bromo-2-methylpropane을 섞으면? ; 2-methylpropene ; 새 alkyne ; 반응 없음
+! acetylide는 methyl과 1차 halide에만 이어져요. 2차와 3차에서는 E2가 일어나요.
+W deprotonation|H⁺를 떼는 일|염기가 하는 일이에요.|C#[C-]
+W alkylate|알킬기를 붙이다|탄소 조각을 새로 이어 붙이는 일이에요.|~CC#CCC
+W quantitatively|거의 남김없이|100%에 가깝게 진행된다는 뜻이에요.|
+## 25
+= 전자가 하나씩 움직이는 세계 | One electron at a time | after:-1
+- 짝을 잃은 전자 :: 결합이 끊어질 때 전자를 하나씩 나눠 가지면 짝 없는 전자를 가진 조각이 둘 생겨요. 이것이 *radical*이에요. 전하는 없지만 짝을 찾으려고 아주 급하게 반응해요. 빛이나 열, peroxide가 시작을 도와줘요.
+t 견줄 점|ion 반응|radical 반응 // 움직이는 전자|둘씩|하나씩 // 화살표|머리 둘|낚싯바늘, 머리 하나 // 시작|산, 염기|빛, 열, ROOR
+- 편한 차례는 carbocation과 같아요 :: radical도 전자가 7개라 모자라요. 그래서 이웃 탄소가 많을수록, 공명이 될수록 편해요. allyl과 benzyl이 가장 편하고 3차, 2차, 1차 차례예요.
+f @bar:CH3–H,439;1차 C–H,421;2차 C–H,410;3차 C–H,400;allyl C–H,370|::끊는 에너지, 작을수록 편한 radical
+Q 가장 편한 radical은? ; allyl ; 3차 ; 1차
+! radical은 짝 없는 전자 하나를 가져요. 편한 차례는 allyl·benzyl, 3차, 2차, 1차예요.
+= 꼬리를 무는 세 단계 | Chain reaction | after:1
+- 시작, 이어짐, 끝 :: CH4와 Cl2에 빛을 쪼이면 시작돼요. 이어지는 단계에서 radical 하나가 쓰이고 하나가 새로 생겨서 수천 번 되풀이돼요. radical 둘이 만나면 끝나요.
+t 단계|radical의 수|예 // *initiation*|0에서 2로|Cl2가 빛에 끊어짐 // *propagation*|1에서 1로|Cl이 H를 뗌, CH3가 Cl2를 만남 // *termination*|2에서 0으로|radical 둘이 붙음
+- 어느 단계인지 고르기 :: 문제에서 식을 주면 양쪽의 radical 수를 세세요. 늘었으면 initiation, 그대로면 propagation, 없어졌으면 termination이에요.
+Q CH3 radical + Cl2 → CH3Cl + Cl radical은 어느 단계? ; propagation ; initiation ; termination
+! radical 수가 늘면 시작, 그대로면 이어짐, 없어지면 끝이에요.
+W bromination|Br을 붙이는 반응|빛을 쪼이면 3차 자리를 까다롭게 골라요.|~CC(C)(C)Br
+W chlorination|Cl을 붙이는 반응|빛을 쪼이면 여러 자리에 섞여 붙어요.|
+W light|빛, hν|radical 반응을 시작하게 해요.|
+W hν|빛을 뜻하는 기호|빛을 쪼인다는 뜻이에요.|
+= 어느 H가 바뀔까 | Selectivity | after:2
+- 급한 Cl, 까다로운 Br :: Cl radical은 급해서 아무 H나 떼요. 그래서 여러 생성물이 섞여요. Br radical은 느긋해서 가장 편한 radical이 되는 H만 골라요. 그래서 한 가지가 주로 나와요. 문제에 Br2와 hν가 보이면 3차 자리에 붙이세요.
+t H의 종류|Cl의 상대 속도|Br의 상대 속도 // 1차|1|1 // 2차|3.9|82 // 3차|5.2|1600
+- Cl의 비율 계산하기 :: 자리마다 "H의 수 × 상대 속도"를 구해 견줘요. propane이면 1차 H 6개에 1을 곱해 6, 2차 H 2개에 3.9를 곱해 7.8이에요. 그래서 2-chloropropane이 7.8 ÷ 13.8, 약 57%예요.
+F 자리마다 H를 세요 > 상대 속도를 곱해요 > 모두 더해 전체를 구해요 > 하나씩 나누면 비율이에요
+- 까다로움의 까닭 :: Br이 H를 떼는 걸음은 에너지를 빨아들여요. 17번의 Hammond에 따라 꼭대기가 radical을 많이 닮아요. 그래서 radical이 조금만 편해도 속도 차이가 크게 나요. Cl은 에너지를 내놓아 꼭대기가 radical을 덜 닮아요.
+- allyl 자리에 Br 붙이기: NBS :: 이중결합 바로 옆 자리의 H는 떼기 쉬워요. *NBS*와 빛을 쓰면 이중결합은 그대로 두고 옆 자리에 Br이 붙어요. radical이 양 끝에 퍼지니 이중결합이 옮겨 간 생성물도 섞일 수 있어요.
+X C1=CCCCC1 ; NBS, hν ; BrC1C=CCCC1 ; 3-bromocyclohexene
+Q 2-methylpropane에 Br2와 빛을 쓰면 주로? ; 2-bromo-2-methylpropane ; 1-bromo-2-methylpropane ; 반반
+! Cl은 H 수와 속도를 곱해 비율을 구해요. Br은 가장 편한 자리만, NBS는 allyl 자리에 붙여요.
+W NBS|N-bromosuccinimide|빛과 함께 써서 allyl이나 benzyl 자리에 Br을 붙여요.|O=C1CCC(=O)N1Br
+W relative rate|상대 속도|하나를 1로 두고 견준 빠르기예요.|
+## 26
+= alcohol을 halide로 | From alcohols to halides | after:0
+- 어떤 alcohol인지 먼저 :: 3차 alcohol은 HCl이나 HBr만 부어도 SN1로 금방 바뀌어요. 1차와 2차는 산을 세게 써야 하고 자리옮김도 걱정돼요. 그래서 따로 시약을 써요. OH를 Cl로는 *SOCl2*, Br로는 *PBr3*예요.
+t alcohol|시약|길 // 3차|HCl, HBr|SN1 // 1차, 2차 → Cl|SOCl2, pyridine|SN2 // 1차, 2차 → Br|PBr3|SN2
+X CCCO ; SOCl2 ; CCCCl && CCCO ; PBr3 ; CCCBr
+- 입체는 뒤집혀요 :: SOCl2와 PBr3는 둘 다 OH를 좋은 이탈기로 바꾼 다음 뒤쪽에서 들어와요. 그래서 배열이 뒤집혀요. *TsCl*로 OTs를 만드는 단계는 C–O를 끊지 않으니 그대로예요. 그다음 친핵체가 들어올 때 뒤집혀요.
+t 단계|C–O가 끊어지나|배열 // ROH → ROTs|아니요|그대로 // ROTs → RNu|예|뒤집힘 // ROH → RBr, PBr3|예|뒤집힘
+Q (R)-butan-2-ol에 PBr3를 쓰면? ; (S)-2-bromobutane ; (R)-2-bromobutane ; 섞임
+! 3차는 HX로 바로, 1차와 2차는 SOCl2나 PBr3로 바꿔요. 배열은 뒤집혀요.
+W SOCl2|thionyl chloride|OH를 Cl로 바꿔요. 부산물이 기체라 깨끗해요.|~CCCCl
+W PBr3|phosphorus tribromide|1차, 2차 OH를 Br로 바꿔요.|~CCCBr
+W TsCl|OH를 OTs로 바꾸는 시약|C–O를 끊지 않아 배열이 그대로예요.|Cc1ccc(S(=O)(=O)Cl)cc1
+W retention|배열이 그대로 남음|inversion의 반대말이에요.|
+= 탄소가 −가 되는 마법 | Grignard reagents | after:2
+- 극이 뒤집혀요 :: C–Br의 탄소는 δ+라 공격을 받는 쪽이었어요. 그런데 Mg를 끼워 넣으면 C–Mg가 되고 탄소가 δ−로 바뀌어요. 이제 탄소가 공격하는 쪽이에요. 이것이 *Grignard reagent*, RMgBr이에요.
+X CCBr ; Mg, ether ; CC[Mg]Br ; Grignard reagent
+t 물질|탄소|하는 일 // CH3CH2Br|δ+|공격받음 // CH3CH2MgBr|δ−|공격함, 센 염기
+- 물이 있으면 망해요 :: RMgBr의 탄소는 CH3⁻나 다름없는 아주 센 염기예요. 물, alcohol, COOH의 H를 만나면 바로 떼어 그냥 alkane이 돼요. 그래서 마른 ether나 THF에서만 써요. 분자 안에 OH나 NH가 있어도 안 돼요.
+X CC[Mg]Br ; H2O ; CC ; 그냥 alkane
+- 그걸 거꾸로 이용하기 :: 일부러 D2O를 넣으면 Br이 있던 자리에 D가 붙어요. halide를 alkane으로 바꾸거나 D로 표시하고 싶을 때 써요. *deuterium*(D)은 중성자가 하나 더 있는 무거운 수소예요.
+Q CH3CH2CH2MgBr에 D2O를 넣으면? ; CH3CH2CH2D ; CH3CH2CH2OD ; CH3CH2CH3와 D2
+! Mg를 끼우면 탄소가 δ−인 친핵체로 바뀌어요. 산성 H가 있으면 바로 망가져요.
+W anhydrous|물기가 없는|Grignard는 마른 용매에서만 써요.|
+W organometallic|탄소와 금속이 이어진 것|탄소가 δ−가 되어 친핵체로 일해요.|CC[Mg]Br
+W THF|tetrahydrofuran, ether 용매|Grignard를 감싸 안정하게 해요.|C1CCOC1
+W D2O|무거운 물|H 대신 D를 붙일 때 써요.|
+= 탄소끼리 짝지어 주기 | Coupling | after:3
+- 구리를 쓰면 이어져요 :: RMgBr은 보통 halide와 바로 이어지지 않아요. 구리로 바꾼 R2CuLi, 곧 *Gilman reagent*는 1차 halide는 물론 benzene이나 이중결합에 붙은 halide와도 이어져요. 이 짝짓기를 Corey–House 반응이라고도 해요.
+X CCCCCBr ; (CH3)2CuLi ; CCCCCC
+- 붕소와 Pd: Suzuki :: aryl halide와 aryl boronic acid를 Pd로 이으면 benzene 고리 둘이 붙어요. *Suzuki–Miyaura reaction*이에요. 약을 만들 때 아주 많이 써요.
+X Brc1ccccc1 ; PhB(OH)2, Pd, 염기 ; c1ccc(-c2ccccc2)cc1 ; biphenyl
+Q 탄소끼리 이어 주는 시약은? ; (CH3)2CuLi ; SOCl2 ; NaBH4
+! R2CuLi는 halide의 자리에 탄소를 이어 붙여요. Pd와 boronic acid는 benzene 고리끼리 이어요.
+W Corey–House|R2CuLi로 탄소를 잇는 반응|Gilman reagent를 만든 뒤 halide와 이어요.|
+W Suzuki–Miyaura reaction|Pd로 고리를 잇는 반응|boronic acid와 halide를 이어요.|c1ccc(-c2ccccc2)cc1
+W boronic acid|B(OH)2가 붙은 것|Suzuki 반응의 한쪽 재료예요.|OB(O)c1ccccc1
+## 27
+= 네 길 가운데 하나 | Choosing among four paths | after:-1
+- 같은 재료, 네 가지 결말 :: halide에 무언가를 넣으면 SN1, SN2, E1, E2 네 가지가 모두 가능해요. 그중 무엇이 주로 일어나는지 고르는 것이 이 주제예요. 볼 것은 셋이에요. 기질이 몇 차인지, 시약이 어떤 성격인지, 온도와 용매예요.
+F 이탈기가 붙은 탄소가 몇 차인지 세요 > 시약이 센 염기인지, 센 친핵체인지 봐요 > 덩치가 큰지 봐요 > 가열했으면 제거 쪽으로 기울어요
+- 시약을 네 무리로 :: 염기로 센 것과 친핵체로 센 것은 달라요. 두 가지를 따로 보면 네 무리로 나뉘어요. 이 표를 눈에 익히면 절반은 끝이에요.
+t 무리|예|주로 하는 일 // 센 친핵체, 약한 염기|I⁻, Br⁻, CN⁻, N3⁻, RS⁻|SN2 // 센 친핵체, 센 염기|OH⁻, CH3O⁻, CH3CH2O⁻|SN2나 E2 // 약한 친핵체, 센 염기|t-BuOK, DBU|E2 // 둘 다 약함|H2O, CH3OH, CH3CO2H|SN1, E1
+! 기질의 차수, 시약의 무리, 덩치, 온도 차례로 보면 네 길 가운데 하나가 남아요.
+= 큰 표 하나로 | The decision table | after:2
+- 차수와 시약을 만나게 하기 :: 가로는 시약, 세로는 기질이에요. 만나는 칸이 답이에요. 2차에 센 염기인 칸만 헷갈리는데, E2가 많다고 기억하면 돼요.
+t 기질|센 친핵체, 약한 염기|센 염기|약한 것 // methyl|SN2|SN2|안 됨 // 1차|SN2|SN2, 큰 염기면 E2|안 됨 // 2차|SN2|E2|SN1, E1 // 3차|안 됨|E2|SN1, E1
+- 시범 1 :: "1-bromobutane + t-BuOK"는? 1차라 보통은 SN2지만 염기가 아주 커요. 탄소에 다가가지 못하고 바깥의 H를 떼요. 그래서 E2, but-1-ene이에요.
+X CCCCBr ; t-BuOK ; CCC=C ; E2
+- 시범 2 :: "2-bromopropane + NaI, acetone"은? 2차에 I⁻는 센 친핵체이고 아주 약한 염기, acetone은 aprotic이에요. SN2예요. 이 반응은 *Finkelstein reaction*이라고 따로 부르는데, NaBr이 acetone에 안 녹아 가라앉아서 끝까지 가요.
+X CC(C)Br ; NaI, acetone ; CC(C)I ; SN2
+- 시범 3 :: "2-bromo-2-methylpropane + CH3OH, 가열"은? 3차에 약한 것이라 SN1과 E1이 함께 일어나요. 가열하면 E1의 몫이 커져요.
+X CC(C)(C)Br ; CH3OH, 가열 ; CC(C)(C)OC+CC(C)=C ; SN1과 E1
+Q 3차 halide와 NaOCH2CH3는? ; E2 ; SN2 ; SN1
+! 1차는 SN2(큰 염기면 E2), 3차는 센 염기면 E2, 약하면 SN1과 E1, 2차는 센 염기면 E2, 센 친핵체면 SN2예요.
+W t-BuOK|potassium tert-butoxide|덩치가 커서 바깥쪽 H를 떼는 센 염기예요.|CC(C)(C)[O-]
+W DBU|덩치 큰 센 염기|친핵체로는 약하고 염기로는 세요.|
+W neopentyl|1차인데 옆이 4차인 가지|뒤가 막혀서 1차인데도 SN2가 안 돼요.|~CC(C)(C)CBr
+W Finkelstein reaction|halogen을 I로 바꾸는 반응|NaI와 acetone을 써요. SN2예요.|~CC(C)I
+W E1cB|H가 먼저 떨어지는 제거|이탈기가 나쁘고 H가 아주 산성일 때 일어나요.|

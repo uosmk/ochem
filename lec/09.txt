@@ -1,0 +1,178 @@
+## 28
+= 거꾸로 걷기 | Retrosynthesis | after:-1
+- 미로는 출구에서 거꾸로 :: 재료를 보고 앞으로 나가면 갈림길이 너무 많아요. 목표 분자를 보고 "이건 바로 전에 무엇이었을까"를 물으면 길이 확 줄어요. 이렇게 거꾸로 생각하는 것이 *retrosynthesis*예요. 바로 전 물질을 *precursor*라고 해요.
+F 목표와 재료의 탄소 수를 견줘요 > 늘었으면 어디서 이을지 정해요 > 목표의 작용기를 만드는 반응을 떠올려요 > 바로 전 물질을 그리고 다시 물어요
+- 첫 질문은 언제나 탄소 수 :: 탄소가 늘었으면 C–C를 만드는 반응이 꼭 하나 들어가요. 지금까지 배운 것은 셋뿐이에요. 줄었으면 자르는 반응이에요. 그대로면 작용기만 바꾸면 돼요.
+t 탄소 수|쓸 반응 // 늘어남|acetylide + 1차 halide, R2CuLi, NaCN // 줄어듦|O3, 뜨거운 KMnO4 // 그대로|첨가, 제거, 치환
+Q 탄소가 2개 늘었어요. 가장 먼저 찾을 것은? ; C–C를 만드는 반응 ; 산화 반응 ; 물을 빼는 반응
+! 목표에서 거꾸로, 탄소 수부터 견줘요. 늘었으면 acetylide, R2CuLi, NaCN 가운데 하나가 들어가요.
+W precursor|바로 전 물질|한 걸음 거꾸로 간 곳에 있는 분자예요.|
+W target molecule|목표 분자|만들려는 분자예요.|
+W disconnection|거꾸로 자르기|어느 결합을 만들었을지 정해 끊어 보는 일이에요.|
+= 작용기 바꾸기 지도 | Functional group map | after:2
+- alkene이 네거리예요 :: 작용기를 바꾸는 길은 대개 alkene을 지나요. halide와 alcohol에서 제거로 들어오고, 첨가로 나가요. 길이 안 보이면 alkene으로 만들고 생각해 보세요.
+t 여기서|이리로|시약 // alkyl halide|alkene|센 염기 // alcohol|alkene|H2SO4 또는 POCl3 // alkene|alcohol|세 가지 물 붙이기 // alkene|halide|HBr // alkene|alkyne|Br2, 다음 NaNH2 // alkane|halide|Br2, hν
+- 자리 옮기기 :: Br을 옆 탄소로 옮기고 싶으면 뺐다가 다시 붙이면 돼요. E2로 alkene을 만들고, HBr이나 HBr과 ROOR로 원하는 쪽에 붙여요.
+X CCCBr ; t-BuOK ; CC=C && CC=C ; HBr ; CC(C)Br
+- 시범: 사슬 늘리고 cis로 멈추기 :: "propyne에서 cis-hex-2-ene을 만드세요." 탄소가 3개에서 6개로 늘었으니 acetylide예요. 이중결합은 cis이니 마지막은 Lindlar예요. 그 전은 hex-2-yne이에요. propyne과 1-bromopropane을 이으면 돼요.
+X CC#C ; NaNH2; CH3CH2CH2Br ; CC#CCCC && CC#CCCC ; H2, Lindlar ; CCC/C=C\C
+Q cis alkene이 목표면 마지막 걸음은? ; H2, Lindlar ; Na, NH3 ; H2, Pd/C
+! 길이 막히면 alkene으로 바꿔 보세요. 빼고 다시 붙이면 작용기를 옆으로 옮길 수 있어요.
+## 29
+= 전기음성도와 극성 | Electronegativity and polarity | after:1
+- 전자를 당기는 힘의 표 :: *electronegativity*(전기음성도)는 결합의 전자를 자기 쪽으로 당기는 힘이에요. 표에서 오른쪽 위로 갈수록 커요. F가 4.0으로 가장 크고 O 3.5, N 3.0, C 2.5, H 2.1이에요.
+f @eneg:F,O,N,C,H::
+- 차이로 결합을 나눠요 :: 두 원자의 값 차이가 0.5보다 작으면 *nonpolar covalent*, 0.5에서 2 사이면 *polar covalent*, 2보다 크면 ionic으로 봐요. C–H는 0.4라 nonpolar, C–O는 1.0이라 polar예요.
+t 결합|차이|종류 // C–H|0.4|nonpolar covalent // C–Cl|0.5|polar covalent // C–O|1.0|polar covalent // Na–Cl|2.1|ionic
+Q C–H 결합은 어떻게 볼까요? ; nonpolar ; polar ; ionic
+- 분자 전체로 더하기 :: 결합마다 쏠림을 화살표로 그려 더한 것이 *dipole moment*(쌍극자 모멘트)예요. 같은 크기로 반대쪽을 당기면 0이 돼요. CCl4는 네 화살표가 지워져 0, CHCl3는 안 지워져 polar예요. 모양을 알아야 답할 수 있어요.
+t 분자|모양|dipole moment // CO2|곧음|0 // H2O|굽음|있음 // CCl4|정사면체, 넷이 같음|0 // CH2Cl2|정사면체, 다름|있음
+! 값 차이가 0.5를 넘으면 polar예요. 분자 전체는 화살표를 더해 보고, 대칭이면 0이에요.
+W polar|극성인|전자가 한쪽으로 쏠린 것이에요.|@dip:C,Cl
+W nonpolar|무극성인|전자가 고르게 있거나 쏠림이 지워진 것이에요.|~CCCC
+W debye|dipole moment의 단위|D로 적어요. 물은 1.85 D예요.|
+W electrostatic potential map|전자가 많은 곳을 색으로 보인 그림|빨강은 전자가 많은 곳, 파랑은 모자란 곳이에요.|@dip:C,Cl
+= 분자 사이의 힘 견주기 | Comparing attractions | after:3
+- 힘은 세 가지 :: 약한 것부터 *London dispersion force*(분산력), *dipole–dipole force*, *hydrogen bond*예요. 분산력은 모든 분자에 있어요. 전자가 출렁여 잠깐 생긴 쏠림끼리 끄는 힘이라, 분자가 크고 길수록 세요.
+t 힘|있는 분자|예 // dispersion|모든 분자|hexane // dipole–dipole|polar 분자|acetone // hydrogen bond|O–H, N–H|ethanol, 물
+- 끓는점 견주는 차례 :: 먼저 O–H나 N–H가 있는지, 다음은 polar인지, 그다음은 크기와 모양을 봐요. 크기가 비슷하면 가지가 많은 쪽이 낮아요. 공처럼 둥글어 닿는 면이 좁기 때문이에요.
+f @bar:neopentane,9;2-methylbutane,28;pentane,36|°C::탄소 5개끼리의 끓는점
+Q 끓는점이 가장 높은 것은? ; CH3CH2CH2OH ; CH3CH2OCH3 ; CH3CH2CH2CH3
+- 녹는 것은 끼리끼리 :: 비슷한 것끼리 녹아요. O–H가 있고 탄소가 적으면 물에 녹아요. 탄소가 5개를 넘으면 기름 성질이 이겨서 잘 안 녹아요. 비누는 한쪽 끝이 CO2⁻, 다른 쪽이 긴 사슬이라 둘을 이어 줘요. 물속에서 사슬을 안으로 모은 공 모양이 *micelle*이에요.
+f CCCCCCCCCCCC(=O)[O-]::비누: 긴 사슬과 CO2⁻
+! hydrogen bond, dipole–dipole, 분산력 차례로 세요. 크기가 같으면 가지가 많을수록 끓는점이 낮아요.
+W London dispersion force|분산력|모든 분자 사이에 있는 약한 힘이에요. 클수록 세요.|~CCCCCC
+W intermolecular force|분자 사이의 힘|끓는점과 녹는 정도를 정해요.|@hb
+W boiling point|끓는점|분자끼리 떨어지는 온도예요.|
+W melting point|녹는점|굳은 것이 녹는 온도예요.|
+W micelle|비누 분자가 모인 공 모양|기름을 안에 가둬 물에 씻겨 가게 해요.|
+W hydrogen bond donor|H를 내미는 쪽|O–H나 N–H가 있어야 해요.|@hb
+W hydrogen bond acceptor|전자쌍으로 받는 쪽|O나 N이 있으면 돼요.|@hb
+= 가지와 차수 다시 보기 | Substituents and degrees | after:4
+- 차수를 세는 대상이 달라요 :: 1차, 2차, 3차를 셀 때 무엇을 보는지 정리할게요. alcohol과 halide는 그것이 붙은 탄소를 세고, amine과 amide는 질소를 세요.
+t 종류|세는 것|2차의 예 // alcohol|OH가 붙은 탄소의 이웃 탄소|[~CC(O)C] // alkyl halide|X가 붙은 탄소의 이웃 탄소|[~CC(Br)C] // amine|N에 붙은 탄소|[~CNC] // carbocation|+인 탄소의 이웃 탄소|[C[CH+]C]
+Q (CH3)3C–NH2는 몇 차 amine일까요? ; 1차 ; 3차 ; 4차
+! alcohol과 halide는 탄소를, amine은 질소를 봐요.
+## 30
+= 겹친 고리 이름 읽기 | Naming bicyclic compounds | after:0
+- bicyclo[2.2.1] 풀어 읽기 :: 고리 둘이 다리목 둘을 함께 쓰는 분자예요. *bicyclo* 다음 대괄호의 숫자는 두 다리목 사이에 놓인 길의 탄소 수예요. 큰 것부터 적어요. [2.2.1]은 2개, 2개, 1개짜리 길이 있다는 뜻이에요. 다리목 2개를 더하면 탄소는 모두 7개예요.
+f ~C1CC2CCC1C2!!2,5=다리목;0,1=길 2;3,4=길 2;6=길 1::bicyclo[2.2.1]heptane, norbornane
+F 다리목 탄소 둘을 찾아요 > 둘 사이의 길마다 탄소를 세요 > 큰 것부터 대괄호에 적어요 > 전체 탄소 수로 끝말을 정해요
+Q bicyclo[4.4.0]decane의 0은 무슨 뜻일까요? ; 두 다리목이 바로 이어졌다 ; 고리가 없다 ; 수소가 없다
+! 대괄호의 숫자는 두 다리목을 잇는 길의 탄소 수예요. 셋을 더하고 2를 더하면 전체 탄소 수예요.
+W bicyclic|고리가 둘인|다리목 둘을 함께 쓰는 분자예요.|~C1CC2CCC1C2
+= 같은 재료에서 다른 입체 | Stereochemistry of additions | after:2
+- cis를 넣을 때와 trans를 넣을 때 :: 첨가가 같은 면인지 반대 면인지는 시약이 정해요. 여기에 처음 alkene이 cis인지 trans인지를 곱하면 생성물이 정해져요. 표 하나로 끝나요.
+t 처음 alkene|syn 첨가|anti 첨가 // cis|meso|R,R과 S,S // trans|R,R과 S,S|meso
+- 외우는 요령 :: "cis와 syn은 meso"만 기억하세요. 하나를 바꾸면 결과가 바뀌고, 둘을 바꾸면 도로 meso예요. 양쪽 끝이 같은 alkene일 때만 meso가 나와요.
+X C/C=C\C ; Br2 ; C[C@@H](Br)[C@@H](C)Br ; anti, 거울상도 함께 && C/C=C/C ; Br2 ; C[C@H](Br)[C@@H](C)Br ; anti, meso
+Q cis-but-2-ene에 OsO4를 쓰면? ; meso-diol ; R,R과 S,S ; 반응 없음
+! cis와 syn, trans와 anti는 meso예요. 나머지 둘은 거울상 한 쌍이에요.
+= 입체를 끝까지 따라가기 | Tracking configuration | after:4
+- 끊어졌는지만 보세요 :: 여러 걸음을 거친 뒤 배열을 묻는 문제가 있어요. 걸음마다 중심의 결합이 끊어졌는지만 보면 돼요. 안 끊어졌으면 그대로, SN2면 뒤집힘이에요. 두 번 뒤집히면 처음과 같아요.
+F TsCl: 안 끊어져요, 그대로 > NaCN: SN2, 뒤집힘 > 합쳐서 한 번 뒤집혔어요
+- 모두 retention인 것들 :: 중심에 손을 안 대는 반응은 모두 그대로 남아요. 다만 가지의 순위가 바뀌면 배열은 그대로인데 R, S 글자가 바뀔 수 있어요. 글자와 실제 모양은 따로 확인하세요.
+Q TsCl, 그다음 NaN3를 차례로 쓰면 배열은? ; 한 번 뒤집힘 ; 두 번 뒤집힘 ; 그대로
+! 중심의 결합이 끊기는 SN2마다 한 번 뒤집혀요. R과 S 글자는 순위가 바뀌면 달라질 수 있어요.
+## 31
+= alcohol과 ether의 성격 | Alcohols and ethers | after:-1
+- 물을 닮은 두 식구 :: 물의 H 하나를 탄소로 바꾸면 alcohol, 둘 다 바꾸면 ether예요. alcohol은 O–H가 남아 hydrogen bond를 하고 산과 염기 노릇도 해요. ether는 O–H가 없어 얌전해요. 그래서 ether는 용매로 써요.
+t 물질|구조|성격 // 물|[O]|hydrogen bond 많음 // alcohol|[~CCO]|O–H가 있어 활발 // ether|[~CCOCC]|O–H가 없어 얌전
+- 산도 되고 염기도 돼요 :: 센 염기를 만나면 O–H의 H를 내놓아 *alkoxide*가 돼요. NaH나 Na 금속을 써요. 센 산을 만나면 산소의 전자쌍으로 H⁺를 받아 OH2⁺가 돼요. 앞의 것은 친핵체를 만들 때, 뒤의 것은 이탈기를 만들 때 써요.
+X CCO ; NaH ; CC[O-] ; alkoxide, 친핵체 && CCO ; HBr ; CC[OH2+] ; 좋은 이탈기
+! O–H를 떼면 친핵체인 alkoxide, H⁺를 붙이면 떠날 수 있는 물이 돼요.
+W NaH|sodium hydride|O–H의 H를 떼어 alkoxide를 만드는 센 염기예요. H2가 날아가요.|
+= 어디까지 산화되나 | Oxidation levels | after:1
+- H의 수가 정해요 :: 산화는 OH가 붙은 탄소에서 H를 하나씩 떼는 일이에요. 1차 alcohol은 H가 둘이라 두 번, 2차는 하나라 한 번, 3차는 없어서 안 돼요. 까닭을 알면 외울 게 없어요.
+t alcohol|물 없는 산화제(PCC, DMP, Swern)|물 있는 산화제(Jones, KMnO4) // 1차|aldehyde에서 멈춤|carboxylic acid까지 // 2차|ketone|ketone // 3차|안 됨|안 됨
+- 물이 왜 중요할까 :: aldehyde에 물이 붙으면 OH가 둘인 모습이 되어 떼어 낼 H가 다시 생겨요. 그래서 물이 있으면 산까지 가요. 물이 없으면 aldehyde에서 멈춰요.
+X CCCO ; PCC, CH2Cl2 ; CCC=O && CCCO ; CrO3, H3O⁺ ; CCC(=O)O ; Jones
+- 거꾸로 가는 환원 :: C=O를 alcohol로 되돌리는 것은 NaBH4와 LiAlH4예요. NaBH4는 순해서 aldehyde와 ketone만, LiAlH4는 세서 ester와 acid까지 바꿔요. 37번에서 자세히 배워요.
+Q 2차 alcohol을 Jones 시약으로 산화하면? ; ketone ; aldehyde ; carboxylic acid
+! 1차는 물이 없으면 aldehyde, 있으면 acid. 2차는 ketone. 3차는 산화되지 않아요.
+W Jones reagent|CrO3와 H2SO4, 물|1차 alcohol을 acid까지 산화해요.|
+W Dess–Martin periodinane|DMP, 물 없이 쓰는 산화제|1차 alcohol을 aldehyde에서 멈춰요.|
+W oxidizing agent|산화제|상대를 산화하고 자기는 환원돼요.|
+W reducing agent|환원제|상대를 환원하고 자기는 산화돼요.|
+= ether 만들고 epoxide 열기 | Ethers and epoxides | after:3
+- Williamson: 자를 곳 고르기 :: alkoxide와 halide를 SN2로 이으면 ether예요. 자르는 곳이 둘인데, halide 쪽을 methyl이나 1차로 하세요. tert-butyl methyl ether라면 tert-butoxide와 CH3I예요. 거꾸로 하면 E2가 일어나 망해요.
+X CC(C)(C)[O-] ; CH3I ; COC(C)(C)C ; SN2
+- epoxide는 조건이 자리를 정해요 :: 비대칭 epoxide를 열 때 센 친핵체(염기 조건)는 덜 붙은 탄소를 공격해요. SN2처럼 막히지 않은 쪽이에요. 산 조건에서는 +를 더 잘 견디는, 더 붙은 탄소가 공격받아요.
+X CC1(C)CO1 ; NaOCH3 ; COCC(C)(C)O ; 덜 붙은 쪽 && CC1(C)CO1 ; CH3OH, H⁺ ; CC(C)(CO)OC ; 더 붙은 쪽
+t 조건|공격받는 탄소|닮은 반응 // 염기, 센 친핵체|덜 붙은 쪽|SN2 // 산|더 붙은 쪽|SN1에 가까움
+Q epoxide에 CH3MgBr을 쓰면 어느 탄소가 공격받을까요? ; 덜 붙은 쪽 ; 더 붙은 쪽 ; 둘 다 똑같이
+! ether는 alkoxide와 1차 halide로 만들어요. epoxide는 염기면 덜 붙은 쪽, 산이면 더 붙은 쪽이 열려요. 언제나 뒤쪽 공격이에요.
+## 32
+= conjugated diene은 왜 특별할까 | Conjugated dienes | after:-1
+- 네 탄소가 한 팀이에요 :: 이중결합이 한 칸 건너 있으면 네 탄소의 p가 모두 나란히 서서 전자가 네 자리에 퍼져요. 그래서 isolated diene보다 약 15 kJ/mol 편해요. 가운데 단일결합도 보통보다 조금 짧아요.
+f ~C=CC=C!*0,1,2,3::buta-1,3-diene
+- 두 자세: s-cis와 s-trans :: 가운데 단일결합을 돌리면 이중결합 둘이 같은 쪽을 보거나(*s-cis*) 반대쪽을 봐요(*s-trans*). 평소에는 s-trans가 편해요. 그런데 Diels–Alder 반응은 s-cis여야만 돼요. 고리에 묶여 s-cis로 굳은 cyclopentadiene이 가장 빨라요.
+f ~C1=CCC=C1::cyclopentadiene, 늘 s-cis
+Q Diels–Alder 반응을 할 수 있는 diene의 자세는? ; s-cis ; s-trans ; 상관없다
+! conjugated diene은 전자가 네 탄소에 퍼져 편해요. Diels–Alder는 s-cis 자세에서만 일어나요.
+W s-cis|이중결합 둘이 같은 쪽|가운데 단일결합을 돌려 나온 자세예요. Diels–Alder에 필요해요.|~C1=CCC=C1
+W s-trans|이중결합 둘이 반대쪽|평소에 더 편한 자세예요.|~C=CC=C
+W cyclopentadiene|늘 s-cis인 오각 고리 diene|Diels–Alder를 아주 빨리 해요.|~C1=CCC=C1
+= 1,2와 1,4 가려내기 | 1,2- versus 1,4-addition | after:2
+- 번호는 이름이 아니라 자리의 거리 :: H⁺가 끝 탄소에 붙으면 allylic carbocation이 생겨요. +가 두 탄소에 나뉘어 있으니 Br⁻가 붙을 곳도 둘이에요. H의 바로 옆에 붙으면 1,2, 네 번째에 붙으면 1,4예요. 1,4가 되면 이중결합이 가운데로 옮겨요.
+X C=CC=C ; HBr ; CC(Br)C=C+CC=CCBr ; 1,2와 1,4
+- 온도가 고르는 것 :: 낮은 온도에서는 빨리 생기는 1,2가 많아요. 되돌아갈 힘이 없으니 먼저 생긴 것이 그대로 남아요. 높은 온도에서는 오가며 더 편한 1,4로 모여요. 앞의 것이 *kinetic control*, 뒤의 것이 *thermodynamic control*이에요.
+t 온도|많은 것|까닭 // 0 °C 아래|1,2|빨리 생김 // 40 °C 위|1,4|더 편함
+Q 낮은 온도에서 많이 생기는 것은? ; 1,2-adduct ; 1,4-adduct ; 반반
+! 차가우면 빨리 생기는 1,2, 뜨거우면 더 편한 1,4예요.
+W adduct|붙어서 생긴 것|둘이 더해져 만들어진 생성물이에요.|~CC=CCBr
+= Diels–Alder 풀이 시범 | Solving Diels–Alder | after:3
+- 화살표 셋이 한 바퀴 :: diene 탄소 넷과 *dienophile* 탄소 둘이 한꺼번에 이어져 육각 고리가 돼요. 새 σ 둘이 생기고, 이중결합은 diene의 가운데에 하나 남아요. 이런 반응을 *cycloaddition*이라고 해요.
+F diene을 s-cis로 그려요 > dienophile을 마주 놓아요 > 양 끝끼리 이어 육각형을 만들어요 > diene 가운데에 이중결합을 그려요
+X C=CC=C+C=CC=O ; 가열 ; O=CC1CC=CCC1
+- 잘 되는 짝 :: dienophile에 C=O, CN처럼 전자를 당기는 것이 붙어 있으면 빨라요. diene에는 전자를 주는 것이 붙으면 좋아요. dienophile의 cis, trans는 생성물에 그대로 남아요.
+t 짝|좋은 조건|예 // dienophile|전자를 당기는 것|acrolein, maleic anhydride // diene|전자를 주는 것, s-cis|cyclopentadiene
+- endo와 exo :: cyclopentadiene처럼 고리인 diene을 쓰면 다리 놓인 고리가 생겨요. 이때 C=O가 다리의 반대쪽 아래로 숨은 것이 *endo*, 다리 쪽으로 나온 것이 *exo*예요. 보통 endo가 더 빨리 생겨서 많아요.
+Q 생성물의 육각 고리에서 이중결합의 자리는? ; diene의 가운데였던 곳 ; dienophile이었던 곳 ; 없다
+! 끝끼리 이어 육각 고리를 만들고 diene 가운데에 이중결합을 남겨요. dienophile의 cis, trans는 그대로예요.
+W cycloaddition|둘이 붙어 고리가 되는 반응|Diels–Alder가 대표예요.|~C1CC=CCC1
+W endo|다리 반대쪽, 안으로 숨은 쪽|Diels–Alder에서 더 많이 생겨요.|
+W exo|다리 쪽, 밖으로 나온 쪽|endo의 반대예요.|
+W electron-withdrawing group|전자를 당기는 묶음|C=O, CN, NO2 같은 것이에요. EWG라고도 적어요.|~C=CC=O
+W electron-donating group|전자를 주는 묶음|CH3, OCH3, NH2 같은 것이에요. EDG라고도 적어요.|COc1ccccc1
+W acrolein|가장 작은 enal|좋은 dienophile이에요.|~C=CC=O
+W maleic anhydride|고리 모양 dienophile|C=O 둘이 당겨서 아주 잘 반응해요.|O=C1C=CC(=O)O1
+W UV–vis spectroscopy|자외선과 가시광선으로 보는 분석|이중결합이 많이 이어질수록 긴 파장을 흡수해요.|
+## 33
+= benzene이 이상한 까닭 | The puzzle of benzene | after:-1
+- 이중결합처럼 굴지 않아요 :: benzene은 이중결합이 셋 있는데 Br2를 넣어도 붙지 않아요. 여섯 결합의 길이도 모두 139 pm으로 같아요. H2를 붙일 때 나오는 열도 짐작보다 150 kJ/mol이나 적어요. 그만큼 유난히 편한 분자예요. 이 편안함을 *aromaticity*라고 해요.
+f @bar:cyclohexene 셋이라면,356;진짜 benzene,206|::H2를 붙일 때 나오는 열(kJ/mol)
+- 전자 구름이 한 바퀴 :: 여섯 탄소의 p가 모두 나란히 서서 고리 위아래에 도넛 모양의 전자 구름을 만들어요. 전자 여섯이 고리 전체를 함께 써요. 그래서 편하고, 이 구름을 깨는 반응은 싫어해요.
+! benzene은 전자 여섯이 고리를 함께 돌아 150 kJ/mol쯤 더 편해요. 그래서 첨가 대신 치환을 해요.
+= 방향족인지 판정하기 | Hückel's rule | after:0
+- 네 가지를 모두 통과해야 해요 :: 하나라도 빠지면 방향족이 아니에요. 차례로 확인하세요.
+F 고리인가요? > 고리의 원자가 모두 p를 하나씩 가졌나요? sp3가 끼면 탈락이에요 > 평평한가요? > π 전자가 4n+2개, 곧 2, 6, 10, 14개인가요?
+- 셋으로 갈려요 :: 네 가지를 다 통과하면 *aromatic*, 앞의 셋은 통과했는데 π 전자가 4, 8개면 *antiaromatic*, 앞의 셋에서 떨어지면 *nonaromatic*이에요. antiaromatic은 오히려 아주 불편해요.
+t 이름|π 전자|예 // aromatic|6|[c1ccccc1] // antiaromatic|4|[C1=CC=C1] // nonaromatic|고리에 sp3가 있음|[~C1=CCC=C1]
+- 이온도 방향족이 될 수 있어요 :: cyclopentadiene에서 H⁺를 떼면 lone pair가 p에 들어가 π 전자가 6개가 돼요. 그래서 이 음이온은 방향족이고, 이 H는 pKa 16으로 놀랄 만큼 산성이에요. 칠각 고리는 +가 되면 6개라 방향족이에요.
+- 질소의 lone pair를 셀까 :: 그 질소가 이미 이중결합에 끼어 있으면 lone pair는 고리 밖을 향하니 세지 않아요(pyridine). 이중결합에 안 끼어 있으면 p에 들어가니 2개로 세요(pyrrole). 산소가 든 furan도 한 쌍만 세요.
+f c1ccncc1::pyridine, 안 셈 && c1cc[nH]c1::pyrrole, 2개로 셈 && c1ccoc1::furan, 한 쌍만
+Q cyclobutadiene(π 전자 4개, 평평)은? ; antiaromatic ; aromatic ; nonaromatic
+! 고리, 모두 p, 평평, π 전자 4n+2. 넷을 다 통과하면 방향족, 4n개면 antiaromatic이에요.
+W antiaromatic|반방향족|평평한 고리에 π 전자가 4n개라 오히려 불편해요.|C1=CC=C1
+W nonaromatic|방향족이 아닌|sp3가 끼었거나 평평하지 않은 고리예요.|~C1=CCC=C1
+W furan|산소가 든 오각 방향족 고리|lone pair 한 쌍이 고리에 참여해요.|c1ccoc1
+W thiophene|황이 든 오각 방향족 고리|furan의 O를 S로 바꾼 것이에요.|c1ccsc1
+W Frost circle|방향족의 에너지를 그리는 요령|고리를 꼭짓점이 아래로 가게 원에 넣어요.|
+= 치환의 틀 하나 | One pattern for every EAS | after:2
+- 두 걸음은 언제나 같아요 :: benzene의 치환은 시약만 바뀌고 길은 똑같아요. *electrophile*이 고리에 붙어 방향족이 잠깐 깨졌다가, H⁺가 빠지며 되살아나요. 이 반응을 *electrophilic aromatic substitution*, 줄여서 EAS라고 해요.
+F 시약과 촉매가 센 electrophile을 만들어요 > 고리의 π가 공격해요. 느린 걸음이에요 > 붙은 자리의 H⁺가 빠져요. 빠른 걸음이에요
+- 다섯 가지 반응 표 :: 무엇을 붙이고 싶은지로 시약을 고르세요.
+t 붙이는 것|시약|electrophile // Br|Br2, FeBr3|Br⁺ // NO2|HNO3, H2SO4|NO2⁺ // SO3H|SO3, H2SO4|HSO3⁺ // R|RCl, AlCl3|R⁺ // C(=O)R|RCOCl, AlCl3|RCO⁺
+- 붙은 것이 다음 자리를 정해요 :: 이미 있는 가지가 다음 것이 붙을 곳을 정해요. 전자를 주는 것은 ortho와 para로, 당기는 것은 meta로 보내요. halogen은 별나서 느리게 하면서도 ortho, para로 보내요.
+t 가지|속도|보내는 곳 // OH, NH2, OCH3, CH3|빠르게|ortho, para // F, Cl, Br|느리게|ortho, para // NO2, COOH, C=O, CN|느리게|meta
+f Cc1ccccc1::ortho, para && O=[N+]([O-])c1ccccc1::meta
+Q nitrobenzene에 Br2, FeBr3를 쓰면 Br은? ; meta ; para ; ortho
+! EAS는 붙고 H⁺를 잃는 두 걸음이에요. 주는 가지는 ortho·para, 당기는 가지는 meta로 보내요.
+W electrophilic aromatic substitution|benzene의 H를 바꾸는 치환|EAS라고 줄여 적어요.|Brc1ccccc1
+W nitration|NO2를 붙이는 반응|HNO3와 H2SO4를 써요.|O=[N+]([O-])c1ccccc1
+W sulfonation|SO3H를 붙이는 반응|SO3와 H2SO4를 써요. 되돌릴 수 있어요.|O=S(=O)(O)c1ccccc1
+W toluene|CH3가 붙은 benzene|methylbenzene이에요.|Cc1ccccc1
+W aniline|NH2가 붙은 benzene|아주 활발한 고리예요.|Nc1ccccc1
+W anisole|OCH3가 붙은 benzene|methoxybenzene이에요.|COc1ccccc1
+W arenium ion|고리에 E⁺가 붙은 중간체|+가 고리의 세 자리에 퍼져 있어요.|

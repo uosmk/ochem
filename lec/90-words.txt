@@ -1,0 +1,358 @@
+## words
+valence|원자 하나가 만드는 결합의 수예요. C 4, N 3, O 2, H 1이에요.|+C!*0
+neutral molecule|+와 −를 모두 더해 0인 분자예요.|+O
+atom|물질을 이루는 가장 작은 알갱이예요.|@shell:C
+bond|원자와 원자를 붙잡아 두는 것이에요. 선 하나가 전자 2개예요.|@share:C,H
+valence electron|결합에 쓰이는 가장 바깥층의 전자예요. 탄소는 4개예요.|@shell:C
+octet rule|바깥 전자가 8개면 편하다는 규칙이에요. H만 2개예요.|+C!*0
+electron|원자핵 둘레를 도는 −를 띤 작은 알갱이예요.|@shell:H
+covalent bond|두 원자가 전자 2개를 함께 쓰는 결합이에요.|@share:C,H
+lone pair|결합에 안 쓰고 남은 전자 한 쌍이에요. 점 두 개로 그려요.|+N!l
+ethane|탄소 2개가 한 줄로 이어진 alkane이에요.|+CC
+skeletal structure|C와 H를 지우고 뼈대만 남긴 그림이에요.|~CCCCO
+vertex|선이 꺾이는 곳이에요. 거기에 탄소가 하나 있어요.|~CCCC!n
+implicit hydrogen|그리지 않았지만 있는 수소예요. 4에서 선 수를 빼면 나와요.|CCC!h
+heteroatom|C와 H가 아닌 원자예요. O, N, S, Br 같은 것이에요.|~NCCO!*0,3
+molecular formula|C2H6O처럼 원자의 수만 적은 식이에요.|
+structural formula|원자가 이어진 모습까지 보여 주는 그림이에요.|+CCO
+condensed formula|CH3CH2OH처럼 한 줄로 줄여 적은 식이에요.|~CCO
+substituent|사슬에서 H 대신 붙은 가지예요.|~CC(C)CC!!2=가지
+constitutional isomer|분자식은 같고 이어진 순서가 다른 분자예요.|~CCCC
+sigma bond|정면으로 겹친 튼튼한 결합이에요. 첫 줄은 언제나 이것이에요.|@over:sigma
+pi bond|옆으로 겹친 조금 약한 결합이에요. 둘째와 셋째 줄이 이것이에요.|@over:pi
+single bond|한 줄로 이어진 결합이에요. σ 하나예요.|+CC
+double bond|두 줄로 이어진 결합이에요. σ 하나와 π 하나예요.|+C=C
+triple bond|세 줄로 이어진 결합이에요. σ 하나와 π 둘이에요.|+C#C
+alkene|C=C가 있는 분자예요. 이름이 -ene으로 끝나요.|~CC=C
+alkyne|C≡C가 있는 분자예요. 이름이 -yne으로 끝나요.|~CC#C
+alkane|단일결합만 있는 탄화수소예요. 이름이 -ane으로 끝나요.|~CCC
+bond length|결합한 두 원자핵 사이의 거리예요. 줄이 많을수록 짧아요.|@bar:C–C,154;C=C,134;C≡C,120|pm
+bond strength|결합을 끊는 데 드는 에너지예요. 줄이 많을수록 커요.|@bar:C–C,377;C=C,728;C≡C,965|
+orbital|전자가 들어 있는 방이에요. 하나에 둘까지 들어가요.|@orb:p
+hybridization|s와 p 방을 섞어 똑같은 방으로 만드는 것이에요.|@hyb:sp3
+steric number|이웃 원자의 수에 lone pair의 수를 더한 값이에요. 4면 sp3예요.|+O!l
+geometry|원자가 공간에 놓인 모양이에요.|@angle:109.5
+bond angle|한 원자에서 나온 두 결합 사이의 각이에요.|@angle:120
+tetrahedral|네 방향으로 고르게 벌어진 모양이에요. 109.5°예요.|@angle:109.5
+formal charge|바깥 전자 수에서 점과 선의 수를 뺀 값이에요.|C[N+](=O)[O-]
+net charge|분자 안의 전하를 모두 더한 값이에요.|[NH4+]
+resonance structure|한 분자를 그린 여러 그림 가운데 하나예요. ↔로 이어요.|CC(=O)[O-]
+resonance hybrid|여러 공명 구조를 섞은 진짜 모습이에요.|c1ccccc1
+resonance|전자가 한자리에 없어 그림 하나로 못 나타내는 일이에요.|CC(=O)[O-]
+pi electron|π 결합에 든 전자예요. 옆으로 옮겨 갈 수 있어요.|@over:pi
+major contributor|진짜 모습에 가장 가까운 공명 구조예요.|C=C(C)[O-]
+octet|바깥 전자 8개가 꽉 찬 상태예요.|+C!*0
+electronegativity|결합의 전자를 당기는 힘이에요. F가 가장 커요.|@eneg:F,O,N
+delocalization|전자가 여러 원자에 퍼지는 것이에요. 퍼지면 편해요.|c1ccccc1
+benzene|탄소 6개의 방향족 고리예요. 여섯 결합의 길이가 같아요.|c1ccccc1
+functional group|분자의 성질과 반응을 정하는 원자 묶음이에요.|~CCCCO!!4=작용기
+alcohol|탄소에 OH가 붙은 분자예요. 이름이 -ol로 끝나요.|~CCO!!2=OH
+ether|산소 양쪽이 모두 탄소인 분자예요. 얌전해서 용매로 써요.|~CCOCC!!2=O
+hydrogen bond|O나 N에 붙은 H가 다른 분자의 O나 N에 끌리는 힘이에요.|@hb
+carbonyl group|C=O 묶음이에요. 탄소가 δ+라 공격을 받아요.|~CC(C)=O!!1,3=C=O
+aldehyde|C=O에 H가 붙은 분자예요. 사슬의 끝에 있어요.|~CCC=O!!2,3=CHO
+ketone|C=O 양쪽이 모두 탄소인 분자예요.|~CC(C)=O!!1,3=C=O
+carboxylic acid|C=O 옆에 OH가 붙은 산이에요. 식초가 대표예요.|~CC(=O)O!!1,2,3=COOH
+ester|C=O 옆에 O–탄소가 붙은 분자예요. 과일 향이 많아요.|~CC(=O)OCC!!1,2,3=ester
+amide|C=O에 N이 바로 붙은 분자예요. 단백질을 잇는 끈이에요.|~CC(N)=O!!1,2,3=amide
+proton|H⁺예요. 수소가 전자를 잃으면 양성자만 남아요.|
+acid|H⁺를 내놓는 물질이에요.|~CC(=O)O
+base|H⁺를 받는 물질이에요.|N
+brønsted–lowry|H⁺를 주면 산, 받으면 염기라는 정의예요.|
+conjugate base|산이 H⁺를 내놓고 남은 것이에요.|CC(=O)[O-]
+conjugate acid|염기가 H⁺를 받은 것이에요.|[NH4+]
+equilibrium|양쪽 반응이 비겨서 양이 안 변하는 상태예요.|@eq:왼쪽|오른쪽|
+parent chain|이름의 몸통이 되는 가장 긴 탄소 사슬이에요.|~CC(C)CC!!0,1,3,4=주사슬
+suffix|이름의 끝말이에요. -ane, -ene, -ol 같은 것이에요.|
+propane|탄소 3개짜리 alkane이에요.|~CCC
+locant|가지나 작용기가 몇 번 탄소에 있는지 알려 주는 숫자예요.|~CC(C)CC!n*1
+di-|같은 것이 2개라는 뜻이에요. 자리가 아니라 개수예요.|~CC(C)C(C)C
+tri-|같은 것이 3개라는 뜻이에요.|~CC(C)(C)CC(C)C
+newman projection|결합 하나를 정면에서 본 그림이에요. 앞은 점, 뒤는 동그라미예요.|@60
+conformation|단일결합을 돌려 생기는 자세예요.|@anti
+staggered|앞뒤 가지가 서로 틈에 놓인 편한 자세예요.|@60
+eclipsed|앞뒤 가지가 겹쳐 보이는 불편한 자세예요.|@10
+torsional strain|결합이 겹쳐 보일 때 전자끼리 밀어서 생기는 불편함이에요.|@10
+butane|탄소 4개짜리 alkane이에요.|~CCCC
+steric strain|큰 가지끼리 너무 가까워 생기는 불편함이에요.|@gauche
+cyclohexane|탄소 6개 고리예요. 의자 모양이라 불편함이 없어요.|~C1CCCCC1
+chair|육각 고리가 접힌 가장 편한 모양이에요.|@chair
+axial|위아래로 곧게 선 자리예요. 큰 가지에게는 좁아요.|@ch:a:0
+equatorial|옆으로 뻗은 자리예요. 큰 가지가 좋아해요.|@ch:e:0
+chirality|거울상과 겹쳐지지 않는 성질이에요. 손과 같아요.|@mir:H,Br,CH3,Cl
+chiral center|서로 다른 네 가지가 붙은 탄소예요.|~CCC(C)O!*2
+priority|R과 S를 정할 때의 순위예요. 원자 번호가 크면 높아요.|@rs:H,CH3,OH,Br
+atomic number|양성자의 수예요. 원소의 종류를 정해요.|@pt:C,N,O
+enantiomer|서로 거울상인 두 분자예요. 성질이 거의 같아요.|@mir:H,Br,CH3,Cl
+diastereomer|거울상이 아닌 입체 이성질체예요. 성질이 달라요.|C/C=C\C
+meso|중심이 있는데 대칭이라 achiral인 분자예요.|C[C@H](Br)[C@@H](C)Br
+curved arrow|전자 2개가 가는 길을 그린 화살표예요.|
+nucleophile|전자쌍을 내주며 공격하는 쪽이에요. OH⁻, CN⁻ 같은 것이에요.|[OH-]
+electrophile|전자쌍을 받는 쪽이에요. δ+인 탄소나 H⁺예요.|@dip:C,Br
+mechanism|반응이 일어나는 차례를 전자의 길로 적은 것이에요.|@back
+nucleophilic attack|전자쌍을 가진 쪽이 탄소에 붙는 일이에요.|@back
+loss of leaving group|이탈기가 결합 전자를 들고 떠나는 걸음이에요.|
+proton transfer|H⁺를 주고받는 걸음이에요. 아주 빨라요.|
+rearrangement|이웃의 H나 CH3가 옮겨 와 더 편한 carbocation이 되는 일이에요.|C[C+](C)C
+leaving group|결합 전자를 들고 떠나는 조각이에요. 약한 염기일수록 좋아요.|~CCBr!!2=이탈기
+substitution|하나가 떠난 자리에 다른 것이 들어오는 반응이에요.|~CCO
+substrate|공격을 받아 바뀌는 분자예요.|~CCBr
+backside attack|이탈기의 반대쪽에서 들어오는 공격이에요.|@back
+inversion|우산이 뒤집히듯 배열이 반대로 바뀌는 것이에요.|@back
+primary|이웃 탄소가 1개인 자리예요. 1°로도 적어요.|~CCBr!*1
+transition state|언덕 꼭대기의 순간 모습이에요. 잡을 수 없어요.|@ep:20,출발;80,전이 상태;-10,도착
+carbocation|탄소에 +가 있는 이온이에요. 3차가 가장 편해요.|C[C+](C)C
+racemization|R과 S가 섞이는 일이에요. SN1에서 일어나요.|@flat:+
+solvent|반응물을 녹이는 액체예요.|~CO
+secondary|이웃 탄소가 2개인 자리예요. 2°로도 적어요.|~CC(C)Br!*1
+elimination|H와 이탈기가 빠지며 이중결합이 생기는 반응이에요.|~CC=C
+beta hydrogen|이탈기가 붙은 탄소의 바로 옆 탄소에 있는 H예요.|~CC(Br)CC!*0,3
+strong base|H⁺를 세게 떼어 가는 염기예요. OH⁻, RO⁻, NH2⁻예요.|CC[O-]
+anti-periplanar|한 평면에서 서로 정반대인 자세예요. E2에 필요해요.|@e2
+zaitsev rule|더 많이 붙은 alkene이 주로 생긴다는 규칙이에요.|C/C=C/C
+tert-butoxide|덩치가 커서 바깥쪽 H를 떼는 센 염기예요.|CC(C)(C)[O-]
+addition|이중결합이 열리며 양쪽에 하나씩 붙는 반응이에요.|~CCBr
+hydrogenation|H2를 붙이는 반응이에요. Pd 같은 금속을 써요.|~CCC
+markovnikov rule|H는 H가 많은 탄소로 간다는 규칙이에요.|~CC(C)Br
+hyperconjugation|이웃 C–H의 전자가 빈자리 쪽으로 살짝 도와주는 것이에요.|C[C+](C)C
+exergonic|에너지를 내놓아 저절로 되는 쪽인 반응이에요.|@ep:20,출발;70,언덕;-20,도착
+endergonic|에너지를 받아야 하는 반응이에요.|@ep:0,출발;80,언덕;40,도착
+free energy change|ΔG예요. 처음과 끝의 높이 차이예요. −면 잘 돼요.|@ep:20,출발;70,언덕;-20,도착
+bond dissociation energy|결합 하나를 전자 하나씩 나눠 끊는 데 드는 에너지예요.|@bar:C–C,377;C–H,421;O–H,440|
+activation energy|출발점에서 언덕 꼭대기까지의 높이예요. 낮을수록 빨라요.|@ep:20,출발;80,언덕;-10,도착
+catalyst|자기는 줄지 않으면서 언덕을 낮춰 주는 물질이에요.|
+intermediate|언덕 사이의 골짜기에 잠깐 머무는 물질이에요.|@ep:0,출발;80,TS 1;45,중간체;60,TS 2;-15,도착
+rate-determining step|전체 속도를 정하는 가장 느린 걸음이에요.|@ep:0,출발;80,느린 걸음;45,중간체;60,TS 2;-15,도착
+hammond postulate|꼭대기는 높이가 가까운 쪽 분자를 닮는다는 생각이에요.|@ep:0,출발;80,언덕;60,도착
+angle strain|각이 109.5°에서 벗어나 생기는 불편함이에요.|~C1CC1
+ring strain|고리라서 생기는 불편함을 모두 더한 것이에요.|~C1CCC1
+1,3-diaxial interaction|같은 쪽 axial끼리 부딪히는 불편함이에요.|@ch:a:0
+plane-polarized light|한 방향으로만 떨리는 빛이에요.|
+optical activity|편광을 돌리는 성질이에요. chiral한 물질이 가져요.|
+racemic mixture|두 거울상이 반반 섞인 것이에요. 빛을 돌리지 않아요.|@mir:H,Br,CH3,Cl
+enantiomeric excess|많은 쪽 %에서 적은 쪽 %를 뺀 값이에요.|
+plane of symmetry|반으로 접으면 겹쳐지는 면이에요. 있으면 achiral이에요.|
+meso compound|중심이 있지만 대칭면이 있어 빛을 돌리지 않는 분자예요.|C[C@H](Br)[C@@H](C)Br
+resolution|섞인 거울상을 둘로 나누는 일이에요.|
+degree of unsaturation|고리와 π 결합의 수를 더한 값이에요.|~C1=CC=CC=C1
+heat of hydrogenation|H2를 붙일 때 나오는 열이에요. 적을수록 편한 alkene이에요.|@bar:but-1-ene,126;cis,119;trans,115|
+hydration|물을 붙이는 반응이에요.|~CC(C)O
+oxymercuration|수은이 걸친 고리를 거쳐 물이 붙는 반응이에요.|~CC(C)O
+sodium borohydride|NaBH4예요. 순한 환원제이고 Hg를 H로 바꿀 때도 써요.|
+hydroboration|BH3가 이중결합에 같은 면으로 붙는 반응이에요.|~CCCO
+anti-markovnikov|보통과 반대로 H가 적은 탄소에 H가 가는 것이에요.|~CCCBr
+syn addition|두 원자가 같은 면에 붙는 것이에요.|C[C@H]1CCCC[C@H]1C
+halohydrin|이웃한 두 탄소에 OH와 halogen이 있는 분자예요.|~CC(O)CBr
+bromonium ion|Br이 두 탄소에 걸친 삼각형 양이온이에요.|
+oxidation|C–O가 늘거나 C–H가 주는 것이에요.|~CC=O
+reduction|C–H가 늘거나 C–O가 주는 것이에요.|~CCO
+anti addition|두 원자가 서로 반대 면에 붙는 것이에요.|Br[C@H]1CCCC[C@@H]1Br
+peroxyacid|산소가 하나 더 있는 산이에요. 이중결합에 산소를 얹어요.|O=C(OO)c1cccc(Cl)c1
+diol|OH가 둘인 분자예요.|~OCCO
+ozone|O3예요. 이중결합을 잘라요.|
+ozonolysis|O3로 C=C를 자르고 양쪽에 =O를 붙이는 반응이에요.|~CC(C)=O
+enol|이중결합 탄소에 OH가 붙은 분자예요. 곧 keto로 바뀌어요.|~CC(O)=C
+keto form|C=O가 있는 모습이에요. enol보다 편해요.|~CC(C)=O
+tautomer|H와 이중결합의 자리만 다른 두 분자예요.|~CC(O)=C
+lindlar catalyst|일부러 약하게 만든 Pd예요. cis alkene에서 멈춰요.|C/C=C\C
+liquid ammonia|−33 °C 아래의 NH3 액체예요. Na와 함께 trans alkene을 만들어요.|C/C=C/C
+terminal alkyne|삼중결합이 사슬 끝에 있는 alkyne이에요.|~CCC#C
+acetylide anion|끝 H를 잃어 탄소가 −인 이온이에요. 탄소 친핵체예요.|CC#[C-]
+sodium amide|NaNH2예요. 끝 alkyne의 H를 떼는 아주 센 염기예요.|[NH2-]
+acetylide|끝 H를 잃은 alkyne이에요. 1차 halide에 이어 붙여요.|CC#[C-]
+alkylation|탄소 가지를 새로 붙이는 반응이에요.|~CC#CCC
+radical|짝 없는 전자 하나를 가진 조각이에요.|
+homolysis|전자를 하나씩 나눠 가지며 끊어지는 것이에요.|
+initiation|radical이 처음 생기는 단계예요.|
+propagation|radical 하나가 쓰이고 하나가 생기며 이어지는 단계예요.|
+termination|radical 둘이 만나 끝나는 단계예요.|
+selectivity|여러 자리 가운데 하나를 고르는 정도예요. Br이 Cl보다 커요.|
+allylic|이중결합 바로 옆 자리예요.|~C=CCBr!*2
+monomer|고분자를 이루는 작은 조각이에요.|~C=C
+polymer|작은 조각이 길게 이어진 큰 분자예요.|~CCCCCCCC
+thionyl chloride|SOCl2예요. OH를 Cl로 바꿔요.|~CCCCl
+phosphorus tribromide|PBr3예요. 1차와 2차 OH를 Br로 바꿔요.|~CCCBr
+grignard reagent|RMgX예요. 탄소가 δ−라 친핵체로 일해요.|CC[Mg]Br
+gilman reagent|R2CuLi예요. halide 자리에 탄소를 이어요.|
+coupling|두 조각을 이어 하나로 만드는 반응이에요.|c1ccc(-c2ccccc2)cc1
+basicity|H⁺를 얼마나 잘 떼는지예요.|
+polar aprotic|극성이지만 O–H가 없는 용매예요. SN2에 좋아요.|CS(C)=O
+trans-diaxial|서로 반대쪽 axial에 있는 둘이에요. 고리의 E2에 필요해요.|@e2
+entropy|얼마나 어질러졌는지예요. 조각이 늘면 커져요.|
+retrosynthesis|목표에서 거꾸로 재료를 찾아가는 방법이에요.|
+regioselectivity|여러 자리 가운데 어디에 붙는지를 고르는 성질이에요.|~CC(C)Br
+stereoselectivity|여러 입체 가운데 하나를 더 많이 만드는 성질이에요.|C/C=C/C
+electron configuration|전자가 어느 방에 몇 개 있는지 적은 것이에요.|@hyb:sp3
+spin|전자가 가진 두 방향의 성질이에요. 위와 아래 화살표로 그려요.|
+polar covalent bond|전자가 한쪽으로 쏠린 공유결합이에요.|@dip:C,Cl
+dipole moment|분자 전체의 쏠림을 더한 값이에요.|@dip:C,O
+dipole–dipole force|쏠린 분자끼리 +와 −로 끄는 힘이에요.|~CC(C)=O
+dispersion force|모든 분자 사이에 있는 약한 힘이에요. 클수록 세요.|~CCCCCC
+hydrophilic|물을 좋아하는 성질이에요.|~OCCO
+hydrophobic|물을 싫어하는 성질이에요. 긴 탄소 사슬이 그래요.|~CCCCCCCC
+alkyl group|alkane에서 H 하나를 뺀 가지예요. methyl, ethyl이에요.|~CCBr
+tertiary|이웃 탄소가 3개인 자리예요. 3°로도 적어요.|~CC(C)(C)Br!*1
+quaternary|이웃 탄소가 4개인 자리예요. H가 없어요.|~CC(C)(C)C!*1
+molecular orbital|두 원자의 방이 합쳐져 생긴 분자 전체의 방이에요.|@mo
+bonding|원자를 붙여 주는 쪽이에요.|@mo
+antibonding|원자를 떼어 놓는 쪽이에요.|@mo
+bonding orbital|에너지가 내려간 방이에요. 전자가 들면 결합이 생겨요.|@mo
+antibonding orbital|에너지가 올라간 방이에요. *를 붙여 적어요.|@mo
+decalin|육각 고리 둘이 변 하나를 함께 쓴 분자예요.|~C1CCC2CCCCC2C1
+norbornane|육각 고리에 다리가 하나 걸린 분자예요.|~C1CC2CCC1C2
+polycyclic|고리가 여럿인 분자예요.|~C1CCC2CCCCC2C1
+re face|순위 1, 2, 3이 시계 방향으로 보이는 면이에요.|@flat:
+si face|순위 1, 2, 3이 시계 반대 방향으로 보이는 면이에요.|@flat:
+carbene|결합이 둘뿐이고 전자쌍이 하나 있는 중성 탄소예요.|
+simmons–smith reaction|CH2I2와 Zn(Cu)로 삼각 고리를 만드는 반응이에요.|~C1CCC2CC2C1
+deuterium isotope effect|H를 D로 바꾸면 느려지는 현상이에요. C–H가 느린 걸음에서 끊긴다는 뜻이에요.|
+deuterium|중성자가 하나 더 있는 무거운 수소예요. D로 적어요.|
+enzyme|몸속의 촉매예요. 한쪽 손만 알아봐요.|
+diphosphate|인산 둘이 이어진 것이에요. 몸속의 좋은 이탈기예요.|
+alkoxide|alcohol이 H⁺를 잃은 음이온이에요. 센 염기이자 친핵체예요.|CC[O-]
+pcc|1차 alcohol을 aldehyde에서 멈추는 산화제예요. 물 없이 써요.|~CCC=O
+williamson ether synthesis|alkoxide와 1차 halide를 이어 ether를 만드는 SN2예요.|~CCOC
+allylic carbocation|이중결합 옆의 +예요. 양 끝이 나눠 가져 편해요.|C=C[CH2+]
+1,2-addition|이웃한 두 탄소에 붙는 첨가예요. 차가울 때 많아요.|~CC(Br)C=C
+1,4-addition|양 끝에 붙고 이중결합이 가운데로 옮는 첨가예요.|~CC=CCBr
+kinetic control|빨리 생기는 것이 이기는 조건이에요. 차가울 때예요.|
+thermodynamic control|더 편한 것이 이기는 조건이에요. 뜨거울 때예요.|
+dienophile|diene과 만나 고리를 만드는 alkene이에요. 전자를 당기는 것이 붙으면 빨라요.|~C=CC=O
+diels–alder reaction|diene과 dienophile이 한꺼번에 육각 고리가 되는 반응이에요.|~C1CC=CCC1
+aromaticity|고리의 전자가 한 바퀴 돌아 유난히 편한 성질이에요.|c1ccccc1
+hückel rule|π 전자가 2, 6, 10, 14개면 방향족이라는 규칙이에요.|c1ccccc1
+friedel–crafts reaction|AlCl3로 benzene에 탄소를 붙이는 반응이에요.|CC(=O)c1ccccc1
+ortho|바로 옆 자리예요. 1,2예요.|Cc1ccccc1Br
+para|정반대 자리예요. 1,4예요.|Cc1ccc(Br)cc1
+meta|하나 건너 자리예요. 1,3이에요.|Cc1cccc(Br)c1
+directing effect|이미 있는 가지가 다음 것의 자리를 정하는 힘이에요.|COc1ccccc1
+benzylic position|benzene 고리 바로 옆 탄소예요. +와 radical이 편해요.|BrCc1ccccc1
+mass spectrometry|분자의 무게와 조각의 무게를 재는 방법이에요.|
+infrared spectroscopy|결합의 떨림으로 작용기를 알아내는 방법이에요.|@ir:3350b=O–H;1715s=C=O
+nmr spectroscopy|자석과 전파로 H와 C의 자리를 알아내는 방법이에요.|@nmr:1.2,3,3,CH3;3.7,4,2,CH2
+molecular ion|전자 하나를 잃은 온전한 분자예요. 분자량을 알려 줘요.|
+wavenumber|IR의 눈금이에요. cm⁻¹로 적고 왼쪽이 커요.|@ir:3350b=O–H;1715s=C=O
+chemical shift|NMR 신호가 나온 자리예요. ppm으로 적어요.|@nmr:1.2,3,3,CH3;3.7,4,2,CH2
+integration|신호의 넓이예요. H의 수에 비례해요.|@nmr:1.2,3,3,CH3;3.7,4,2,CH2
+n + 1 rule|이웃 H가 n개면 n+1줄로 갈라진다는 규칙이에요.|@nmr:1.2,3,3,CH3;3.7,4,2,CH2
+fragment|분자가 부서져 나온 조각이에요.|
+base peak|mass에서 가장 높은 봉우리예요. 100으로 놓아요.|
+alpha cleavage|C=O나 N 바로 옆 결합이 끊기는 것이에요.|~CCC(C)=O
+mclafferty rearrangement|gamma 자리의 H가 O로 옮기며 둘로 쪼개지는 것이에요.|~CCCC(C)=O
+frequency|1초에 떨리는 횟수예요. 클수록 에너지가 커요.|
+wavelength|물결 하나의 길이예요. 길수록 에너지가 작아요.|
+coupling constant|갈라진 줄 사이의 간격 J예요. Hz로 적어요.|
+doublet of doublets|두 이웃에게 따로 갈라져 네 줄이 된 신호예요.|
+diastereotopic|바꾸면 diastereomer가 되는 H예요. NMR 신호가 달라요.|
+dept|CH, CH2, CH3를 가려 주는 13C NMR이에요.|
+homo|전자가 든 가장 높은 방이에요.|
+lumo|비어 있는 가장 낮은 방이에요.|
+phenyl|benzene 고리로 된 가지예요. Ph, C6H5로 적어요.|Oc1ccccc1
+benzyl|benzene 고리에 CH2가 하나 더해진 가지예요.|BrCc1ccccc1
+cyclopentadienyl anion|π 전자가 6개라 방향족인 오각 고리 음이온이에요.|
+tropylium ion|π 전자가 6개라 방향족인 칠각 고리 양이온이에요.|
+cyclooctatetraene|욕조처럼 휘어 방향족이 아닌 팔각 고리예요.|~C1=CC=CC=CC=C1
+heterocycle|고리에 N, O, S가 낀 것이에요.|c1ccncc1
+pyridine|N이 하나 든 육각 방향족 고리예요. 염기로도 써요.|c1ccncc1
+pyrrole|NH가 든 오각 방향족 고리예요. 거의 염기가 아니에요.|c1cc[nH]c1
+naphthalene|benzene 고리 둘이 붙은 것이에요. 좀약의 성분이에요.|c1ccc2ccccc2c1
+indole|benzene과 pyrrole이 붙은 것이에요.|c1ccc2[nH]ccc2c1
+activating group|고리를 더 빨리 반응하게 하는 가지예요. 전자를 줘요.|COc1ccccc1
+meisenheimer complex|친핵체가 고리에 붙어 생긴 음이온 중간체예요.|
+benzyne|고리 안에 삼중결합이 있는 아주 활발한 중간체예요.|
+catalytic hydrogenation|금속 촉매로 H2를 붙이는 반응이에요.|~C1CCCCC1
+lithium aluminum hydride|LiAlH4예요. ester와 acid까지 줄이는 센 환원제예요.|
+silyl ether|OH를 규소로 가린 것이에요. TBAF로 벗겨요.|
+protecting group|반응하지 않게 잠깐 씌워 두는 가리개예요.|
+quinone|고리에 C=O가 둘 있는 것이에요. 전자를 주고받아요.|O=C1C=CC(=O)C=C1
+hydroquinone|para에 OH가 둘인 고리예요. 산화하면 quinone이 돼요.|Oc1ccc(O)cc1
+ubiquinone|몸에서 에너지를 만들 때 전자를 나르는 quinone이에요.|
+crown ether|산소가 둘러서서 금속 이온을 품는 고리예요.|~C1COCCOCCOCCOCCOCCO1
+sulfoxide|S=O가 하나 있는 분자예요. DMSO가 대표예요.|CS(C)=O
+sulfone|S=O가 둘 있는 분자예요.|CS(C)(=O)=O
+tetrahedral intermediate|C=O에 친핵체가 붙어 네 가지가 달린 중간체예요.|
+nucleophilic addition|친핵체가 C=O에 붙는 반응이에요.|~CC(C)(O)CC
+tollens reagent|aldehyde를 만나면 은거울이 생기는 시약이에요.|~CCC=O
+hydrate|물이 붙은 것이에요. C=O에 붙으면 gem-diol이에요.|~CC(O)O
+cyanohydrin|한 탄소에 OH와 CN이 함께 있는 것이에요.|~CC(C)(O)C#N
+gem-diol|한 탄소에 OH가 둘 있는 것이에요.|~CC(O)O
+nadh|몸속에서 H⁻를 건네는 분자예요. NaBH4와 같은 일을 해요.|
+enamine|C=C에 N이 붙은 분자예요. 2차 amine으로 만들어요.|~C=C(C)N(C)C
+hydrazine|NH2NH2예요. C=O를 CH2로 바꿀 때 써요.|NN
+wolff–kishner reaction|NH2NH2와 KOH로 C=O를 CH2로 바꾸는 반응이에요.|~CCC
+hydrazone|C=N–NH2가 된 것이에요.|~CC(C)=NN
+acetal|한 탄소에 OR이 둘 있는 것이에요. 염기에 견뎌요.|~CC(OC)OC
+hemiacetal|한 탄소에 OH와 OR이 하나씩 있는 것이에요.|~CC(O)OC
+ethylene glycol|OH가 양 끝에 있는 탄소 2개 분자예요. 고리 acetal을 만들어요.|~OCCO
+ylide|이웃한 두 원자에 −와 +가 있는 중성 분자예요.|
+wittig reaction|C=O를 그 자리에서 C=C로 바꾸는 반응이에요.|~C=C1CCCCC1
+conjugate addition|enone의 beta 탄소에 붙는 1,4 첨가예요.|~C=CC(C)=O
+enone|C=C와 C=O가 이어진 ketone이에요.|~C=CC(C)=O
+dimer|둘이 짝을 지은 것이에요. COOH가 이렇게 붙어 다녀요.|~CC(=O)O
+carboxylate|COOH가 H⁺를 잃은 COO⁻예요.|CC(=O)[O-]
+hydrolysis|물로 쪼개는 반응이에요.|~CC(=O)O
+derivative|한 물질에서 조금 바뀐 식구예요.|~CC(=O)OC
+acyl group|R–C=O 조각이에요. acetyl은 CH3C=O예요.|~CC(=O)Cl!!0,1,2=acyl
+nucleophilic acyl substitution|C=O에 붙었다가 이탈기가 떠나는 반응이에요.|~CC(=O)OC
+fischer esterification|acid와 alcohol을 산 촉매로 ester로 만드는 반응이에요.|~CC(=O)OCC
+dcc|acid와 amine에서 물을 빼 amide로 이어 주는 시약이에요.|~CC(=O)NC
+saponification|염기로 ester를 쪼개는 반응이에요. 비누가 이렇게 생겨요.|CC(=O)[O-]
+dibah|ester를 aldehyde에서 멈추게 하는 환원제예요. −78 °C에서 써요.|~CCC=O
+transesterification|ester의 OR을 다른 OR로 바꾸는 반응이에요.|~CC(=O)OC
+acyl phosphate|C=O에 인산이 붙은 것이에요. 몸속의 활발한 acyl이에요.|
+acetyl coa|몸이 탄소 2개 조각을 나르는 thioester예요.|~CC(=O)SC
+step-growth polymer|양 끝에 손이 있는 것끼리 한 번에 하나씩 이어진 고분자예요.|
+nylon|amide로 이어진 섬유예요.|
+polyester|ester로 이어진 고분자예요. 페트병이 여기에 들어가요.|
+alpha hydrogen|C=O 바로 옆 탄소의 H예요. pKa 19쯤이라 잘 떨어져요.|~CCC=O!*1
+hell–volhard–zelinskii reaction|acid의 alpha 자리에 Br을 붙이는 반응이에요.|~CC(Br)C(=O)O
+enolate ion|alpha H를 잃어 −가 탄소와 산소에 퍼진 이온이에요.|C=C(C)[O-]
+lda|덩치 크고 아주 센 염기예요. alpha H를 남김없이 떼요.|
+iodoform|CHI3예요. methyl ketone이 있으면 생기는 노란 고체예요.|
+malonic ester synthesis|halide를 탄소 2개 긴 acid로 바꾸는 길이에요.|CCOC(=O)CC(=O)OCC
+acetoacetic ester synthesis|halide를 methyl ketone으로 바꾸는 길이에요.|CCOC(=O)CC(C)=O
+decarboxylation|CO2가 빠지는 반응이에요. beta에 C=O가 있으면 쉬워요.|~CC(=O)CC(=O)O
+aldol reaction|한쪽의 alpha 탄소가 다른 쪽의 C=O에 붙는 반응이에요.|~CC(O)CC=O
+beta-hydroxy carbonyl|C=O에서 두 번째 탄소에 OH가 있는 것이에요.|~CC(O)CC=O!!1,2=beta OH
+aldol|aldehyde와 alcohol을 합친 이름이에요.|~CC(O)CC=O
+condensation|둘이 이어지며 작은 분자가 빠지는 반응이에요.|~CC=CC=O
+benzaldehyde|benzene에 CHO가 붙은 것이에요. 아몬드 향이에요.|O=Cc1ccccc1
+cyclopentenone|오각 고리 enone이에요.|~O=C1CCC=C1
+cyclohexenone|육각 고리 enone이에요.|~O=C1CCCC=C1
+beta-keto ester|ester에서 두 칸 떨어진 곳에 C=O가 있는 것이에요.|CCOC(=O)CC(C)=O
+claisen condensation|ester 둘이 이어져 beta-keto ester가 되는 반응이에요.|CCOC(=O)CC(C)=O
+dieckmann cyclization|한 분자 안에서 고리를 만드는 Claisen이에요.|COC(=O)C1CCCC1=O
+michael reaction|안정한 enolate가 enone의 beta 탄소에 붙는 반응이에요.|~CC(=O)CCCC(C)=O
+1,5-dicarbonyl|C=O 둘이 1,5로 떨어진 것이에요. Michael의 생성물이에요.|~CC(=O)CCCC(C)=O
+stork enamine reaction|enamine으로 하는 1,4 첨가예요. 순한 조건에서 돼요.|
+robinson annulation|Michael 다음 aldol로 육각 고리를 만드는 방법이에요.|~O=C1CCCC=C1
+aldolase|몸속에서 aldol 반응을 돕는 효소예요.|
+quaternary ammonium salt|N에 탄소 넷이 붙어 +인 염이에요.|C[N+](C)(C)C
+arylamine|benzene 고리에 N이 바로 붙은 것이에요.|Nc1ccccc1
+gabriel synthesis|phthalimide로 1차 amine만 만드는 방법이에요.|~CCCN
+phthalimide|N에 H가 하나 있어 한 번만 붙는 시약이에요.|O=C1NC(=O)c2ccccc21
+hofmann rearrangement|amide에서 C=O가 빠져 탄소 하나 적은 amine이 돼요.|~CCCN
+curtius rearrangement|acyl azide에서 N2와 CO2가 빠져 amine이 돼요.|~CCCN
+isocyanate|N=C=O가 있는 중간체예요.|~CN=C=O
+hofmann elimination|덩치 큰 N(CH3)3가 떠나 덜 붙은 alkene이 생겨요.|~C=CCC
+diazonium salt|고리에 N2⁺가 붙은 염이에요. N2로 떠나며 바뀌어요.|N#[N+]c1ccccc1
+sandmeyer reaction|N2⁺ 자리를 CuCl, CuBr, CuCN으로 바꾸는 반응이에요.|Brc1ccccc1
+azo compound|N=N으로 고리 둘이 이어진 것이에요. 염료로 써요.|c1ccc(N=Nc2ccccc2)cc1
+imidazole|N이 둘 든 오각 방향족 고리예요.|c1c[nH]cn1
+pyrimidine|N이 둘 든 육각 방향족 고리예요. DNA에 들어 있어요.|c1cncnc1
+purine|육각과 오각 고리가 붙고 N이 넷이에요. DNA에 들어 있어요.|c1ncc2nc[nH]c2n1
+polar covalent|전자가 쏠린 공유결합이에요.|@dip:C,Cl
+## puzzle 사슬 이름 | -1 | 탄소 수와 가지의 자리
+CC|ethane;CCC|propane;CCCC|butane;CCCCC|pentane;CCCCCC|hexane;CCCCCCC|heptane;CC(C)C|2-methylpropane;CC(C)CC|2-methylbutane;CC(C)CCC|2-methylpentane;CCC(C)CC|3-methylpentane;CC(C)(C)C|2,2-dimethylpropane;CC(C)C(C)C|2,3-dimethylbutane;CC(C)(C)CC|2,2-dimethylbutane;CCC(CC)CC|3-ethylpentane
+## puzzle 이중결합과 삼중결합 | 3 | -ene과 -yne
+C=C|ethene;CC=C|propene;C=CCC|but-1-ene;C/C=C\C|cis-but-2-ene;C/C=C/C|trans-but-2-ene;CC(C)=C|2-methylpropene;C=CC=C|buta-1,3-diene;C#C|ethyne;CC#C|propyne;C#CCC|but-1-yne;CC#CC|but-2-yne;C=CCCC|pent-1-ene;CC(C)=CC|2-methylbut-2-ene;C1=CCCCC1|cyclohexene
+## puzzle 작용기 | 7 | 끝말과 작용기 잇기
+CCO|ethanol;CC(O)C|propan-2-ol;CCCO|propan-1-ol;CCOCC|diethyl ether;CC=O|ethanal;CCC=O|propanal;CC(C)=O|acetone;CCC(C)=O|butan-2-one;CC(=O)O|acetic acid;CCC(=O)O|propanoic acid;CC(=O)OC|methyl acetate;CC(=O)OCC|ethyl acetate;CC(N)=O|acetamide;CCN|ethylamine;CC#N|acetonitrile;CCBr|bromoethane
+## puzzle 고리와 여러 가지 | 9 | 번호를 작게 매기기
+C1CC1|cyclopropane;C1CCCC1|cyclopentane;C1CCCCC1|cyclohexane;CC1CCCCC1|methylcyclohexane;CC1CCCC(C)C1|1,3-dimethylcyclohexane;CC1CCC(C)CC1|1,4-dimethylcyclohexane;CC1CCCC=C1|3-methylcyclohexene;OC1CCCCC1|cyclohexanol;CC(Br)C(C)C|2-bromo-3-methylbutane;CC(C)CC(C)(C)C|2,2,4-trimethylpentane;CCC(CC)CCC|3-ethylhexane;C=CCCO|but-3-en-1-ol;CC(O)CC(=O)O|3-hydroxybutanoic acid;CC(C)CCl|1-chloro-2-methylpropane
+## puzzle 입체가 있는 이름 | 11 | R과 S, cis와 trans
+CC[C@@H](C)O|(R)-butan-2-ol;CC[C@H](C)O|(S)-butan-2-ol;CC[C@@H](C)Br|(R)-2-bromobutane;CC[C@H](C)Br|(S)-2-bromobutane;C[C@H]1CCCC[C@H]1C|cis-1,2-dimethylcyclohexane;C[C@H]1CCCC[C@@H]1C|trans-1,2-dimethylcyclohexane;C/C=C\CC|cis-pent-2-ene;C/C=C/CC|trans-pent-2-ene;C[C@H](Br)[C@@H](C)Br|(2R,3S)-2,3-dibromobutane;C[C@@H](Br)[C@@H](C)Br|(2R,3R)-2,3-dibromobutane;C[C@@H](O)C(=O)O|(R)-lactic acid;C[C@H](O)C(=O)O|(S)-lactic acid
+## puzzle benzene 식구 | 32 | 옛 이름 익히기
+c1ccccc1|benzene;Cc1ccccc1|toluene;Oc1ccccc1|phenol;Nc1ccccc1|aniline;COc1ccccc1|anisole;O=Cc1ccccc1|benzaldehyde;O=C(O)c1ccccc1|benzoic acid;C=Cc1ccccc1|styrene;CC(=O)c1ccccc1|acetophenone;O=[N+]([O-])c1ccccc1|nitrobenzene;N#Cc1ccccc1|benzonitrile;c1ccc2ccccc2c1|naphthalene;c1ccncc1|pyridine;c1cc[nH]c1|pyrrole;c1ccoc1|furan;Cc1ccc(Br)cc1|p-bromotoluene;Cc1cccc(Br)c1|m-bromotoluene;Cc1ccccc1Br|o-bromotoluene
+## puzzle carbonyl과 그 식구 | 40 | acid, ester, amide 가려내기
+CC(=O)Cl|acetyl chloride;CC(=O)OC(C)=O|acetic anhydride;CC(=O)OCC|ethyl acetate;CC(=O)NC|N-methylacetamide;O=C(Cl)c1ccccc1|benzoyl chloride;COC(=O)c1ccccc1|methyl benzoate;NC(=O)c1ccccc1|benzamide;O=C1CCCO1|butyrolactone;O=C1CCCCC1|cyclohexanone;O=C1CCCC=C1|cyclohex-2-enone;C=CC(C)=O|methyl vinyl ketone;CCOC(=O)CC(C)=O|ethyl acetoacetate;OC(=O)CC(=O)O|malonic acid;OC(=O)CCCCC(=O)O|adipic acid;CC(O)CC=O|3-hydroxybutanal;CC=CC=O|but-2-enal

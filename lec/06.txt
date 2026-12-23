@@ -1,0 +1,146 @@
+## 15
+= 빠져나가면 이중결합이 남아요 | What elimination means | after:-1
+- 들어오는 대신 빼 가요 :: 14번에서는 친핵체가 탄소를 공격했어요. 그런데 같은 물질이 옆 탄소의 H를 떼어 갈 수도 있어요. 그러면 H와 이탈기가 함께 빠지고 그 자리에 이중결합이 생겨요. 이것이 *elimination*(제거)이에요.
+X CC(Br)C ; NaOCH2CH3 ; CC=C ; ethanol, 가열
+- alpha와 beta :: 이탈기가 붙은 탄소를 *alpha* carbon, 그 바로 옆을 *beta* carbon이라고 해요. 떼이는 것은 beta 탄소의 H예요. beta H가 없으면 제거는 일어날 수 없어요. 문제를 보면 beta H부터 찾으세요.
+f ~CC(Br)CC!!1=alpha;0,3=beta::2-bromobutane
+- 무엇이 사라졌나 :: 반응물과 생성물을 견주면 HBr 하나가 빠졌어요. 그래서 이 반응을 dehydrohalogenation이라고도 해요. 물이 빠지면 dehydration이에요. 탄소 수는 그대로예요.
+Q CH3CH2Br에서 HBr이 빠지면 남는 것은? ; CH2=CH2 ; CH3CH3 ; HC≡CH
+! 이탈기가 붙은 탄소가 alpha, 그 옆이 beta예요. beta의 H와 이탈기가 빠지고 그 사이에 이중결합이 생겨요.
+W alpha carbon|이탈기가 붙은 탄소|제거에서는 여기와 beta 사이에 이중결합이 생겨요.|~CC(Br)CC!*1
+W beta carbon|alpha 바로 옆 탄소|여기의 H가 떼여요.|~CC(Br)CC!*0,3
+= 어느 쪽 H가 빠질까 | Zaitsev and Hofmann | after:2
+- beta가 둘이면 생성물도 둘 :: 2-bromobutane은 양옆에 beta 탄소가 있어요. 왼쪽 H가 빠지면 but-1-ene, 오른쪽이 빠지면 but-2-ene이에요. 둘 다 생기지만 양이 달라요. 더 많이 생기는 쪽이 major product예요.
+f ~C=CCC::but-1-ene, 적음 && C/C=C/C::but-2-ene, 많음
+- Zaitsev: 더 많이 붙은 쪽 :: 이중결합의 두 탄소에 붙은 탄소가 많을수록 alkene이 편해요. 그래서 보통은 더 많이 붙은 alkene이 주로 나와요. 이것이 *Zaitsev rule*이에요. H가 적은 beta 탄소에서 빠진다고 기억해도 돼요.
+t 붙은 탄소 수|이름|편한 정도 // 1개|monosubstituted|가장 덜 // 2개|disubstituted|조금 // 3개|trisubstituted|더 // 4개|tetrasubstituted|가장
+- Hofmann: 큰 염기는 바깥 H :: 염기가 아주 크면 안쪽 H까지 손이 안 닿아요. 그래서 바깥쪽의 덜 붙은 alkene이 주로 나와요. 이것을 *Hofmann product*라고 해요. 덩치 큰 염기의 대표는 *t-BuOK*, 곧 potassium tert-butoxide예요.
+t 염기|크기|주로 나오는 것 // NaOCH2CH3|작음|Zaitsev, 더 붙은 쪽 // t-BuOK|큼|Hofmann, 덜 붙은 쪽
+Q 2-bromo-2-methylbutane에 t-BuOK를 쓰면 주로 나오는 것은? ; 2-methylbut-1-ene ; 2-methylbut-2-ene ; 2-methylbutane
+! 작은 염기면 더 많이 붙은 Zaitsev, 큰 t-BuOK면 덜 붙은 Hofmann이 주로 나와요.
+W Hofmann product|덜 붙은 alkene|큰 염기를 쓰거나 이탈기가 나쁠 때 주로 나와요.|~C=CCC
+W disubstituted|탄소가 둘 붙은|이중결합에 붙은 탄소의 수예요.|~CC=CC
+W trisubstituted|탄소가 셋 붙은|이중결합에 붙은 탄소의 수예요.|~CC(C)=CC
+W major product|주생성물|가장 많이 생기는 것이에요.|
+W minor product|부생성물|함께 조금 생기는 것이에요.|
+= E2의 자리 맞추기 | Geometry of E2 | after:3
+- 정반대에 있어야 해요 :: E2는 한꺼번에 일어나요. H를 떼며 남은 전자가 이탈기를 밀어내야 하니, H와 이탈기가 한 평면에서 서로 정반대에 있어야 해요. 이 자세를 *anti-periplanar*라고 해요. Newman 그림에서 이면각이 180°예요.
+f @e2::H와 Br이 정반대
+- 고리에서는 둘 다 axial :: cyclohexane 고리에서는 H와 이탈기가 둘 다 axial일 때만 정반대가 돼요. 이것을 trans-diaxial이라고 해요. 이탈기가 equatorial이면 의자를 뒤집어 axial로 만든 다음에야 반응해요.
+F 이탈기를 axial에 놓은 의자를 그려요 > 옆 탄소에서 반대쪽 axial에 H가 있는지 봐요 > 있는 쪽에서만 이중결합이 생겨요
+- 그래서 cis와 trans가 정해져요 :: 정반대 자세에서 빠지므로, 처음 분자의 R과 S에 따라 생기는 alkene이 cis인지 trans인지 정해져요. 돌려서 anti를 맞춘 다음 그대로 눌러 펴면 답이 보여요. 이런 반응을 stereospecific이라고 해요.
+Q E2에서 H와 이탈기의 이면각은? ; 180° ; 60° ; 0°
+! E2는 H와 이탈기가 정반대일 때 일어나요. 의자에서는 둘 다 axial이어야 해요.
+W dehydration|탈수|H와 OH가 물로 빠지며 이중결합이 생기는 반응이에요.|~CC=C
+W dehydrohalogenation|HX가 빠지는 제거|H와 halogen이 빠지며 이중결합이 생겨요.|~CC=C
+= alcohol에서 물 빼기 | Dehydration of alcohols | after:5
+- 산이 신발을 신겨요 :: OH는 그대로는 못 떠나지만 H2SO4가 H⁺를 붙여 주면 물로 떠나요. 남은 carbocation 옆의 H가 빠지면 alkene이에요. 3차 alcohol이 가장 쉬워요. carbocation을 거치니 자리옮김도 조심해야 해요.
+F OH가 H⁺를 받아 OH2⁺가 돼요 > 물이 떠나고 carbocation이 생겨요 > 옆의 H⁺가 빠지며 이중결합이 생겨요 > H⁺가 돌아와요. 산은 촉매예요
+X CC(C)(O)CC ; H2SO4 ; CC(C)=CC+O ; 가열
+- 자리옮김 없이: POCl3 :: POCl3와 pyridine을 쓰면 carbocation 없이 E2로 물이 빠져요. 산에 약한 분자나 2차 alcohol에 좋아요. 답은 같은 Zaitsev alkene인데 자리옮김이 없어요.
+t 시약|길|자리옮김 // H2SO4, 가열|E1|있을 수 있음 // POCl3, pyridine|E2|없음
+Q 산으로 물을 뺄 때 가장 쉬운 alcohol은? ; 3차 ; 2차 ; 1차
+! 산은 OH를 물로 바꿔 떠나게 해요. POCl3와 pyridine은 자리옮김 없이 물을 빼요.
+W POCl3|자리옮김 없이 물을 빼는 시약|pyridine과 함께 써서 alcohol을 alkene으로 바꿔요.|
+W concerted|한꺼번에 일어나는|중간체 없이 한 걸음에 끝나는 것이에요.|@back
+## 16
+= π 전자가 먼저 손을 내밀어요 | Why alkenes react | after:-1
+- 이번에는 분자가 친핵체 :: 지금까지는 OH⁻ 같은 시약이 탄소를 공격했어요. alkene은 거꾸로예요. 약하게 붙잡힌 π 전자를 내줄 수 있어서 alkene 자신이 nucleophile이 돼요. 상대는 H⁺처럼 전자가 모자란 *electrophile*이에요.
+f @over:pi::위아래로 드러난 π 전자
+- π 하나가 σ 둘로 :: 약한 π 하나를 열고 σ 둘을 얻어요. σ가 더 세니 에너지를 벌어요. 그래서 첨가 반응은 대개 잘 일어나요. 이중결합의 두 탄소에 하나씩 새로 붙는다고 보면 돼요.
+X C=C ; HBr ; CCBr
+- 제거의 반대예요 :: 15번의 제거는 HBr을 빼서 이중결합을 만들었어요. 첨가는 HBr을 붙여 이중결합을 없애요. 염기와 열을 쓰면 제거, HBr 같은 산을 쓰면 첨가 쪽으로 가요.
+t 반응|무엇이 되나|조건 // *elimination*|halide가 alkene으로|센 염기, 가열 // *addition*|alkene이 halide로|HBr, 상온
+! alkene은 π 전자를 내주는 친핵체예요. 약한 π 하나를 열어 센 σ 둘을 얻으니 잘 붙어요.
+= 어느 탄소에 H가 붙나 | Predicting the product | after:3
+- 두 가지로 붙을 수 있어요 :: propene에 HBr이 붙으면 Br이 끝에 갈 수도, 가운데 갈 수도 있어요. 실제로는 거의 가운데로만 가요. H가 먼저 붙고 남은 carbocation이 편한 쪽을 고르기 때문이에요.
+f C[CH+]C::H가 끝에 붙으면 2차 && CC[CH2+]::가운데 붙으면 1차, 안 생김
+- 답을 찾는 차례 :: *Markovnikov rule*(마르코브니코프 규칙)을 "H는 H가 많은 탄소로"라고 외우지만, 까닭으로 풀면 어떤 문제도 풀려요.
+F 이중결합의 두 탄소를 찾아요 > H⁺를 한쪽에 붙여 보고 남은 +가 몇 차인지 봐요 > 더 편한 carbocation을 골라요 > 바로 옆으로 옮겨 더 편해지는지 봐요 > 그 자리에 Br⁻를 붙여요
+- 자리옮김이 숨은 문제 :: 3-methylbut-1-ene에 HCl을 붙이면 2차 carbocation이 생겨요. 바로 옆이 3차 탄소라 H가 옮겨 와 3차가 돼요. 그래서 Cl이 뜻밖의 자리에 붙은 것이 섞여 나와요.
+X C=CC(C)C ; HCl ; CC(Cl)C(C)C+CCC(C)(C)Cl
+Q 2-methylpropene에 HBr이 붙으면? ; 2-bromo-2-methylpropane ; 1-bromo-2-methylpropane ; 2-bromobutane
+! H⁺를 붙여 더 편한 carbocation을 만들고, 옮겨서 더 편해지는지 본 다음 음이온을 붙여요.
+W regioselective|한쪽 자리로 주로 붙는|두 자리 가운데 하나를 골라 반응하는 것이에요.|~CC(C)Br
+= 더 붙이는 반응들 미리 보기 | A map of additions | after:4
+- 붙는 것만 달라요 :: alkene에 붙는 반응은 많지만 틀은 같아요. 무엇이 붙는지, 어느 탄소에, 어느 면에 붙는지 셋만 보면 돼요. 21번과 22번에서 하나씩 자세히 배워요. 지금은 이름만 익혀 두세요.
+t 시약|붙는 것|배우는 곳 // HBr|H와 Br|16번 // H2O, H⁺|H와 OH|21번 // Br2|Br과 Br|21, 22번 // H2, Pd|H와 H|22번
+- Br2가 붙을 때의 고리 :: Br2는 carbocation 대신 Br이 두 탄소에 걸친 삼각 고리를 만들어요. 이것을 *bromonium ion*이라고 해요. 고리가 한쪽 면을 막으니 다음 것은 반대쪽 면에서만 들어와요. 그래서 두 Br이 서로 반대 면에 붙어요. 이것이 anti addition이에요.
+X C1=CCCCC1 ; Br2 ; Br[C@H]1CCCC[C@@H]1Br ; CH2Cl2
+- 물이 함께 있으면 :: Br2를 물속에서 쓰면 두 번째로 물이 들어와 OH가 붙어요. 이웃한 두 탄소에 Br과 OH가 있는 이 물질을 *halohydrin*이라고 해요. OH는 더 많이 붙은 탄소로 가요.
+X CC(C)=C ; Br2 ; CC(C)(O)CBr ; H2O
+- 과산화물이 있으면 거꾸로 :: HBr에 ROOR 같은 *peroxide*를 조금 넣으면 radical로 일어나요. 그러면 Br이 H가 많은 끝 탄소에 붙어요. Markovnikov와 반대라 *anti-Markovnikov*라고 해요. HCl이나 HI는 이렇게 되지 않아요.
+t 조건|Br이 가는 곳|거치는 것 // HBr|더 많이 붙은 탄소|carbocation // HBr, ROOR|덜 붙은 탄소|radical
+Q propene에 HBr과 ROOR를 쓰면? ; 1-bromopropane ; 2-bromopropane ; propane
+! Br2는 bromonium 고리를 거쳐 anti로 붙고, 물속이면 halohydrin이 돼요. HBr에 ROOR가 있으면 Br이 끝으로 가요.
+W bromohydrin|이웃한 탄소에 Br과 OH가 있는 것|물속에서 Br2가 붙으면 생겨요.|~CC(C)(O)CBr
+W peroxide|O–O 결합이 있는 것|ROOR라고 적어요. 쉽게 끊어져 radical을 만들어요.|~COOC
+W ROOR|peroxide|HBr과 함께 쓰면 Br이 끝 탄소로 가요.|~COOC
+## 17
+= 에너지로 보는 반응 | Energy and reactions | after:-1
+- 두 질문은 서로 달라요 :: 반응에는 질문이 둘 있어요. "될까?"와 "얼마나 빨리 될까?"예요. 앞의 것은 처음과 끝의 높이 차이가 정해요. 뒤의 것은 가운데 언덕의 높이가 정해요. 종이가 타면 훨씬 편해지지만 불을 붙이지 않으면 그대로인 것처럼, 둘은 따로예요.
+t 질문|정하는 것|기호 // 될까?|처음과 끝의 차이|ΔG° // 얼마나 빨리?|언덕의 높이|ΔG‡
+f @ep:20,출발;80,언덕;-20,도착::
+- 네 가지 반응 :: 유기화학의 반응은 모양으로 보면 네 가지뿐이에요. 앞으로 만날 수백 가지가 모두 이 넷 안에 있어요.
+t 이름|무슨 일|예 // *addition*|둘이 하나로|C=C + HBr // *elimination*|하나가 둘로|물 빼기 // *substitution*|바꿔 끼우기|SN2 // *rearrangement*|안에서 자리만 바꿈|hydride shift
+! 처음과 끝의 차이는 "될까"를, 언덕의 높이는 "얼마나 빨리"를 정해요.
+= ΔG, ΔH, ΔS 풀어 보기 | Unpacking free energy | after:1
+- 식 하나에 둘이 들어 있어요 :: ΔG° = ΔH° − TΔS°예요. ΔH°는 결합이 세졌는지, ΔS°는 더 어질러졌는지를 나타내요. 둘을 합친 ΔG°가 −면 저절로 되는 쪽이에요. T는 절대 온도예요.
+t 기호|이름|−일 때 // ΔH°|*enthalpy*, 열|열을 내놓음, *exothermic* // ΔS°|*entropy*, 어질러짐|덜 어질러짐 // ΔG°|free energy|잘 됨, *exergonic*
+- 결합을 세어 ΔH 구하기 :: 끊은 결합의 에너지를 더하고, 만든 결합의 에너지를 빼면 ΔH°예요. 센 결합을 만들고 약한 결합을 끊으면 −가 나와요. 끊는 데 드는 이 값을 *bond dissociation energy*, 줄여서 BDE라고 해요.
+F 끊어진 결합을 모두 적고 더해요 > 새로 생긴 결합을 모두 적고 더해요 > 끊은 것에서 만든 것을 빼요 > −면 열이 나와요
+- 온도가 뒤집을 때 :: 분자 하나가 둘로 나뉘면 더 어질러져 ΔS°가 +예요. T가 크면 −TΔS°가 큰 −가 되어 잘 돼요. 그래서 가열하면 제거가 치환보다 유리해져요. 제거는 조각이 더 많이 나오기 때문이에요.
+Q 하나가 둘로 나뉘는 반응의 ΔS°는? ; + ; − ; 0
+- ΔG°와 Keq :: ΔG°가 −면 Keq가 1보다 커서 생성물이 많아요. 상온에서 ΔG°가 약 −5.7 kJ/mol이 될 때마다 Keq가 10배 커져요. 숫자가 작아 보여도 차이가 커요.
+t ΔG°(kJ/mol)|Keq|생성물 // 0|1|50% // −5.7|10|91% // −11.4|100|99%
+! ΔG° = ΔH° − TΔS°. −면 잘 되는 쪽이에요. 끊은 결합에서 만든 결합을 빼면 ΔH°예요.
+W enthalpy|엔탈피|반응에서 드나드는 열이에요. −면 열을 내놓아요.|
+W exothermic|열을 내놓는|ΔH가 −인 반응이에요.|@ep:20,출발;70,언덕;-20,도착
+W endothermic|열을 빨아들이는|ΔH가 +인 반응이에요.|@ep:0,출발;80,언덕;40,도착
+W BDE|결합을 끊는 데 드는 에너지|bond dissociation energy의 줄임말이에요. 클수록 센 결합이에요.|@bar:C–C,377;C–H,421;O–H,440|
+W spontaneous|저절로 되는 쪽인|ΔG가 −인 것이에요. 빠르다는 뜻은 아니에요.|
+= 에너지 그림 읽기 | Reading energy diagrams | after:3
+- 언덕 꼭대기와 골짜기 :: 언덕 꼭대기가 *transition state*(전이 상태), 언덕 사이의 골짜기가 *intermediate*(중간체)예요. 꼭대기는 스쳐 지나가는 순간이라 잡을 수 없고, 골짜기는 짧게나마 머무르는 진짜 물질이에요.
+f @ep:0,출발;80,TS 1;45,중간체;60,TS 2;-15,도착::두 걸음 반응
+t 이름|자리|잡을 수 있나 // transition state|꼭대기|아니요 // intermediate|골짜기|짧게 있음
+- 걸음 수 세기 :: 언덕의 수가 걸음의 수예요. 언덕이 둘이면 두 걸음, 중간체는 하나예요. 언덕 n개면 골짜기는 n−1개예요.
+- 가장 느린 걸음 :: 가장 높은 꼭대기를 넘는 걸음이 가장 느려요. 이것이 *rate-determining step*(속도 결정 단계)이에요. 줄여서 RDS예요. 여러 걸음이어도 전체 속도는 이 걸음이 정해요. 고속도로에서 가장 좁은 곳이 전체 흐름을 정하는 것과 같아요.
+Q 에너지 그림에 언덕이 3개면 중간체는? ; 2개 ; 3개 ; 4개
+- 촉매는 언덕만 낮춰요 :: *catalyst*(촉매)는 더 낮은 새 길을 내줘요. 처음과 끝의 높이는 그대로예요. 그래서 빨라지기만 하고 생성물의 비율, 곧 Keq는 바뀌지 않아요.
+- Hammond: 꼭대기는 가까운 쪽을 닮아요 :: 꼭대기는 눈에 안 보여요. 그런데 높이가 비슷한 이웃을 닮는다는 짐작이 *Hammond postulate*예요. 올라가는 걸음이면 꼭대기가 생성물 쪽을, 내려가는 걸음이면 반응물 쪽을 닮아요. 앞의 것을 late, 뒤의 것을 early라고 해요.
+t 걸음|꼭대기의 자리|닮은 것 // 에너지를 빨아들임|늦음, late|생성물 // 에너지를 내놓음|이름, early|반응물
+! 꼭대기는 전이 상태, 골짜기는 중간체예요. 가장 높은 꼭대기가 속도를 정하고, 촉매는 언덕만 낮춰요.
+W RDS|속도 결정 단계|rate-determining step의 줄임말이에요. 가장 느린 걸음이에요.|@ep:0,출발;80,RDS;45,중간체;60,TS 2;-15,도착
+W late transition state|생성물을 닮은 꼭대기|에너지를 빨아들이는 걸음에서 나와요.|@ep:0,출발;80,언덕;60,도착
+W early transition state|반응물을 닮은 꼭대기|에너지를 내놓는 걸음에서 나와요.|@ep:60,출발;80,언덕;0,도착
+## 18
+= 고리가 힘들어하는 까닭 | Strain in rings | after:0
+- 불편함 셋을 더해요 :: 고리의 불편함은 셋에서 와요. 각도가 안 맞는 *angle strain*, 이웃 결합이 겹치는 *torsional strain*, 고리 안에서 서로 부딪히는 *steric strain*이에요. 모두 더한 것이 *ring strain*이에요.
+t 이름|까닭|심한 고리 // angle strain|109.5°에서 벗어남|삼각, 사각 // torsional strain|결합이 겹쳐 보임|삼각, 사각 // steric strain|H끼리 부딪힘|8에서 11각
+- 고리마다 견주기 :: 삼각형은 60°, 사각형은 90°로 눌려 있어 많이 힘들어요. 오각형은 살짝 접힌 봉투 모양이라 조금 힘들고, 육각형은 의자 모양이라 0이에요.
+f @bar:3각,115;4각,110;5각,26;6각,0;7각,26;8각,40|::ring strain(kJ/mol)
+- Baeyer가 틀린 곳 :: 옛날 화학자 Baeyer는 고리가 모두 평평하다고 생각했어요. 그러면 육각형도 힘들어야 하죠. 실제로는 고리가 접혀서 각도를 맞춰요. 평평한 것은 삼각형뿐이에요.
+- 배 모양은 왜 불편할까 :: 의자를 뒤집다 보면 잠깐 배 모양이 돼요. *boat*는 뱃머리의 두 H가 부딪히고 옆 결합이 겹쳐요. 살짝 비튼 *twist-boat*가 조금 나아요. 그래도 의자보다 23 kJ/mol쯤 높아서 거의 안 보여요.
+t 자세|불편한 정도 // *chair*|0 // *twist-boat*|약 23 // *boat*|약 29 // half-chair|약 45, 넘는 언덕
+Q ring strain이 없는 고리는? ; cyclohexane ; cyclobutane ; cyclopropane
+! 삼각과 사각 고리는 각이 눌려 힘들고, 육각 고리는 의자로 접혀 편해요. 배 모양은 의자보다 불편해요.
+W boat|배 모양|의자를 뒤집을 때 잠깐 지나는 불편한 자세예요.|
+W twist-boat|비튼 배 모양|배보다 조금 편하지만 의자보다는 불편해요.|
+W cyclopropane|삼각 고리|각이 60°로 눌려 가장 힘든 고리예요.|~C1CC1
+W diaxial|둘 다 axial인|가지 둘이 모두 위아래로 선 모습이에요.|@ch:a:0
+W diequatorial|둘 다 equatorial인|가지 둘이 모두 옆으로 뻗어 가장 편해요.|@ch:e:0
+= 가지 둘을 의자에 놓기 | Placing two groups on a chair | after:2
+- 위아래부터 적어요 :: 평평하게 그린 고리의 쐐기는 위, 점선은 아래예요. 의자의 각 탄소에는 위쪽 자리와 아래쪽 자리가 하나씩 있어요. 위쪽 자리가 axial인지 equatorial인지는 탄소마다 번갈아 바뀌어요.
+t 탄소|위쪽 자리|아래쪽 자리 // 1번|axial|equatorial // 2번|equatorial|axial // 3번|axial|equatorial // 4번|equatorial|axial
+- 표로 바로 찾기 :: cis는 둘 다 위, trans는 하나는 위 하나는 아래예요. 위 표에 넣으면 아래가 나와요. 외우지 말고 한 번 만들어 보세요.
+t 자리|cis|trans // 1,2|하나 ax, 하나 eq|둘 다 eq 또는 둘 다 ax // 1,3|둘 다 eq 또는 둘 다 ax|하나 ax, 하나 eq // 1,4|하나 ax, 하나 eq|둘 다 eq 또는 둘 다 ax
+- 어느 쪽이 더 편할까 :: 둘 다 equatorial이 되는 쪽이 가장 편해요. 1,2와 1,4는 trans가, 1,3은 cis가 편해요. 크기가 다르면 큰 가지를 equatorial에 두는 의자를 고르세요.
+Q cis-1,3-dimethylcyclohexane의 편한 의자에서 CH3 둘은? ; 둘 다 equatorial ; 둘 다 axial ; 하나씩
+- tert-butyl은 자물쇠 :: tert-butyl은 너무 커서 언제나 equatorial이에요. 이 가지가 있으면 의자가 뒤집히지 못해요. 그래서 다른 가지의 자리도 저절로 정해져요. 문제에 t-Bu가 보이면 이것부터 놓으세요.
+! 위쪽 자리는 ax, eq가 번갈아요. 1,2와 1,4는 trans, 1,3은 cis일 때 둘 다 equatorial이 돼요. t-Bu는 언제나 equatorial이에요.
+= 붙은 두 고리: decalin | Fused chairs
+- 의자 둘이 변을 함께 써요 :: cyclohexane 둘이 변 하나를 함께 쓴 것이 decalin이에요. 이음매의 H 둘이 같은 쪽이면 cis, 반대쪽이면 trans예요.
+f ~C1CCC2CCCCC2C1!*3,8::이음매 탄소 둘
+- trans는 뒤집히지 않아요 :: trans-decalin은 두 고리가 서로의 equatorial에 붙어 납작하고 단단해요. 뒤집으려면 고리가 끊어져야 해서 못 뒤집어요. cis-decalin은 꺾여 있고 뒤집을 수 있어요. trans가 11 kJ/mol쯤 더 편해요. 스테로이드가 trans로 이어져 있어요.
+t 견줄 점|trans-decalin|cis-decalin // 이음매 H|반대쪽|같은 쪽 // 모양|납작함|꺾임 // 뒤집기|안 됨|됨 // 편한 정도|더 편함|11 kJ/mol 높음
+! trans-decalin은 납작하고 뒤집히지 않아요. cis보다 더 편해요.

@@ -1,0 +1,32 @@
+## charge
+5|C[N+](C)(C)C|tetramethylammonium ion
+5|C[O-]|methoxide ion
+5|C[NH3+]|methylammonium ion
+5|CC(=O)[O-]|acetate ion
+5|C[OH2+]|양성자가 붙은 methanol
+5|C[N+](=O)[O-]|nitromethane
+5|CC#[C-]|propynide ion
+5|C[C+](C)C|tert-butyl cation
+5|C=[NH2+]|methaniminium ion
+5|CC#[N+]C|N-methylacetonitrilium ion
+5|C[O+](C)C|trimethyloxonium ion
+5|[N-]=[N+]=NC|methyl azide
+5|C[N+](C)(C)[O-]|trimethylamine N-oxide
+5|[C-]#[O+]|carbon monoxide
+6|CC(=[OH+])C|양성자가 붙은 acetone
+6|C=C[CH2+]|allyl cation의 한 그림
+6|C=CC=[OH+]|양성자가 붙은 acrolein
+6|C=C[O-]|vinyl alkoxide, enolate의 한 그림
+6|[CH2-]C(C)=O|enolate의 다른 그림
+6|C[O+]=CC|메틸 vinyl oxonium 그림
+6|NC(=[NH2+])N|guanidinium ion의 한 그림
+6|CC([NH-])=O|acetamide가 H⁺를 잃은 그림
+6|[CH2-]C=[OH+]|vinyl alcohol의 다른 그림
+8|CC(=O)C=C[O-]|안정한 enolate의 한 그림
+13|CC[OH+]C|양성자가 붙은 ether
+13|CC([OH2+])C|양성자가 붙은 propan-2-ol
+37|CC(C)=[NH+]C|iminium ion
+37|CC(C)([O-])OC|C=O에 methoxide가 붙은 중간체
+40|CC([O-])(OC)O|ester에 OH⁻가 붙은 중간체
+45|CC[N+](CC)(CC)CC|tetraethylammonium ion
+45|CC[N+]#N|ethanediazonium ion

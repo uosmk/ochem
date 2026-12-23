@@ -1,9 +1,10 @@
 'use strict';
 // 글자(화학식·용어)와 분자 그림을 그리는 도구
 // C3H8 → 아래첨자, sp3 → 위첨자, NH4+ → 전하. 글은 항상 글자로만 넣음
-const FORM=/(?<=OAc\))2|\bsp([23])\b|\bpKa\b|(?<![A-Za-z])(?!\(SN[12])(?:(?:\(?(?:Cl|Br|Na|Li|Mg|Al|Fe|Os|Hg|[CHNOSPFIKB])\d{0,2}\)?\d{0,2}){2,}|(?:H|Br|Cl|O|N|I|F)2)(?![a-z\d])([+]|-(?=[\s,.)이가은는을를의과와]|$))?/g;
+const FORM=/(?<=OAc\))2|(?<![\w.])[1-5][spdf]\d{1,2}(?![\w])|\bsp([23])\b|\bpKa\b|(?<![A-Za-z])(?!\(SN[12])(?:(?:\(?(?:Cl|Br|Na|Li|Mg|Al|Fe|Os|Hg|Cr|Mn|Zn|Pd|Pt|Cu|Sn|Ce|Ag|Cs|Si|Ti|Ca|Ph|Et|Me|Bu|Ac|R'?|[CHNOSPFIKBD])\d{0,2}\)?\d{0,2}){2,}|(?:H|Br|Cl|O|N|I|F)2)(?![a-z\d])([+]|-(?=[\s,.)이가은는을를의과와]|$))?/g;
 function rich(el,t){t=String(t);el.textContent='';let at=0;const add=(x,tag)=>{if(x)el.append(tag?Object.assign(document.createElement(tag),{textContent:x}):x)};
   for(const m of t.matchAll(FORM)){add(t.slice(at,m.index));at=m.index+m[0].length;
+    if(/^[1-5][spdf]\d/.test(m[0])){add(m[0].slice(0,2));add(m[0].slice(2),'sup');continue}
     if(/^SN[12]/.test(m[0])){add('S');add('N','sub');add(m[0].slice(2));continue}if(m[0]==='pKa'){add('pK');add('a','sub');continue}
     if(m[1]){add('sp');add(m[1],'sup');continue}
     const ch=m[2]||'';for(const p of m[0].slice(0,m[0].length-ch.length).split(/(\d+)/))add(p,/^\d/.test(p)&&'sub');add(ch&&(ch==='-'?'−':ch),'sup')}
@@ -15,6 +16,7 @@ const COL=Object.fromEntries('C H B P S SI'.split(' ').map(k=>[k,'currentColor']
 function parses(s){let ok=false;try{window.SmilesDrawer.parse(s,()=>{ok=true},()=>{})}catch{}return ok}
 // 구조식으로 못 그리는 Newman 투영과 의자형
 function special(k){
+  {const i=k.indexOf(':'),f=PICS[i<0?k:k.slice(0,i)];if(f)return f(i<0?'':k.slice(i+1))}
   if(k.startsWith('m:')){const[,i,n]=k.split(':');const st=ARW[+i].st;return mech({...st,R:st.R.slice(0,+n),lp:1})}
   if(k.startsWith('en:')){const two=k[3]==='2',E=document.createElementNS('http://www.w3.org/2000/svg','svg'),t=(x,y,s,c='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="13" font-weight="600" fill="${c}">${s}</text>`;
     E.setAttribute('viewBox','0 0 270 132');E.innerHTML='<path d="M14 8V118H262" fill="none" stroke="var(--edge)" stroke-width="1.4"/>'+(two?'<path d="M22 84H52C74 84 78 24 98 24S120 62 138 62S154 40 170 40S196 100 218 100H250" fill="none" stroke="currentColor" stroke-width="2"/>'+t(98,17,'TS 1','var(--no)')+t(172,33,'TS 2','var(--no)')+t(138,80,'중간체','var(--link)')+t(40,102,'출발')+t(236,92,'도착'):'<path d="M22 76H58C92 76 98 26 126 26S172 100 206 100H250" fill="none" stroke="currentColor" stroke-width="2"/><path d="M126 30V76" stroke="var(--link)" stroke-width="1.4" stroke-dasharray="4 4"/><path d="M62 76H134" stroke="var(--edge)" stroke-width="1" stroke-dasharray="3 3"/>'+t(126,19,'TS','var(--no)')+t(198,46,'언덕 높이','var(--link)')+t(40,95,'출발')+t(230,92,'도착'));return E}
@@ -37,8 +39,9 @@ function special(k){
   const v=document.createElementNS('http://www.w3.org/2000/svg','svg');v.setAttribute('viewBox',box);v.innerHTML=h;return v}
 function mol(el,s,max,bare){
   if(s?.[0]==='~'){s=s.slice(1);bare=true}
+  if(s&&s[0]!=='@'&&!s.includes('[H]')&&/[@\/\\c[]/.test(s.replace(/Cl/g,''))&&drawXY(el,s,max,{bare,big:1}))return;
   if(s&&s[0]!=='@'&&!/[@\/\\c]|\[H\]/.test(s.replace(/Cl/g,'')))return fig(el,(bare?'~':'')+s+'!',max);
-  if(s?.[0]==='@'){const v=special(s.slice(1)),b=v.getAttribute('viewBox').split(' ');v.setAttribute('height',max);v.setAttribute('width',max*b[2]/b[3]);el.replaceChildren(v);el.hidden=false;return}
+  if(s?.[0]==='@'){const v=special(s.slice(1)),b=v.getAttribute('viewBox').split(' ');if(v.dataset.wide){const W=el.clientWidth||300,k=Math.min((v.dataset.max||(innerHeight>=740&&!window.figFit?Math.max(max,170):max)*1.0)/b[3],W/b[2],1.5);v.setAttribute('width',b[2]*k);v.setAttribute('height',b[3]*k)}else{v.setAttribute('height',max);v.setAttribute('width',max*b[2]/b[3])}el.replaceChildren(v);el.hidden=false;return}
   el.replaceChildren();el.hidden=!s;if(!s||!window.SmilesDrawer)return;
   try{SmilesDrawer.parse(s,tree=>{
     const full=s.includes('[H]'),d=new SmilesDrawer.SvgDrawer({width:300,height:150,compactDrawing:false,terminalCarbons:!bare,explicitHydrogens:full,bondThickness:1.1,themes:{app:COL}});
@@ -93,31 +96,36 @@ function graph(s){let g=null;const d=new SmilesDrawer.SvgDrawer({width:300,heigh
   for(const p of P)p.h=p.e==='H'?0:p.bh!=null?p.bh:p.ar?(p.e==='C'?3-p.d:0):Math.max(0,HV[p.e]-p.n);return{P,E}}
 function fig(el,code,max,o={}){
   if(code[0]==='@'||!code.includes('!')&&!o.tap&&code[0]!=='+')return mol(el,code,max);
-  let[s,fl='']=code.split('!');let bare=s[0]==='~';const full=s[0]==='+';if(bare||full)s=s.slice(1);if(fl.includes('n'))bare=true;if(full)s=chem(s).full;
+  let[s,fl='',lab3='']=code.split('!');let bare=s[0]==='~';const full=s[0]==='+';if(bare||full)s=s.slice(1);if(fl.includes('n'))bare=true;if(full)s=chem(s).full;
   const g=graph(s);if(!g){el.hidden=true;return}const{P,E}=g,exp=full||s.includes('[H]'),num=/n/.test(fl),hid=/h/.test(fl),lp=/l/.test(fl),HH=/H/.test(fl),star=(fl.match(/\*([\d,]+)/)||[])[1];
   if(exp)line(P,E);const k=hid?1.55:1,heavy=P.map((_,i)=>i).filter(i=>P[i].e!=='H'),on=new Set([...(star?star.split(',').map(i=>heavy[+i]):[]),...(HH?P.map((_,i)=>i).filter(i=>P[i].e==='H'):[])]);
-  for(const p of P){p.x*=exp?k:-k;p.y*=k} // 첫 탄소가 왼쪽에 오게
-  const lab=p=>p.e!=='C'||exp||hid||p.c?p.e:(!bare&&p.d===1?'C':''),hs=p=>exp?0:lab(p)?p.h:0,sub=n=>n>1?'₀₁₂₃₄'[n]:'';
+  const real=P.map(p=>p.c);if(o.qs)P.forEach((p,i)=>{p.c=0});for(const p of P){p.x*=exp?k:-k;p.y*=k} // 첫 탄소가 왼쪽에 오게
+  const lab=p=>p.e!=='C'||exp||hid||p.c||(o.qs&&real[P.indexOf(p)])?p.e:(!bare&&p.d===1?'C':''),hs=p=>exp?0:lab(p)?p.h:0,sub=n=>n>1?'₀₁₂₃₄'[n]:'';
   // 글자가 오른쪽 이웃과 부딪히면 수소를 왼쪽에 적음
   const left=i=>{const nb=E.filter(e=>e.a===i||e.b===i).map(e=>P[e.a===i?e.b:e.a]);return nb.length>0&&nb.every(q=>q.x>P[i].x+4)};
   let bg='',h='',top='',box=[1e9,1e9,-1e9,-1e9];const grow=(x,y,r,q=r)=>{box=[Math.min(box[0],x-r),Math.min(box[1],y-q),Math.max(box[2],x+r),Math.max(box[3],y+q)]};
   for(const e of E){const a=P[e.a],b=P[e.b],L=Math.hypot(b.x-a.x,b.y-a.y),u=(b.x-a.x)/L,w=(b.y-a.y)/L,cut=p=>lab(p)?8.5:0;
     // 고리와 사슬의 두 번째 줄은 안쪽에 짧게
     for(let i=0;i<e.n;i++){const c=(i-(e.n-1)/2)*4;h+=`<path d="M${a.x+u*cut(a)-w*c} ${a.y+w*cut(a)+u*c}L${b.x-u*cut(b)-w*c} ${b.y-w*cut(b)+u*c}" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>`}}
+  const lpN=(p,i)=>{const v={N:5,O:6,C:4}[p.e]||0,u=p.n+(p.bh??p.h);return Math.max(0,Math.floor((v-real[i]-u)/2))};
   const free=ang=>{let best=-Math.PI/4,bd=-1;for(let a=0;a<24;a++){const t=-Math.PI/2+a*Math.PI/12,d=ang.length?Math.min(...ang.map(z=>Math.abs(Math.atan2(Math.sin(t-z),Math.cos(t-z))))):9;if(d>bd+1e-6){bd=d;best=t}}ang.push(best);return best};
+  const GR=lab3?lab3.split(';').map(x=>{const[a,b]=x.split('=');return[a.split(',').map(i=>heavy[+i]),b]}):[],GC=['var(--g1)','var(--g2)','var(--g3)','var(--g4)'];
+  GR.forEach(([I],k)=>{for(const e of E)if(I.includes(e.a)&&I.includes(e.b))bg+=`<path d="M${P[e.a].x} ${P[e.a].y}L${P[e.b].x} ${P[e.b].y}" stroke="${GC[k]}" stroke-width="24" stroke-linecap="round"/>`;for(const i of I){bg+=`<circle cx="${P[i].x}" cy="${P[i].y}" r="12" fill="${GC[k]}"/>`;grow(P[i].x,P[i].y,13)}});
   P.forEach((p,i)=>{const dirs=E.filter(e=>e.a===i||e.b===i).map(e=>{const q=P[e.a===i?e.b:e.a];return Math.atan2(q.y-p.y,q.x-p.x)});grow(p.x,p.y,on.has(i)?12:8);if(on.has(i))bg+=`<circle cx="${p.x}" cy="${p.y}" r="12" fill="var(--mark)"/>`;
     const t=lab(p),col=COL[p.e.toUpperCase()]||'currentColor';
     if(t){const H=hs(p),L=H&&left(i),ht=H?'H'+sub(H):'',w0=t.length>1?7:5;
       top+=`<text x="${p.x}" y="${p.y+5}" text-anchor="middle" font-size="14" font-weight="600" fill="${col}" class="halo${on.has(i)?' m':''}">${/^[A-Z][a-z]?$/.test(t)?t:''}</text>`;
       if(ht){const x=L?p.x-w0-1:p.x+w0+1;top+=`<text x="${x}" y="${p.y+5}" text-anchor="${L?'end':'start'}" font-size="14" font-weight="600" fill="${hid&&p.e==='C'?'var(--link)':col}" class="halo${on.has(i)?' m':''}">${ht}</text>`;grow(x+(L?-9:9),p.y,H>1?11:7,9)}
-      const duo=lp&&4-p.n===2&&dirs.length===2?Math.atan2(-dirs.reduce((z,d)=>z+Math.sin(d),0),-dirs.reduce((z,d)=>z+Math.cos(d),0)):null;
-      if(lp&&'NO'.includes(p.e))for(let j=0;j<Math.max(0,4-p.n);j++){const a=duo==null?free(dirs):duo+(j?.7:-.7),x=p.x+Math.cos(a)*12,y=p.y+Math.sin(a)*12;for(const z of[-3,3])top+=`<circle cx="${x-Math.sin(a)*z}" cy="${y+Math.cos(a)*z}" r="1.7" fill="${col}"/>`;grow(x,y,5)}
+      const duo=lp&&lpN(p,i)===2&&dirs.length===2?Math.atan2(-dirs.reduce((z,d)=>z+Math.sin(d),0),-dirs.reduce((z,d)=>z+Math.cos(d),0)):null;
+      if(lp&&('NO'.includes(p.e)||p.e==='C'&&real[i]<0))for(let j=0;j<lpN(p,i);j++){const a=duo==null?free(dirs):duo+(j?.7:-.7),x=p.x+Math.cos(a)*12,y=p.y+Math.sin(a)*12;for(const z of[-3,3])top+=`<circle cx="${x-Math.sin(a)*z}" cy="${y+Math.cos(a)*z}" r="1.7" fill="${col}"/>`;grow(x,y,5)}
       if(p.c&&!ht){const a=free(dirs),x=p.x+Math.cos(a)*13,y=p.y+Math.sin(a)*13;top+=`<text x="${x}" y="${y+4}" text-anchor="middle" font-size="13" font-weight="700" fill="${col}">${p.c>0?'+':'−'}</text>`;grow(x,y,6)}
       else if(p.c){const x=p.x+(ht&&!L?w0+(H>1?18:12):w0+3);top+=`<text x="${x}" y="${p.y-2}" font-size="11" font-weight="700" fill="${col}">${p.c>0?'+':'−'}</text>`;grow(x+4,p.y-6,5)}}
     if(num&&p.e==='C'){const a=free(dirs),x=p.x+Math.cos(a)*12,y=p.y+Math.sin(a)*12,no=P.slice(0,i+1).filter(q=>q.e==='C').length;
       top+=`<circle cx="${p.x}" cy="${p.y}" r="2.6" fill="var(--link)"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--link)">${no}</text>`;grow(x,y,7)}
   });
+  if(o.qs)P.forEach((p,i)=>{const c=o.qs[i]||0,w=o.ans?.[i]||0;if(!c&&!w)return;const dirs=E.filter(e=>e.a===i||e.b===i).map(e=>{const q=P[e.a===i?e.b:e.a];return Math.atan2(q.y-p.y,q.x-p.x)});if(hs(p)&&lab(p))dirs.push(left(i)?Math.PI:0);const a=free(dirs),x=p.x+Math.cos(a)*19,y=p.y+Math.sin(a)*19,v=o.ans?w:c,ok=!o.ans||c===w;top+=(v||!ok)?`<circle cx="${x}" cy="${y}" r="7.5" fill="${o.ans?(ok?'var(--ok)':'var(--no)'):v>0?'var(--no)':'var(--link)'}"/><text x="${x}" y="${y+4.6}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--bg)">${v>0?'+':v<0?'−':'0'}</text>`:'';grow(x,y,8)});
   if(o.tap)P.forEach((p,i)=>{top+=`<g class="hit" data-i="${i}" data-e="${p.e}" tabindex="0" role="button" aria-label="${p.e==='C'?'탄소 자리':p.e+' 글자'}"><circle cx="${p.x}" cy="${p.y}" r="13" fill="transparent"/></g>`});
   if(o.tap)for(const p of P)grow(p.x,p.y,14);
+  if(GR.length){const z=GR.map(([,t])=>[...t].reduce((a,c)=>a+(/[가-힣]/.test(c)?11:6.6),24)),wid=z.reduce((a,b)=>a+b,0),row=wid<=Math.max(180,box[2]-box[0]+20),cx=(box[0]+box[2])/2;let x=row?cx-wid/2:cx-Math.max(...z)/2,y=box[3]+14;GR.forEach(([,t],k)=>{top+=`<circle cx="${x+6}" cy="${y}" r="5" fill="${GC[k].replace(')','s)')}"/><text x="${x+15}" y="${y+4}" font-size="12" font-weight="600" fill="currentColor">${t}</text>`;grow(x+z[k]/2,y,z[k]/2,8);if(row)x+=z[k];else y+=17})}
   const v=document.createElementNS('http://www.w3.org/2000/svg','svg'),W=box[2]-box[0]+2,Hh=box[3]-box[1]+2,z=Math.min(max/Hh,(el.clientWidth||300)/W,o.tap?2.2:o.big?(hid?1.5:1.9):hid?1.15:1.35);
   v.setAttribute('viewBox',`${box[0]-1} ${box[1]-1} ${W} ${Hh}`);v.setAttribute('width',W*z);v.setAttribute('height',Hh*z);v.setAttribute('role',o.tap?'group':'img');v.setAttribute('aria-label','분자 구조 그림');v.innerHTML=bg+h+top;el.replaceChildren(v);el.hidden=false}
