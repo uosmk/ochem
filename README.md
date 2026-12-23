@@ -1,5 +1,7 @@
 # 유기화학1
 
+> 2026-12-23에 이사했어요. 앱은 https://haru-ochem.github.io/ 에서 열리고, 앞으로 고치는 곳은 `haru-ochem/haru-ochem.github.io` 저장소의 `main`이에요. 여기 `gh-pages`에는 공부 기록을 새 주소로 보내는 이사 페이지만 있으니 앱을 다시 올리지 마세요.
+
 하루 20분씩 유기화학을 처음부터 배우는 앱이에요. https://uosmk.github.io/ochem/ 를 Chrome으로 열고 설정의 "앱으로 설치"를 누르면 폰에 설치돼요.
 
 - 공부 기록은 폰 안(localStorage)에만 저장돼요. 주소를 공유해도 사람마다 기록이 따로예요. 로그인, 서버, 비밀번호, API 키가 없어요.
