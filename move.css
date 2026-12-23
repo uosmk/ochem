@@ -1,0 +1,4 @@
+:root { color-scheme: light dark; } * { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; display: grid; align-items: center; background: Canvas; color: CanvasText; font: 16px/1.5 system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; }
+main { width: 100%; max-width: 420px; margin: 0 auto; padding: 24px 16px; } h1 { margin: 0 0 8px; font-size: 22px; line-height: 1.35; } p { margin: 0 0 24px; } .s { margin: 16px 0 0; font-size: 14px; opacity: .75; }
+a { display: grid; place-items: center; min-height: 48px; border-radius: 12px; background: CanvasText; color: Canvas; font-weight: 700; text-decoration: none; }
