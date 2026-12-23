@@ -7,9 +7,11 @@ async function sweep() { try { for (const r of await navigator.serviceWorker.get
 // 앱의 '기록 담아 주소 복사'와 같은 방식: 기록을 압축해 주소의 # 뒤에 담아요. # 뒤는 서버로 가지 않아요
 async function pack(d) { const g = { ...d }; delete g.book; delete g.noBook; const b = new Uint8Array(await new Response(new Blob([JSON.stringify(g)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()); let s = ''; for (const x of b) s += String.fromCharCode(x); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
 (async () => {
+  // Claude 안의 앱에서 '기록 담아 주소 복사'로 온 사람: 주소에 담긴 기록을 그대로 넘겨요
+  if (/^#r=[\w-]+$/.test(location.hash)) { await sweep(); location.replace(NEW + location.hash); return; }
   let d = null; try { d = JSON.parse(localStorage.getItem('ochem-unsynced') || localStorage.getItem('ochem:state') || 'null'); } catch {}
   const has = d && Number.isInteger(d.topic) && d.stats && Array.isArray(d.words); let u = NEW;
-  if (has) { try { u += '#r=' + await pack(d); } catch { say('기록을 담지 못했어요. 이 화면을 Chrome에서 다시 열어 주세요.'); } }
-  else { say('이 폰에는 옮길 기록이 없어요'); $('go').textContent = '새 주소로 가기'; }
+  if (!has) { await sweep(); location.replace(NEW); return; } // 옮길 기록이 없으면 바로 새 주소로
+  try { u += '#r=' + await pack(d); } catch { say('기록을 담지 못했어요. 이 화면을 Chrome에서 다시 열어 주세요.'); }
   $('go').href = u; $('go').dataset.ok = '1'; await sweep();
 })();
