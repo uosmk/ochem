@@ -17,6 +17,6 @@
 
 - 사이트는 `main`이 아니라 `gh-pages` 브랜치에서 열려요. `orgo-v7/README.md`의 설명과 달라요.
 - `orgo-v7/orgo_learning_hub_app.html`은 참고용 시안이에요. 앱에는 쓰지 않아요.
-- 문제은행을 넣기 전 앱은 `v6` 태그에 있어요.
+- 문제은행을 넣기 전 앱(버전 6)은 커밋 `0ffe115`에 있어요. 되돌릴 때 이걸 쓰면 돼요.
 
 쓴 것: [SmilesDrawer](https://github.com/reymond-group/smilesDrawer)(MIT), [Pretendard](https://github.com/orioncactus/pretendard)(SIL OFL 1.1, 쓰는 글자만 추림)
