@@ -26,7 +26,7 @@ const EXP={
 '13a':q=>rateSteps(q,'SN','nucleophile'),'14a':q=>rateSteps(q,'E','base'),
 '15a':(q,c)=>[{p:'H2는 π 결합에 붙어요. σ는 그대로 남아요.',f:[[mk(q.smiles,cnt(c.A,a=>a.b.some(([,o])=>o>1))),'π가 있는 곳']]},{p:'두 줄에는 π가 1개, 세 줄에는 2개예요. π 하나에 H2 하나가 필요해요.'},{p:`π가 ${c.pi}개니 H2도 ${q.answer}몰이에요.`}]};
 function rateSteps(q,k,x){const two=q.question.includes(k+'2'),[,a,b]=q.question.match(/by (\d) and \[\w+\] by (\d)/);return[{p:two?`${k}2의 2는 느린 단계에 분자가 둘이라는 뜻이에요. 기질과 ${x}가 함께 부딪혀요.`:`${k}1의 1은 느린 단계에 분자가 하나라는 뜻이에요. 기질이 혼자 이탈기를 떠나보내요.`},{p:two?`속도는 둘의 농도를 모두 따라요. 기질 ${a}배, ${x} ${b}배예요.`:`${x}는 느린 단계에 없어요. ${b}배로 늘려도 속도는 그대로예요.`},{p:two?`${a} × ${b} = ${q.answer}배예요.`:`그래서 기질만 따라 ${q.answer}배예요.`}]}
-function explain(q,t){let L=null;const s0=q.smiles;const c=s0&&!/[@\/\\\[+c]/.test(q.smiles.replace(/Cl/g,''))?chem(q.smiles):null;
+function explain(q,t){if(q.st)return q.st.map((p,i)=>({p,f:i===0&&q.type==='draw'?[['~'+q.start+'!','출발'],['~'+q.target+'!','정답']]:i===0&&q.type==='choice'&&q.smiles&&!/[@\/\\\[+c]/.test(q.smiles.replace(/Cl/g,''))?[[q.smiles,'문제의 그림']]:null}));let L=null;const s0=q.smiles;const c=s0&&!/[@\/\\\[+c]/.test(q.smiles.replace(/Cl/g,''))?chem(q.smiles):null;
   try{L=actSteps(q)||EXP[q.g]?.(q,c)?.filter(Boolean)}catch{}
   if(!L?.length){const r=q.options?.find(o=>o.ok);L=[q.hint&&{p:'실마리부터 볼게요. '+q.hint,f:q.smiles?[[q.smiles,'문제의 그림']]:null}];if(r){for(const o of q.options)if(!o.ok&&o.why)L.push({p:`"${o.ko}"부터 지워요. `.replace('부터 지워요',L.length>1?'도 지워요':'부터 지워요')+o.why});L.push({p:`남은 것은 "${r.ko}"예요. `+q.solution})}else L.push({p:q.solution});L=L.filter(Boolean)}
   return L}
