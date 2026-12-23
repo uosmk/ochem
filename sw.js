@@ -1,10 +1,9 @@
-// 앱 전체를 폰에 담아 두어 인터넷이 없어도 열리게 함. build.py가 만드는 파일
-const N='ochem-v9',F=["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "font.woff2", "own.js", "seed.js", "smiles-drawer.min.js", "feel.js", "sound.js", "draw.js", "db.js", "qxy.js", "figs.js", "pics.js", "pad.js", "lessons.js", "bank.js", "steps.js", "content.js", "full.js", "full2.js", "build.js", "explain.js", "lexicon.js", "courses.js", "more.js", "extra.js", "apply.js", "tools.js", "act.js", "lec.js", "ex.js", "qbn.js", "app.js"];
-const QN='ochemqb-3c0bfa9d5b',QF=["qb/1.js", "qb/2.js", "qb/3.js", "qb/4.js", "qb/5.js", "qb/6.js", "qb/7.js", "qb/8.js", "qb/9.js", "qb/10.js", "qb/11.js", "qb/12.js", "qb/13.js", "qb/14.js", "qb/15.js", "qb/16.js", "qb/17.js", "qb/18.js", "qb/19.js", "qb/20.js", "qb/21.js", "qb/22.js", "qb/23.js", "qb/24.js", "qb/25.js", "qb/26.js", "qb/27.js", "qb/28.js", "qb/29.js", "qb/30.js", "qb/31.js", "qb/32.js", "qb/33.js", "qb/34.js", "qb/35.js", "qb/36.js", "qb/37.js", "qb/38.js", "qb/39.js", "qb/40.js", "qb/41.js", "qb/42.js", "qb/43.js", "qb/44.js", "qb/45.js", "qb/46.js"];
-addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>skipWaiting())));
-addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('ochem-')&&x!==N||x.startsWith('ochemqb-')&&x!==QN).map(x=>caches.delete(x)))).then(()=>clients.claim())));
-// 문제 파일은 앱을 연 뒤 뒤에서 조용히 받아 둠. 실패해도 앱은 그대로 쓸 수 있음
-const fill=async()=>{const c=await caches.open(QN);for(const f of QF)if(!await c.match(f))await c.add(new Request(f,{cache:'reload'}))};let filling;
-addEventListener('message',e=>{if(e.data==='qb')e.waitUntil(filling??=fill().catch(()=>{}).finally(()=>{filling=null}))});
-addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||e.request.url.includes('version.json')||u.pathname.includes('/orgo-v7/'))return;const q=u.pathname.includes('/qb/');
-  e.respondWith(caches.open(q?QN:N).then(async c=>{const r=await c.match(e.request,{ignoreSearch:true});if(r)return r;const n=await fetch(e.request);if(q&&n.ok)c.put(e.request,n.clone());return n}))});
+// 이사한 뒤: 폰에 담아 둔 옛 앱을 치우고, 열려 있는 옛 화면을 이사 페이지로 바꿔요. 공부 기록(localStorage)은 건드리지 않아요
+// 이 일꾼을 없애는 일은 이사 페이지(move.js)가 해요. 여기서 먼저 없애면 옛 화면을 바꿀 수 없어요
+addEventListener('install', () => skipWaiting());
+addEventListener('activate', e => {
+  e.waitUntil((async () => { for (const k of await caches.keys()) if (/^ochem(qb)?-/.test(k)) await caches.delete(k); await clients.claim(); })());
+  setTimeout(async () => { for (const c of await clients.matchAll({ type: 'window' })) c.navigate(c.url).catch(() => {}); }, 300);
+});
+// 폰이 기억하는 옛 파일 말고 늘 새로 받아요
+addEventListener('fetch', e => { if (e.request.mode === 'navigate') e.respondWith(fetch(e.request.url, { cache: 'reload' }).catch(() => fetch(e.request))); });
