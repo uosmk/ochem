@@ -1,0 +1,80 @@
+SN2|CN⁻은 좋은 친핵체이고 약한 염기라, 1차 탄소에서 이탈기를 밀어내는 SN2를 해요.
+SN2x|SN2는 친핵체가 이탈기의 반대쪽에서 들어오는 한 단계 반응이에요.
+SN1|3차 halide가 약한 친핵체인 용매를 만나면 양이온이 먼저 생기는 SN1이에요.
+SN1r|양이온이 생기면 옆 탄소의 H나 CH3가 옮겨 와 더 안정해질 수 있는지 꼭 확인해요.
+E2Z|작고 강한 염기는 H를 떼면서 치환기가 많은 alkene을 많이 만들어요.
+E2H|덩치 큰 염기는 막히지 않은 바깥쪽 H를 떼요.
+E1|산이 OH에 H⁺를 붙이면 물이 되어 떠나고 양이온이 남아요.
+POCl|POCl3와 pyridine은 OH를 좋은 이탈기로 바꾸고 E2로 떼어 내요. 양이온이 생기지 않아요.
+HX|HX가 첨가될 때는 H⁺가 먼저 붙고, 더 안정한 양이온이 생기는 쪽으로 가요.
+HBrR|peroxide가 있으면 HBr은 라디칼로 첨가돼요. Br•이 먼저 붙어요.
+X2|Br2는 고리 bromonium 이온을 만들고, Br⁻이 반대쪽에서 열어요.
+HOX|물이나 알코올이 용매이면 halonium 이온을 용매가 열어요.
+HYDA|산과 물은 H⁺를 먼저 붙이고 양이온에 물을 붙여요.
+OXY|Hg(OAc)2와 NaBH4는 양이온 없이 Markovnikov 방향으로 물을 붙여요.
+HB|BH3는 H와 B를 같은 면에서 붙이고, H2O2가 B를 OH로 바꿔요. 방향은 반대예요.
+EPX|mCPBA는 산소 하나를 이중결합 위에 얹어 epoxide를 만들어요.
+DIOL|OsO4는 두 OH를 같은 면에, epoxide를 거치면 반대쪽 면에 붙여요.
+OZ|오존은 C=C를 완전히 끊고 두 탄소에 =O를 하나씩 줘요.
+H2|촉매 표면의 두 H는 이중결합의 같은 면에 붙어요.
+CARB|carbene이나 carbenoid는 이중결합에 한 번에 얹혀 3각 고리를 만들어요.
+YHX|alkyne에는 HX가 두 번까지 붙고, 두 번 다 같은 탄소에 X가 와요.
+YHYD|HgSO4와 산은 alkyne에 물을 Markovnikov 방향으로 붙이고, enol이 ketone으로 바뀌어요.
+YHB|덩치 큰 borane은 끝 alkyne의 끝 탄소에 붙어, 산화하면 알데하이드가 돼요.
+LIND|Lindlar 촉매는 힘을 줄인 Pd라 cis alkene에서 멈춰요.
+NANH|Li과 NH3는 전자와 H⁺를 번갈아 넣어 trans alkene을 만들어요.
+YOZ|alkyne을 오존으로 끊으면 두 탄소가 모두 카복실산이 돼요.
+YOZb|끝 alkyne을 끊으면 안쪽은 COOH, 끝 탄소는 CO2가 돼요.
+ACET|NaNH2는 끝 alkyne의 H를 떼어 탄소 친핵체를 만들어요.
+ACETE|acetylide 음이온은 1차 탄소에서는 친핵체, 2차부터는 염기로 일해요.
+BR2|Br2와 빛은 가장 약한 C–H를 골라 Br으로 바꿔요.
+NBS|NBS는 Br2를 아주 조금씩만 내놓아 이중결합 옆 자리만 바꿔요.
+BRE|alkane에는 반응할 자리가 없으니 빛과 Br2로 먼저 이탈기를 심어요.
+GRC|Mg은 C–X를 C–Mg으로 바꿔 탄소를 센 염기이자 친핵체로 만들어요.
+GIL|Gilman 시약 R2CuLi는 R 하나를 halide 자리에 넣어요.
+PBR|PBr3는 OH를 좋은 이탈기로 바꾼 뒤 SN2로 Br을 넣어요.
+SOC|SOCl2는 OH를 좋은 이탈기로 바꿔 Cl을 넣고, 부산물은 기체로 날아가요.
+PCC|PCC는 물이 없는 산화제라 1차 알코올을 알데하이드에서 멈춰요.
+JON|물이 있는 CrO3는 1차 알코올을 카복실산까지 산화해요.
+WIL|산소 음이온이 1차 halide를 SN2로 공격하면 ether가 돼요.
+ETHC|HI는 산소에 H⁺를 준 뒤 C–O를 끊어요. 1차와 methyl은 SN2, 3차는 SN1이에요.
+EPB|epoxide는 센 친핵체이면 덜 막힌 탄소에서, 산이 있으면 치환기가 많은 탄소에서 열려요.
+SH|thiol은 약한 산화제만 만나도 S–S로 이어져요.
+DHX|conjugated diene에 HX가 붙으면 allyl 양이온이 생겨 두 곳에서 X를 받을 수 있어요.
+DA|Diels–Alder 반응은 diene과 dienophile이 한 번에 6각 고리를 만들어요.
+EAS|방향족 고리에는 첨가가 아니라 치환이 일어나고, 있던 치환기가 자리를 정해요.
+SIDE|뜨거운 KMnO4는 benzyl H가 있는 곁사슬을 COOH로 바꿔요.
+CLEM|Zn(Hg)과 HCl은 고리 옆 C=O를 CH2로 바꿔요.
+SNAR|이탈기가 달린 고리에 센 친핵체가 오면, NO2가 도와주거나 benzyne을 거쳐 치환돼요.
+NAB|NaBH4는 알데하이드와 ketone에만 H⁻을 주는 순한 환원제예요.
+LAH|LiAlH4는 ester와 산까지 1차 알코올로 환원해요.
+GRK|Grignard 시약은 C=O 탄소에 탄소를 붙이고, 산을 넣으면 OH가 돼요.
+GRE|ester에는 Grignard 시약이 두 번 들어가요.
+CYA|CN⁻은 C=O 탄소를 공격해 cyanohydrin을 만들어요.
+CONJ|C=C가 C=O와 나란하면 C=O 탄소와 β 탄소, 두 곳이 공격받을 수 있어요.
+IMI|아민이 C=O에 붙고 물이 떨어져요. 1차는 imine, 2차는 enamine이에요.
+ACE|산이 있으면 알코올 둘이 C=O에 붙어 acetal이 되고, 산성 물에서 되돌아가요.
+WIT|Wittig 시약은 C=O의 산소를 탄소로 바꿔 C=C를 만들어요.
+WK|hydrazine과 염기는 C=O를 CH2로 바꿔요.
+REDAM|아민과 C=O가 만든 imine을 NaBH3CN이 바로 환원해요.
+BV|peroxy acid는 ketone의 C=O 옆에 산소를 끼워 ester를 만들어요.
+OXA|nitrile의 가수분해와 Grignard 시약의 CO2 첨가는 카복실산을 만드는 두 길이에요.
+NITG|nitrile에는 Grignard 시약이 한 번만 붙고, 물을 넣으면 ketone이 돼요.
+ACY|산 염화물과 anhydride에서는 친핵체가 붙고 이탈기가 떨어져 C=O가 돌아와요.
+FIS|산 촉매는 C=O를 활성화해 알코올을 붙이고 물을 떼어 ester를 만들어요.
+DIB|DIBAL-H를 차갑게 1당량 쓰면 ester가 알데하이드에서 멈춰요.
+AMR|LiAlH4는 amide의 C=O를 CH2로 바꿔 아민을 만들어요.
+HOF|Br2와 NaOH는 1차 amide에서 C=O 탄소를 빼고 아민을 남겨요.
+TRA|OH⁻은 ester의 C=O를 공격하고, 생긴 산이 바로 이온이 되어 되돌아가지 않아요.
+KIN|LDA는 C=O 화합물을 모두 enolate로 바꾸고, α 탄소가 SN2를 해요.
+HAL|산에서는 enol이 Br2를 공격해 α H 하나만 바뀌어요.
+IODO|I2와 염기는 methyl ketone의 CH3를 CI3로 바꾼 뒤 끊어 내요.
+MAL|malonic ester와 acetoacetic ester는 가운데 탄소에 알킬을 붙이고 CO2를 하나 버려요.
+ALD|aldol 반응은 α 탄소가 다른 분자의 C=O 탄소를 공격해요.
+ALDC|가열하면 aldol 생성물에서 물이 떨어져 C=C가 C=O와 나란해져요.
+CLA|Claisen 축합은 ester의 α 탄소가 다른 ester를 공격하고 alkoxide가 떨어져요.
+MIC|안정한 enolate는 enone의 β 탄소에 붙어요. 이것이 Michael 첨가예요.
+SAN|NaNO2와 HCl은 방향족 NH2를 N2⁺로 바꾸고, N2는 쉽게 떠나 다른 것과 바뀌어요.
+GAB|phthalimide 음이온은 한 번만 알킬화되어 1차 아민만 만들어요.
+HOFE|N을 끝까지 methyl화하면 이탈기가 되고, 가열하면 치환기가 적은 alkene이 돼요.
+AZR|C≡N에 LiAlH4가 H를 네 개 넣어 CH2NH2로 만들어요.

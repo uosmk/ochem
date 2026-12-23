@@ -1,0 +1,44 @@
+SN2|(CH3)3COK, heat~큰 염기라 제거가 돼요.|Mg, ether~유기금속 시약이 되어 버려요.|HCN, H2O~HCN은 약한 산이라 친핵체가 아주 적어요.
+E2Z|H2O, 25 °C~약한 친핵체라 SN1 치환물이 섞여요.|(CH3)3COK, (CH3)3COH~큰 염기는 치환기가 적은 alkene을 만들어요.|NaI, acetone~염기가 아니라 친핵체예요.
+E2H|NaOEt, EtOH, heat~작은 염기는 치환기가 많은 alkene이나 치환물을 더 만들어요.|H2SO4, heat~양이온을 거치면 안정한 alkene이 돼요.|NaBr, DMSO~제거할 염기가 없어요.
+POCl|H2SO4, heat~양이온이 생겨 CH3가 옮겨요.|PCC, CH2Cl2~C=O를 만드는 산화제예요.|NaBH4, CH3OH~환원제예요.
+HX|HBr, ROOR~라디칼 첨가라 방향이 반대예요.|Br2, CH2Cl2~Br이 둘 붙어요.|NBS, light~이중결합 옆 자리가 바뀌어요.
+HBrR|HBr, ether~양이온을 거쳐 Markovnikov 방향이 돼요.|Br2, CH2Cl2~Br이 둘 붙어요.|NaBr, H2O~Br⁻만으로는 alkene이 반응하지 않아요.
+X2|HBr, ether~H와 Br이 하나씩 붙어요.|NBS, light~이중결합이 남아요.|Br2, H2O~OH와 Br이 하나씩 붙어요.
+HYDA|1) BH3, THF; 2) H2O2, NaOH~방향이 반대예요.|H2, Pd/C~산소가 들어가지 않아요.|OsO4, NMO~OH가 둘 붙어요.
+OXY|H2SO4, H2O~양이온이 생겨 자리옮김이 일어나요.|1) BH3, THF; 2) H2O2, NaOH~방향이 반대예요.|1) O3; 2) (CH3)2S~C=C가 끊어져요.
+HB|H2SO4, H2O~Markovnikov 방향이 돼요.|1) Hg(OAc)2, H2O; 2) NaBH4~Markovnikov 방향이 돼요.|1) mCPBA; 2) H3O+~OH가 둘 붙어요.
+EPX|OsO4, NMO~OH가 둘 붙어요.|H2SO4, H2O~물이 붙어 알코올이 돼요.|1) O3; 2) (CH3)2S~C=C가 끊어져요.
+OZ|OsO4, NMO~C=C가 끊어지지 않고 diol이 돼요.|mCPBA~epoxide가 돼요.|H2, Pd/C~H2가 붙을 뿐이에요.
+YHYD|1) R2BH; 2) H2O2, NaOH~끝 탄소에 C=O가 생겨 알데하이드가 돼요.|H2, Lindlar catalyst~산소가 들어가지 않아요.|1) O3; 2) H2O~삼중결합이 끊어져요.
+YHB|H2SO4, H2O, HgSO4~methyl ketone이 돼요.|1) O3; 2) H2O~삼중결합이 끊어져요.|Li, NH3~산소가 들어가지 않아요.
+LIND|Li, NH3~trans alkene이 돼요.|H2, Pd/C~alkane까지 가요.|HBr, ether~Br이 붙어요.
+NANH|H2, Lindlar catalyst~cis alkene이 돼요.|H2, Pd/C~alkane까지 가요.|NaNH2, NH3~염기일 뿐 환원제가 아니에요.
+ACET|1) NaOH; 2) the alkyl halide~NaOH(짝산 pKa 15.7)는 약해서 alkyne의 H를 못 떼요.|1) H2, Lindlar; 2) HBr~삼중결합이 없어져요.|1) HBr; 2) Mg~삼중결합에 HBr이 붙어 버려요.
+BR2|Br2, CH2Cl2, dark~빛이 없으면 alkane은 반응하지 않아요.|HBr, ether~C–H는 HBr과 반응하지 않아요.|NaBr, DMSO~바꿀 이탈기가 없어요.
+NBS|Br2, CH2Cl2~이중결합에 첨가돼요.|HBr, ROOR~이중결합에 HBr이 붙어요.|HBr, ether~이중결합에 HBr이 붙어요.
+GRC|NaOH, D2O~C–Br은 이렇게 바뀌지 않아요.|D2, Pd/C (alkene only)~C–Br을 정확히 바꾸는 길이 아니에요.|1) NaCN; 2) D2O~sp2나 막힌 탄소에서는 SN2가 안 돼요.
+PBR|HBr, heat~양이온이 생겨 배치가 섞일 수 있어요.|NaBr, H2O~OH⁻은 이탈기가 되지 못해요.|Br2, CH2Cl2~알코올의 OH는 바뀌지 않아요.
+SOC|HCl, ZnCl2, heat~1차에서는 느리고 자리옮김 위험이 있어요.|NaCl, H2O~OH⁻은 이탈기가 되지 못해요.|Cl2, light~C–H가 바뀌어요.
+PCC|CrO3, H3O+~물이 있어 카복실산까지 가요.|NaBH4, CH3OH~환원제예요.|SOCl2, pyridine~Cl로 바뀌어요.
+JON|PCC, CH2Cl2~1차 알코올이 알데하이드에서 멈춰요.|LiAlH4, ether~환원제예요.|PBr3, ether~Br로 바뀌어요.
+SIDE|Zn(Hg), HCl~C=O를 CH2로 바꾸는 시약이에요.|Br2, FeBr3~고리에 Br이 붙어요.|1) O3; 2) (CH3)2S~C=C를 끊는 시약이에요.
+CLEM|NaBH4, CH3OH~알코올에서 멈춰요.|CH3MgBr, then H3O+~CH3가 붙은 알코올이 돼요.|mCPBA~산소가 끼어들어 ester가 돼요.
+NAB|H2, Pd/C~C=C를 먼저 환원하고 C=O는 느려요.|1) LiAlH4; 2) H3O+~ester까지 환원할 만큼 세요.|PCC, CH2Cl2~산화제예요.
+LAH|NaBH4, CH3OH~ester를 환원하기에는 약해요.|1) DIBAL-H, −78 °C; 2) H3O+~알데하이드에서 멈춰요.|H2, Pd/C~ester는 이 조건에서 반응하지 않아요.
+GRE|1) CH3MgBr (as a 1:1 mix); 2) H3O+, expecting the ketone~ketone이 더 빨리 반응해 멈추지 않아요.|1) (CH3)2CuLi; 2) H3O+~구리 시약은 ester와 거의 반응하지 않아요.|1) LiAlH4; 2) H3O+~탄소가 붙지 않아요.
+CYA|NaBH4, CH3OH~H⁻이 붙어 알코올이 돼요.|CH3NH2, H+~imine이 돼요.|HCl, H2O~C=O에 Cl이 남지 않아요.
+WIT|1) CH3MgBr; 2) H3O+~3차 알코올이 돼요.|NaBH4, CH3OH~알코올이 돼요.|HOCH2CH2OH, H+~acetal이 돼요.
+WK|NaBH4, CH3OH~알코올에서 멈춰요.|(C6H5)3P=CH2~C=C가 생겨요.|HOCH2CH2OH, H+~acetal이 돼요.
+REDAM|CH3NH2, H+ (cat.)~imine에서 멈춰요.|CH3I, NaOH~C=O에 N이 붙지 않아요.|NH2NH2, KOH, heat~C=O가 CH2로 바뀌어요.
+BV|CrO3, H3O+~ketone은 이렇게 산화되지 않아요.|1) O3; 2) (CH3)2S~C=C를 끊는 시약이에요.|NaBH4, CH3OH~환원제예요.
+NITG|1) DIBAL-H; 2) H3O+~알데하이드가 돼요.|H3O+, heat~카복실산이 돼요.|1) LiAlH4; 2) H2O~아민이 돼요.
+DIB|1) LiAlH4; 2) H3O+~알코올까지 가요.|NaBH4, CH3OH~ester는 거의 반응하지 않아요.|1) NaOH; 2) H3O+~카복실산이 돼요.
+AMR|1) NaOH, heat; 2) H3O+~가수분해돼요.|1) DIBAL-H, −78 °C; 2) H3O+~알데하이드가 돼요.|H2, Pd/C~amide는 이 조건에서 반응하지 않아요.
+HOF|1) LiAlH4; 2) H2O~탄소 수가 그대로인 아민이 돼요.|NaOH, H2O, heat~가수분해돼요.|SOCl2~nitrile이 돼요.
+TRA|1) LiAlH4; 2) H3O+~1차 알코올이 돼요.|1) DIBAL-H; 2) H3O+~알데하이드가 돼요.|NaOEt, EtOH~ester 그대로예요.
+KIN|1) NaOEt, EtOH; 2) CH3I~평형이라 여러 번 붙고 자리도 섞여요.|1) CH3MgBr; 2) H3O+~C=O에 붙어요.|CH3I, H2SO4~enolate가 생기지 않아요.
+HAL|Br2, FeBr3~고리에 붙어요.|Br2, NaOH~세 번 다 붙고 결합이 끊어져요.|HBr, ROOR~C=C가 없어 첨가되지 않아요.
+AZR|1) DIBAL-H; 2) H3O+~알데하이드가 돼요.|H3O+, heat~카복실산이 돼요.|1) CH3MgBr; 2) H3O+~ketone이 돼요.
+SAN|1) NaNO2, HCl; 2) KI~I가 붙어요.|NaCN, DMSO~NH2⁻은 이탈기가 되지 못해요.|1) NaNO2, HCl; 2) H3PO2~H로 바뀌어요.
+CONJ|HBr, ROOR~enone에 탄소가 붙지 않아요.|1) NaBH4; 2) H3O+~탄소가 붙지 않아요.|Mg, ether~반응할 halide가 없어요.

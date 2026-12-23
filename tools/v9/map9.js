@@ -1,0 +1,20 @@
+// 문제마다 가장 가까운 개념 카드 찾기 (낱말 겹침, tf-idf). 원래 카드에는 가산점
+const fs=require("fs"),R=require("/tmp/ld.js"),F=JSON.parse(fs.readFileSync("/home/claude/v9/pub9.json"));
+const st=w=>{w=w.toLowerCase();return w.replace(/(ies)$/,'y').replace(/(es|s)$/,'').replace(/(ed|ing|ly)$/,'').replace(/e$/,'')};
+const N=s=>String(s||'').replace(/[*]/g,'').replace(/[–—−‑]/g,'-').replace(/[₀-₉]/g,c=>'₀₁₂₃₄₅₆₇₈₉'.indexOf(c)).replace(/⁻/g,'-').replace(/⁺/g,'+').replace(/[²³]/g,c=>c==='²'?'2':'3').replace(/pi bond/gi,'π bond').replace(/sigma bond/gi,'σ bond');
+const KO={'공유결합':'covalent bond','공명':'resonance','혼성':'hybridization','비공유':'lone pair','친핵':'nucleophile','친전자':'electrophile','이탈기':'leaving group','양이온':'carbocation cation','음이온':'anion','거울상':'enantiomer','부분입체':'diastereomer','작용기':'functional group','형식전하':'formal charge','중간체':'intermediate','전이':'transition state','자리옮김':'rearrangement','수소화':'hydrogenation','불포화도':'degree of unsaturation','수소결합':'hydrogen bond','끓는점':'boiling point','안정':'stable','치환':'substitution','제거':'elimination','첨가':'addition','산화':'oxidation','환원':'reduction','용매':'solvent','속도':'rate','촉매':'catalyst','평형':'equilibrium','짝염기':'conjugate base','짝산':'conjugate acid'};
+const toks=s=>{s=N(s);const o=[];for(const m of s.match(/[A-Za-zα-ωΔπσ][A-Za-z0-9α-ω'+-]*|[A-Z][A-Za-z0-9]*/g)||[]){const p=m.split('-');for(const x of[m,...(p.length>1?p:[])]){const y=st(x);if(y.length>1||/[σπΔ]/.test(y))o.push(y)}}
+ for(const m of s.match(/[가-힣]{2,}/g)||[]){for(let i=0;i<m.length-1;i++)o.push(m.slice(i,i+2));for(const k in KO)if(m.includes(k))for(const x of KO[k].split(' '))o.push(st(x))}return o};
+const STOP=new Set('이에 에요 예요 있어 어요 아요 해요 하는 으로 에서 이고 이면 다음 무엇 인가 가요 나요 까요 일까 어떤 어느 것은 보기 which what the of is in to and an for on with that does how many by are from it be as at this or not has have'.split(' '));
+let moved=0;const EXC={};const QBC=[],low=[];
+R.C.forEach((cs,t)=>{const docs=cs.map(c=>{const m={};const add=(x,w)=>{for(const k of toks(x))if(!STOP.has(k))m[k]=(m[k]||0)+w};add(c.h,6);add(c.e,6);add(c.p,2);add(JSON.stringify((c.st||[]).map(s=>[s.h,s.p,s.t,s.X,s.r])),1);return m});
+ R.GLOSS.filter(g=>g.t===t&&docs[g.c]).forEach(g=>toks(g.en).forEach(k=>docs[g.c][k]=(docs[g.c][k]||0)+4));
+ const df={};docs.forEach(d=>Object.keys(d).forEach(k=>df[k]=(df[k]||0)+1));const n=docs.length,len=docs.map(d=>Object.values(d).reduce((a,b)=>a+b,0)),av=len.reduce((a,b)=>a+b,0)/n;
+ const base=cs.length-(R.LEC[t]||[]).length,isW=cs.map(c=>c.h==='문제에 나오는 말');const used=new Set();
+ for(const q of F[t]){const ans=(q.o&&q.t==="choice"?q.o[q.a]:[]).map(x=>x[0]==="§"?"":x),w={};const add=(x,k)=>{for(const y of toks(x))if(!STOP.has(y))w[y]=Math.max(w[y]||0,k)};add(q.q,1);add(q.ko,1);add(ans.slice(0,2).join(' '),1.2);add(q.k,.8);add((q.e||[]).join(' '),.5);add(q.h,.5);
+  const sc=docs.map((d,i)=>{let s=0;for(const k in w){if(!d[k])continue;const idf=Math.log(1+(n-df[k]+.5)/(df[k]+.5));s+=w[k]*idf*(d[k]*2.2)/(d[k]+1.2*(.25+.75*len[i]/av))}return s*(isW[i]?.55:1)});
+  const c0=q.c0??q.c;q.c0=c0;if(c0<base)sc[c0]*=1.25;let b=0;sc.forEach((s,i)=>{if(s>sc[b])b=i});if(b!==c0)moved++;q.c=b;used.add(b);if(sc[b]<2)low.push(q.id);if(!/-T/.test(q.id)&&!q.os&&(q.t==="choice"||q.t==="number")){const len=q.q.length+q.ko.length+(q.e||[]).join('').length;const ne=(q.e||[]).length+(q.k&&!(q.e||[]).some(x=>x.includes(q.k.slice(0,12)))?1:0);if(ne>=2&&len<330&&q.s<=3&&!isW[b]&&!/all of|none of|Which statement/i.test(q.q)){const v=sc[b]*(1+.15*Math.min(3,q.e.length))*(q.e.length>1?1:.8)/(1+len/900)*(q.s===1?.9:1);const k=t+'-'+b;if(!EXC[k]||v>EXC[k][0])EXC[k]=[v,q.id]}}}
+ QBC.push([...used].sort((a,b)=>a-b));q=0});
+fs.writeFileSync("/home/claude/v9/mapc.json",JSON.stringify({c:Object.fromEntries(Object.values(F).flat().map(q=>[q.id,q.c])),QBC,EX:Object.fromEntries(Object.entries(EXC).map(([k,v])=>[k,v[1]]))}));
+console.log('옮김',moved,'낮은 점수',low.length,'개념 수',QBC.map((x,i)=>x.length+'/'+R.C[i].length).join(' '));
+if(process.argv[2])for(const t of[2,8,15,30]){const L=F[t];for(let i=3;i<L.length;i+=11){const q=L[i];console.log(t+1,q.id,q.q.slice(0,90),'=>',R.C[t][q.c].h,'| 전:',R.C[t][q.c0]?.h)}}

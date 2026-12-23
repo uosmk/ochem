@@ -1,7 +1,7 @@
 'use strict';
 // 글자(화학식·용어)와 분자 그림을 그리는 도구
 // C3H8 → 아래첨자, sp3 → 위첨자, NH4+ → 전하. 글은 항상 글자로만 넣음
-const FORM=/(?<=OAc\))2|(?<![\w.])[1-5][spdf]\d{1,2}(?![\w])|\bsp([23])\b|\bpKa\b|(?<![A-Za-z])(?!\(SN[12])(?:(?:\(?(?:Cl|Br|Na|Li|Mg|Al|Fe|Os|Hg|Cr|Mn|Zn|Pd|Pt|Cu|Sn|Ce|Ag|Cs|Si|Ti|Ca|Ph|Et|Me|Bu|Ac|R'?|[CHNOSPFIKBD])\d{0,2}\)?\d{0,2}){2,}|(?:H|Br|Cl|O|N|I|F)2)(?![a-z\d])([+]|-(?=[\s,.)이가은는을를의과와]|$))?/g;
+const FORM=/(?<![\w.])O3(?!\w)|(?<=OAc\))2|(?<![\w.])[1-5][spdf]\d{1,2}(?![\w])|\bsp([23])\b|\bpKa\b|(?<![A-Za-z])(?!\(SN[12])(?:(?:\(?(?:Cl|Br|Na|Li|Mg|Al|Fe|Os|Hg|Cr|Mn|Zn|Pd|Pt|Cu|Sn|Ce|Ag|Cs|Si|Ti|Ca|Ph|Et|Me|Bu|Ac|R'?|[CHNOSPFIKBD])\d{0,2}\)?\d{0,2}){2,}|(?:H|Br|Cl|O|N|I|F)2)(?![a-z\d])([+]|-(?=[\s,.)이가은는을를의과와]|$))?/g;
 function rich(el,t){t=String(t);el.textContent='';let at=0;const add=(x,tag)=>{if(x)el.append(tag?Object.assign(document.createElement(tag),{textContent:x}):x)};
   for(const m of t.matchAll(FORM)){add(t.slice(at,m.index));at=m.index+m[0].length;
     if(/^[1-5][spdf]\d/.test(m[0])){add(m[0].slice(0,2));add(m[0].slice(2),'sup');continue}
@@ -39,6 +39,7 @@ function special(k){
   const v=document.createElementNS('http://www.w3.org/2000/svg','svg');v.setAttribute('viewBox',box);v.innerHTML=h;return v}
 function mol(el,s,max,bare){
   if(s?.[0]==='~'){s=s.slice(1);bare=true}
+  if(s&&s[0]!=='@'&&drawSet(el,s,max,{bare}))return;
   if(s&&s[0]!=='@'&&!s.includes('[H]')&&/[@\/\\c[]/.test(s.replace(/Cl/g,''))&&drawXY(el,s,max,{bare,big:1}))return;
   if(s&&s[0]!=='@'&&!/[@\/\\c]|\[H\]/.test(s.replace(/Cl/g,'')))return fig(el,(bare?'~':'')+s+'!',max);
   if(s?.[0]==='@'){const v=special(s.slice(1)),b=v.getAttribute('viewBox').split(' ');if(v.dataset.wide){const W=el.clientWidth||300,k=Math.min((v.dataset.max||(innerHeight>=740&&!window.figFit?Math.max(max,170):max)*1.0)/b[3],W/b[2],1.5);v.setAttribute('width',b[2]*k);v.setAttribute('height',b[3]*k)}else{v.setAttribute('height',max);v.setAttribute('width',max*b[2]/b[3])}el.replaceChildren(v);el.hidden=false;return}

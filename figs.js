@@ -1,9 +1,13 @@
 'use strict';
 // ───────── 물질 이름과 식 → 구조 그림. 자료는 db.js ─────────
 const XYI=new Map(XYK.map((k,i)=>[k,i]));
-function xyOf(s){const i=XYI.get(s);if(i==null)return null;const[a,c,b]=XYV[i].split('|'),n=c.split(',').map(Number);
+const XQ=typeof XYQ==='undefined'?{}:XYQ,hasXY=s=>Object.hasOwn(XQ,s);
+function xyOf(s){const i=XYI.get(s),q=hasXY(s)?XQ[s]:null;if(i==null&&!q)return null;const[a,c,b]=(q||XYV[i]).split('|'),n=c.split(',').map(Number);
   return{P:a.split(' ').map((t,k)=>{const m=t.match(/^([A-Z][a-z]?)(\d*)([+-]?)/);return{e:m[1],h:+m[2]||0,c:m[3]==='+'?1:m[3]==='-'?-1:0,x:n[2*k],y:n[2*k+1],nb:[]}}),B:b?b.split(' ').map(t=>{const m=t.match(/^(\d+)(.)(\d+)$/);return[+m[1],+m[3],m[2]]}):[]}}
 // 쐐기와 고리까지 교과서 모양으로 그림
+// 여러 분자는 + 로 이어 한 줄에. 문제의 구조(qxy.js)는 언제나 이 그림으로
+function drawSet(el,s,max,o={}){const L=s.split('.');if(!L.every(x=>hasXY(x)))return false;if(L.length<2)return drawXY(el,s,max,{z:1.25,...o});
+  const W=(el.clientWidth||300)-24*(L.length-1);el.replaceChildren(...L.flatMap((x,i)=>{const d=document.createElement('span');d.className='mpart';Object.defineProperty(d,'clientWidth',{value:Math.floor(W/L.length)});drawXY(d,x,max,{z:1.25,...o});return i?[Object.assign(document.createElement('i'),{textContent:'+'}),d]:[d]}));el.classList.add('mset');el.hidden=false;return true}
 function drawXY(el,s,max,o={}){const g=xyOf(s);if(!g)return false;const{P,B}=g;for(const[a,b]of B){P[a].nb.push(b);P[b].nb.push(a)}
   // 가로로 긴 쪽이 눕게
   const X=P.map(p=>p.x),Y=P.map(p=>p.y);

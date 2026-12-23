@@ -1,0 +1,73 @@
+#14 SN2 -Br+CN
+3|CC(C)CBr|NaCN, DMSO|CC(C)CC#N|CC(C)C#N~탄소가 하나 모자라요. CN의 탄소가 새로 붙어요.|C=C(C)C~CN⁻은 약한 염기라 E2가 거의 없어요.|CC(C)(C)C#N~SN2에는 탄소양이온이 없으니 자리옮김도 없어요.|CN⁻은 좋은 친핵체이고 약한 염기예요.|1차 탄소에 붙은 Br이 떨어지고 그 자리에 CN이 붙어요. 탄소 뼈대는 4개에서 5개로 늘어요.
+3|BrCc1ccccc1|NaCN, DMSO|N#CCc1ccccc1|N#Cc1ccccc1~CH2가 사라졌어요. 치환은 뼈대를 자르지 않아요.|Cc1ccc(C#N)cc1~벤젠 고리의 H는 CN⁻과 바뀌지 않아요.|Cc1ccccc1~떨어진 Br 자리에 아무것도 안 붙은 그림이에요.|benzyl 자리는 SN2가 특히 빨라요.|고리 옆 CH2에 있는 Br만 바뀌어요. 전이상태의 p 궤도함수가 고리와 겹쳐서 더 빨라요.
+4|BrCCCCl|NaCN (1 equiv), DMSO|N#CCCCCl|N#CCCCBr~Br⁻이 Cl⁻보다 더 좋은 이탈기예요.|N#CCCCC#N~1당량이면 한 곳만 바뀌어요.|C=CCCl~CN⁻은 약한 염기라 제거가 잘 안 일어나요.|이탈기가 둘이면 더 좋은 쪽이 먼저 떨어져요.|Br⁻이 더 약한 염기라 먼저 떨어져요. CN⁻이 1당량뿐이라 Cl은 그대로 남아요.
+#14 SN2x -
+4|C[C@@H](Br)CC|NaSH, DMF|C[C@H](S)CC|C[C@@H](S)CC~뒤쪽에서 공격하니 배치가 뒤집혀야 해요.|CC=CC~HS⁻은 약한 염기라 제거보다 치환이에요.|CC(C)CS~탄소 뼈대가 바뀌지 않아요.|뒤쪽 공격은 우산이 뒤집히듯 배치를 바꿔요.|친핵체가 Br의 반대쪽에서 들어와요. 그림에서 쐐기와 점선이 서로 바뀐 것이 정답이에요.
+5|C[C@@H](OS(=O)(=O)C)CCC|NaN3, DMF|C[C@H](N=[N+]=[N-])CCC|C[C@@H](N=[N+]=[N-])CCC~이탈기가 떨어질 때 배치가 뒤집혀요.|C=CCCC~N3⁻은 약한 염기라 E2가 주된 길이 아니에요.|CC(=O)CCC~산화제가 없으니 C=O가 생기지 않아요.|mesylate(OMs)는 좋은 이탈기예요.|N3⁻이 OMs의 반대쪽에서 들어와 배치가 뒤집혀요.
+4|C[C@@H]1CC[C@@H](Br)CC1|NaSCH3, DMF|C[C@H]1CC[C@@H](SC)CC1|C[C@@H]1CC[C@@H](SC)CC1~같은 쪽에 그대로 있으면 배치가 유지된 그림이에요.|CC1CC=CCC1~CH3S⁻은 약한 염기예요.|CC1(SC)CCCCC1~자리옮김은 SN2에서 일어나지 않아요.|고리에서도 SN2는 반대쪽에서 공격해요.|고리에 있던 Br과 새로 붙는 SCH3는 서로 반대쪽이에요. 그래서 cis였던 것은 trans로, trans였던 것은 cis로 바뀌어요.
+#14 SN1 -Br+OCH3
+4|CC(C)(Br)c1ccccc1|CH3OH (solvent)|CC(C)(OC)c1ccccc1|COC(C)Cc1ccccc1~양이온이 생긴 3차 탄소에 O가 붙어요.|CC(C)(O)c1ccccc1~들어오는 것은 물이 아니라 CH3OH예요.|CC(C)Cc1ccccc1~Br 자리에 CH3O가 들어가야 해요.|3차이면서 benzyl 자리라 양이온이 아주 안정해요.|Br⁻이 먼저 떨어져 양이온이 되고, 메탄올의 산소가 붙은 뒤 H⁺를 잃어요.
+4|CC1(Br)CCCC1|CH3OH (solvent)|CC1(OC)CCCC1|CC1CCCC1OC~자리가 옮겨지면 덜 안정한 양이온이 돼요.|CC1(O)CCCC1~용매가 CH3OH라서 OCH3가 붙어요.|COCC1CCCC1~CH3 쪽 탄소에는 이탈기가 없어요.|3차 탄소에 약한 친핵체라 SN1이에요.|평면인 양이온에 메탄올이 붙어요. 이웃 H를 잃은 alkene도 조금 함께 생겨요.
+#14 SN1r -Br+OH
+5|CC(C)C(C)Br|H2O, heat|CC(C)(O)CC|CC(C)C(C)O~2차 양이온은 H가 옮겨 와 3차로 바뀔 수 있어요.|CC(C)CCO~1차 탄소에는 양이온이 생기지 않아요.|CC(C)(C)CO~탄소 뼈대까지 바뀌지는 않아요. 옮기는 것은 H예요.|생긴 양이온 옆에 3차 탄소가 있는지 보세요.|2차 양이온 옆 CH의 H가 전자쌍과 함께 옮겨 오면(1,2-hydride shift) 3차 양이온이 돼요. 물은 그 탄소에 붙어요.
+5|CC(C)(C)C(C)Br|H2O, heat|CC(C)(O)C(C)C|CC(C)(C)C(C)O~옆 탄소의 CH3가 옮겨 와 더 안정한 양이온이 돼요.|CC(C)(C)CCO~1차 자리에는 붙지 않아요.|CC(C)C(C)CO~양이온이 생긴 탄소에 O가 붙어야 해요.|옆 탄소에 H가 없으면 CH3가 옮겨요.|옆 탄소에는 H가 없어서 CH3가 옮겨 가요(1,2-methyl shift). 3차 양이온이 되고 거기에 물이 붙어요.
+#15 E2Z -HBr
+3|CCC(C)(C)Br|NaOEt, EtOH, heat|CC=C(C)C|C=C(C)CC~작은 염기는 치환기가 많은 alkene을 더 많이 만들어요.|CCC(C)(C)OCC~3차 탄소에는 SN2가 일어나지 않아요.|C=CC(C)C~이중결합은 Br이 있던 탄소를 끼고 생겨야 해요.|Zaitsev 규칙을 떠올리세요.|H를 뗄 수 있는 자리는 두 곳이에요. CH2 쪽 H를 떼면 치환기 셋인 alkene이 되어 더 안정해요.
+3|CC1(Br)CCCCC1|NaOEt, EtOH, heat|CC1=CCCCC1|C=C1CCCCC1~작은 염기는 고리 안쪽 H를 떼요.|CCOC1(C)CCCCC1~3차 탄소에 강한 염기를 쓰면 E2예요.|CC1C=CCCC1~이중결합이 Br이 있던 탄소에 걸려 있어야 해요.|고리 안쪽과 바깥쪽 가운데 어느 alkene이 더 안정한가요?|고리 안의 이중결합은 치환기가 셋, 바깥은 둘이에요. 셋인 쪽이 많이 생겨요.
+5|C[C@H]1CCCC[C@H]1Br|NaOEt, EtOH|CC1=CCCCC1|CC1C=CCCC1~cis에서는 CH3 옆의 H도 반대쪽 axial에 놓일 수 있어요.|C=C1CCCCC1~Br 옆 탄소의 H를 떼야 해요.|CC1CCCCC1~제거 반응이면 이중결합이 생겨요.|Br과 H가 모두 axial이고 서로 반대쪽이어야 해요.|cis 이성질체에서 Br이 axial이 되면 양쪽 이웃 탄소에 모두 반대쪽 axial H가 있어요. 그래서 더 안정한 1-methylcyclohexene이 많이 생겨요.
+6|C[C@@H]1CCCC[C@H]1Br|NaOEt, EtOH|C[C@H]1C=CCCC1|CC1=CCCCC1~Br이 axial일 때 CH3가 달린 탄소의 H는 equatorial이라 떼어 낼 수 없어요.|C=C1CCCCC1~Br 옆 탄소의 H를 떼야 해요.|CC1CC=CCC1~이중결합은 Br이 있던 탄소에 걸려야 해요.|trans에서 Br이 axial이면 CH3도 axial이에요.|CH3가 달린 탄소에는 반대쪽 axial H가 없어요. 할 수 없이 다른 쪽 이웃의 H를 떼서 3-methylcyclohexene이 돼요. Zaitsev 규칙을 어기는 유명한 경우예요.
+#15 E2H -HBr
+3|CCC(C)(C)Br|(CH3)3COK|C=C(C)CC|CC=C(C)C~큰 염기는 안쪽 H까지 들어가기 어려워요.|CCC(C)(C)OC(C)(C)C~3차 탄소와 큰 염기는 치환이 안 돼요.|C=CC(C)C~Br이 있던 탄소가 이중결합에 들어가야 해요.|염기가 크면 바깥쪽 H를 떼요.|tert-butoxide는 덩치가 커서 막히지 않은 CH3의 H를 떼요. 치환기가 적은 alkene이 많이 생겨요(Hofmann).
+3|CCCCCBr|(CH3)3COK|C=CCCC|CCCCCOC(C)(C)C~큰 염기는 1차 탄소에서도 SN2보다 E2를 택해요.|CC=CCC~H는 Br이 달린 탄소 바로 옆에서 떨어져요.|CCCCC~이중결합이 생겨야 제거예요.|1차 halide에 큰 염기를 쓰면 어떻게 될까요?|1차에서는 보통 SN2가 이기지만, tert-butoxide는 너무 커서 뒤쪽 공격을 못 하고 H를 떼요.
+4|BrC1CCCCC1C|(CH3)3COK|CC1C=CCCC1|CC1=CCCCC1~큰 염기는 덜 막힌 쪽 H를 떼요.|C=C1CCCCC1~Br이 있던 탄소에 이중결합이 걸려야 해요.|CC1CC=CCC1~Br 바로 옆 탄소의 H를 떼야 해요.|CH3 때문에 막힌 쪽은 어디인가요?|CH3가 달린 탄소의 H는 막혀 있어요. 반대편 CH2의 H를 떼서 3-methylcyclohexene이 돼요.
+#15 E1 -H2O
+4|CC(O)C(C)(C)C|H2SO4, heat|CC(C)=C(C)C|C=CC(C)(C)C~2차 양이온이 그대로 있지 않아요. CH3가 옮겨요.|C=C(C)C(C)C~치환기가 넷인 alkene이 더 안정해요.|CC(=O)C(C)(C)C~산화제가 없어요.|양이온이 생기면 자리옮김부터 확인하세요.|물이 떨어져 2차 양이온이 되고, 옆의 CH3가 옮겨 3차가 돼요. 거기서 H⁺를 잃으면 치환기가 넷인 alkene이에요.
+4|CC1(O)CCCC1|H2SO4, heat|CC1=CCCC1|C=C1CCCC1~고리 안쪽 이중결합이 치환기가 더 많아요.|CC1CCCC1~제거 반응이면 이중결합이 있어야 해요.|CC1C=CCC1~양이온이 있던 탄소가 이중결합에 들어가요.|Zaitsev 규칙이 E1에도 맞아요.|3차 양이온이 생기고 고리 안쪽 CH2에서 H⁺가 떨어져요.
+5|OCC1CCCC1|H2SO4, heat|C1=CCCCC1|C=C1CCCC1~이것도 조금 생기지만 고리가 넓어진 쪽이 더 안정해요.|CC1=CCCC1~H만 옮긴 그림이에요. 여기서는 고리의 결합이 옮겨요.|C1CCCCC1~이중결합이 있어야 해요.|5각 고리 바로 옆에 양이온이 생기려고 해요.|물이 떨어지면서 고리의 C–C 결합이 옮겨 와 5각 고리가 6각 고리로 넓어져요. 2차 양이온에서 H⁺를 잃어 cyclohexene이 돼요.
+#15 POCl -H2O
+4|CC(O)C(C)(C)C|POCl3, pyridine|C=CC(C)(C)C|CC(C)=C(C)C~E2에는 양이온이 없어서 CH3가 옮기지 않아요.|C=C(C)C(C)C~뼈대가 바뀌는 자리옮김이 없어요.|CC(Cl)C(C)(C)C~pyridine이 염기로 H를 떼서 alkene이 돼요.|H2SO4와 무엇이 다른지 생각하세요.|OH가 OPOCl2라는 좋은 이탈기로 바뀌고, pyridine이 H를 떼는 E2가 한 번에 일어나요. 양이온이 없으니 뼈대가 그대로예요.
+#16 HX +HBr
+3|CCC=C|HBr, ether|CCC(C)Br|CCCCBr~H는 H가 더 많은 탄소로 가요.|CCC=CBr~첨가하면 이중결합이 없어져요.|CC=CC~HBr이 붙은 것이 아니에요.|더 안정한 양이온이 어디에 생기나요?|H⁺가 끝 탄소에 붙으면 2차 양이온이 돼요. Br⁻이 그 탄소에 붙어요.
+3|C=C1CCCCC1|HBr, ether|CC1(Br)CCCCC1|BrCC1CCCCC1~1차 양이온을 거쳐야 하는 길이에요.|CC1CCCCC1Br~Br⁻은 양이온이 있던 탄소에 붙어요.|C1CCCCCC1Br~고리가 넓어질 이유가 없어요.|H⁺가 CH2에 붙으면 어떤 양이온인가요?|H⁺가 CH2에 붙어 3차 양이온이 생기고 Br⁻이 거기에 붙어요.
+4|C=Cc1ccccc1|HBr, ether|CC(Br)c1ccccc1|BrCCc1ccccc1~고리 옆 양이온이 훨씬 안정해요.|C=Cc1ccc(Br)cc1~벤젠 고리에 붙으려면 Lewis 산 촉매가 필요해요.|CC(Br)C1CCCCC1~벤젠 고리는 그대로 남아요.|benzyl 양이온은 고리와 공명해요.|H⁺가 끝의 CH2에 붙으면 고리 옆에 benzyl 양이온이 생겨요. 네 개의 공명 구조로 안정해요.
+4|CC(C)C=C|HBr, ether|CCC(C)(C)Br|CC(C)C(C)Br~2차 양이온 옆에 3차가 될 자리가 있어요.|CC(C)CCBr~peroxide가 없으면 Markovnikov 방향이에요.|CC(C)(C)CBr~옮기는 것은 H이지 CH3가 아니에요.|양이온이 생긴 뒤 옆 탄소를 보세요.|2차 양이온이 생기자마자 옆 CH의 H가 옮겨 와 3차 양이온이 돼요. 그 자리에 Br⁻이 붙은 것이 많이 나와요.
+5|C=CC1(C)CCC1|HBr, ether|CC1CCCC1(C)Br|CC(Br)C1(C)CCC1~4각 고리는 넓어지면서 큰 변형을 덜어요.|BrCCC1(C)CCC1~H⁺는 끝 탄소에 붙어요.|CC(C)C1(Br)CCC1~CH3가 옮길 수도 있지만 고리가 넓어지는 쪽이 이득이 커요.|4각 고리 바로 옆에 양이온이 생겼어요.|고리의 C–C 결합 하나가 옮겨 와 4각 고리가 5각 고리로 넓어지고 3차 양이온이 돼요. 고리 변형도 크게 줄어요.
+#16 HBrR +HBr
+3|CCC=C|HBr, ROOR|CCCCBr|CCC(C)Br~peroxide가 있으면 방향이 반대예요.|CC(Br)CC=C~이중결합에 첨가되어야 해요.|CCC(Br)CBr~Br2가 아니라 HBr이에요.|Br•이 먼저 붙어요.|Br•이 끝 탄소에 붙어 더 안정한 2차 라디칼을 만들어요. 그 라디칼이 HBr에서 H를 가져와요.
+4|CC1=CCCCC1|HBr, ROOR|CC1CCCCC1Br|CC1(Br)CCCCC1~peroxide가 없을 때의 결과예요.|BrCC1CCCCC1~고리 밖 CH3는 그대로예요.|CC1=CCCCC1Br~이중결합이 없어져야 해요.|먼저 붙는 Br•이 더 안정한 라디칼을 남기는 쪽을 고르세요.|Br•이 CH3가 없는 탄소에 붙으면 3차 라디칼이 남아요. 그래서 Br과 CH3가 서로 이웃해요.
+4|CC(C)C=C|HBr, ROOR|CC(C)CCBr|CC(C)C(C)Br~라디칼 첨가는 방향이 반대예요.|CCC(C)(C)Br~라디칼은 이렇게 자리옮김하지 않아요.|CC(C)(Br)CCBr~HBr은 한 분자만 붙어요.|탄소 라디칼은 자리옮김을 하지 않아요.|Br•이 끝에 붙고 2차 라디칼이 H를 받아요. 양이온이 아니라서 H가 옮기는 일이 없어요.
+#16 X2 +Br2
+4|C1=CCCCC1|Br2, CH2Cl2|Br[C@@H]1CCCC[C@H]1Br|Br[C@@H]1CCCC[C@@H]1Br~두 Br은 서로 반대쪽에서 들어와요.|BrC1CCCCC1~HBr이 붙은 결과예요.|BrC1C=CCCC1~이중결합을 남기는 것은 NBS예요.|고리 bromonium 이온이 한쪽 면을 막아요.|bromonium 이온이 한쪽 면을 막고 있어 Br⁻은 반대쪽에서 들어와요. 두 Br은 trans예요.
+4|CC(C)(C)C=C|Br2, CH2Cl2|CC(C)(C)C(Br)CBr|CC(Br)C(C)(C)CBr~열린 양이온이 없으니 CH3가 옮기지 않아요.|CC(C)(Br)C(C)CBr~뼈대가 바뀌지 않아요.|CC(C)(C)CCBr~Br이 두 개 붙어야 해요.|bromonium 이온에서는 자리옮김이 없어요.|양전하가 고리 bromonium에 묶여 있어서 CH3가 옮기지 못해요.
+#16 HOX +BrOH
+4|CC1=CCCCC1|Br2, H2O|C[C@@]1(O)CCCC[C@H]1Br|C[C@]1(O)CCCC[C@H]1Br~OH와 Br은 서로 반대쪽에서 들어와요.|C[C@@]1(Br)CCCC[C@H]1O~물은 치환기가 많은 탄소를 공격해요.|C[C@@]1(Br)CCCC[C@H]1Br~물이 용매라 훨씬 많아서 물이 먼저 공격해요.|물은 δ+가 더 큰 탄소로 가요.|bromonium 이온에서 치환기가 많은 탄소가 δ+를 더 많이 띠어요. 물이 그 탄소를 반대쪽에서 공격해요.
+4|CC=C|Cl2, H2O|CC(O)CCl|CC(Cl)CO~물은 치환기가 많은 쪽 탄소에 붙어요.|CC(Cl)CCl~용매인 물이 더 많아요.|CC(O)CO~Cl도 하나 남아야 해요.|OH는 치환기가 많은 탄소로 가요.|chloronium 이온이 생기고 물이 가운데 탄소를 공격해요. Cl은 끝에 남아요.
+4|C=C1CCCC1|Br2, CH3OH|COC1(CBr)CCCC1|OC1(CBr)CCCC1~용매가 CH3OH라 OCH3가 붙어요.|BrC1(COC)CCCC1~친핵체는 치환기가 많은 탄소로 가요.|BrCC1(Br)CCCC1~메탄올이 Br⁻보다 훨씬 많아요.|용매가 친핵체 노릇을 해요.|bromonium 이온의 3차 탄소를 CH3OH가 공격하고 H⁺를 잃어 methyl ether가 돼요.
+#21 HYDA +H2O
+3|CC(C)=CC|H2SO4, H2O|CCC(C)(C)O|CC(O)C(C)C~3차 양이온이 더 안정해요.|CC(C)(O)C(C)O~물 하나만 붙어요.|OCCC(C)C~끝 탄소는 이중결합에 없었어요.|Markovnikov 방향이에요.|H⁺가 H가 있는 쪽 탄소에 붙어 3차 양이온이 생기고 물이 붙어요.
+4|CC(C)(C)C=C|H2SO4, H2O|CC(C)C(C)(C)O|CC(O)C(C)(C)C~자리옮김 없는 결과는 Hg(OAc)2에서 나와요.|OCCC(C)(C)C~BH3를 쓴 결과예요.|CC(C)(O)CCC~탄소 뼈대가 맞지 않아요.|산을 쓰면 진짜 탄소양이온이 생겨요.|2차 양이온 옆에 CH3가 셋 있어요. CH3 하나가 옮겨 3차 양이온이 되고 물이 거기에 붙어요.
+#21 OXY +H2O
+4|CC(C)(C)C=C|1) Hg(OAc)2, H2O; 2) NaBH4|CC(O)C(C)(C)C|CC(C)C(C)(C)O~열린 양이온이 없으니 CH3가 옮기지 않아요.|OCCC(C)(C)C~BH3를 쓸 때의 방향이에요.|CC(=O)C(C)(C)C~NaBH4는 Hg를 H로 바꿀 뿐이에요.|Markovnikov 방향, 자리옮김 없음이에요.|고리 mercurinium 이온을 물이 열고, NaBH4가 Hg를 H로 바꿔요. 뼈대는 그대로예요.
+4|CC(C)C=C|1) Hg(OAc)2, CH3OH; 2) NaBH4|COC(C)C(C)C|CCC(C)(C)OC~H가 옮기는 자리옮김이 없어요.|COCCC(C)C~끝이 아니라 치환기가 많은 탄소에 붙어요.|CC(O)C(C)C~물 대신 CH3OH를 썼어요.|물 대신 알코올을 쓰면 ether가 돼요.|메탄올이 mercurinium 이온을 열어 OCH3가 붙어요. 이 방법을 alkoxymercuration이라고 해요.
+#21 HB +H2O
+3|CC(C)=CC|1) BH3, THF; 2) H2O2, NaOH|CC(C)C(C)O|CCC(C)(C)O~B는 덜 막힌 탄소에 붙어요.|CC(C)=C(C)O~이중결합이 없어져요.|CC(C)(O)C(C)O~OH는 하나만 붙어요.|OH는 B가 붙었던 자리에 와요.|B가 치환기가 적은 탄소에 붙고, 그 자리가 OH로 바뀌어요.
+4|C=C1CCCCC1|1) BH3, THF; 2) H2O2, NaOH|OCC1CCCCC1|CC1(O)CCCCC1~산을 쓴 결과예요.|CC1CCCCC1O~이중결합 밖 탄소에는 붙지 않아요.|O=CC1CCCCC1~산화제는 C–B만 C–OH로 바꿔요.|anti-Markovnikov 방향이에요.|B가 막히지 않은 CH2에 붙고, 산화되면 1차 알코올이 돼요.
+5|CC1=CCCCC1|1) BH3, THF; 2) H2O2, NaOH|C[C@@H]1CCCC[C@H]1O|C[C@H]1CCCC[C@H]1O~H와 OH가 같은 면에서 들어오면 CH3와 OH는 반대쪽이 돼요.|CC1(O)CCCCC1~Markovnikov 방향이에요.|CC1CCCC(O)C1~OH는 이중결합 탄소에만 붙어요.|H와 B는 같은 면에서 함께 들어와요.|H와 B가 같은 면에서 들어오면 원래 있던 CH3는 반대쪽으로 밀려요. 그래서 CH3와 OH가 trans예요. 거울상도 같은 양이 생겨요.
+5|CC1=CCCC1|1) BD3, THF; 2) H2O2, NaOH|C[C@]1([2H])CCC[C@H]1O|C[C@@]1([2H])CCC[C@H]1O~D와 OH는 같은 면이어야 해요.|CC1(O)CCCC1[2H]~방향이 반대예요.|C[C@@H]1CCC[C@H]1O~BD3의 D가 붙어야 해요.|BD3는 D와 B를 같은 면에서 넣어요.|D가 CH3가 달린 탄소에, B가 옆 탄소에 같은 면으로 붙어요. B 자리는 배치를 유지한 채 OH가 돼요.
+#22 EPX +O
+3|CC=C|mCPBA, CH2Cl2|CC1CO1|CC(O)CO~물과 산이 있어야 고리가 열려요.|CC(C)=O~산소는 두 탄소에 함께 걸쳐요.|CCC=O~결합이 옮기지 않아요.|산소 하나가 이중결합 위에 얹혀요.|peroxy acid가 산소 하나를 이중결합에 건네 3각 고리 ether가 돼요.
+4|CC(C)=CCCC=C|mCPBA (1 equiv)|CC1(C)OC1CCC=C|CC(C)=CCCC1CO1~전자가 많은 이중결합이 먼저 반응해요.|CC(C)(O)C(O)CCC=C~고리를 열 물과 산이 없어요.|CC1(C)OC1CCC1CO1~1당량이면 한 곳만 반응해요.|치환기가 많은 alkene이 전자가 더 많아요.|mCPBA는 친전자체예요. 알킬기가 셋 붙은 이중결합이 전자가 많아서 먼저 반응해요.
+#22 DIOL +O2H2
+4|CC1=CCCCC1|OsO4 (cat.), NMO|C[C@]1(O)CCCC[C@H]1O|C[C@@]1(O)CCCC[C@H]1O~OsO4는 두 OH를 같은 면에 넣어요.|C[C@]12CCCC[C@H]1O2~epoxide는 mCPBA로 만들어요.|CC(=O)CCCCC=O~C=C를 자르는 것은 O3예요.|두 산소가 한 번에 같은 면에서 들어와요.|고리 osmate가 한쪽 면에 생기고, 풀리면 두 OH가 cis로 남아요.
+4|C1=CCCCC1|1) mCPBA; 2) H3O+|O[C@@H]1CCCC[C@H]1O|O[C@@H]1CCCC[C@@H]1O~물은 epoxide의 반대쪽에서 들어와요.|O=CCCCCC=O~결합을 자르는 시약이 아니에요.|OC1CCCCC1~OH가 둘 생겨요.|epoxide를 여는 물은 어느 쪽에서 오나요?|epoxide가 한쪽 면을 막고 있어서 물은 반대쪽에서 공격해요. 두 OH는 trans예요.
+#22 OZ -
+3|CC(C)=CC|1) O3; 2) (CH3)2S|CC(C)=O.CC=O|CC(C)=O.CC(=O)O~(CH3)2S를 쓰면 알데하이드에서 멈춰요.|CC(C)O.CCO~C=O가 알코올로 줄지 않아요.|CC(C)C(C)=O~C=C가 완전히 끊어져야 해요.|C=C를 잘라 양쪽에 O를 하나씩 붙이세요.|이중결합을 가위로 자르고 두 탄소에 각각 =O를 붙이면 acetone과 acetaldehyde예요.
+4|CC1=CCCC1|1) O3; 2) (CH3)2S|CC(=O)CCCC=O|CC(=O)CCCC(=O)O~산화 조건이 아니라서 알데하이드로 남아요.|CC1(O)CCCC1O~고리의 C=C가 끊어져요.|O=CCCCC=O~CH3가 달린 탄소는 ketone이 돼요.|고리 안의 C=C를 자르면 사슬 하나가 돼요.|고리가 열려 분자 하나가 나와요. CH3가 달린 쪽은 ketone, H가 달린 쪽은 알데하이드예요.
+4|C=C1CCCCC1|KMnO4, H3O+, heat|O=C1CCCCC1|O=C(O)C1CCCCC1~C=C가 끊어지면 그 탄소는 고리에 남아요.|O=CC1CCCCC1~고리 밖 탄소가 떨어져 나가요.|OCC1(O)CCCCC1~뜨거운 산성 조건에서는 결합이 끊어져요.|=CH2는 CO2가 되어 날아가요.|고리 탄소는 H가 없으니 ketone에서 멈추고, CH2 쪽은 끝까지 산화되어 CO2가 돼요.
+#22 H2 +H2
+4|CC1=C(C)CCCC1|H2, Pd/C|C[C@H]1CCCC[C@H]1C|C[C@@H]1CCCC[C@H]1C~두 H는 금속 표면에서 같은 면으로 와요.|CC1CCCC=C1C~이중결합에 H가 붙어야 해요.|CC1(C)CCCCC1~뼈대가 바뀌지 않아요.|H 둘이 같은 면에서 들어와요.|두 H가 촉매 표면에서 같은 면으로 붙어요. 두 CH3는 함께 반대쪽으로 밀려 cis가 돼요.
+4|O=C1C=CCCC1|H2, Pd/C|O=C1CCCCC1|OC1CCCCC1~보통 조건에서 C=O는 C=C보다 훨씬 느려요.|OC1C=CCCC1~NaBH4 쪽에 가까운 결과예요.|C1CCCCC1~C=O가 CH2로 바뀌지는 않아요.|C=C와 C=O 가운데 무엇이 빨리 수소화되나요?|Pd/C는 상온에서 C=C를 먼저 환원해요. ketone은 그대로 남아요.
+#22 CARB -
+4|C1=CCCCC1|CHCl3, KOH|ClC1(Cl)[C@@H]2CCCC[C@H]12|C1CC[C@@H]2C[C@@H]2C1~CH2I2와 Zn(Cu)를 쓴 결과예요.|ClC1CCCCC1C(Cl)Cl~carbene은 두 탄소에 한꺼번에 붙어요.|ClC1CCCCC1Cl~Cl2를 넣은 결과예요.|KOH가 CHCl3에서 무엇을 만드나요?|염기가 H⁺를 떼고 Cl⁻이 떠나면 :CCl2(dichlorocarbene)가 생겨요. 이것이 이중결합에 한 번에 얹혀 3각 고리가 돼요.
+4|C/C=C/C|CH2I2, Zn(Cu)|C[C@H]1C[C@@H]1C|C[C@H]1C[C@H]1C~trans alkene의 배치가 그대로 남아야 해요.|CC1CC1~뼈대 탄소 하나가 사라졌어요.|CC(CI)CC~Simmons–Smith 반응은 고리를 만들어요.|alkene의 모양이 그대로 남아요.|CH2가 한 번에 얹혀서 trans였던 두 CH3는 3각 고리에서도 trans예요.

@@ -1,0 +1,105 @@
+#36 EAS -
+3|COc1ccccc1|Br2, FeBr3|COc1ccc(Br)cc1|COc1cccc(Br)c1~OCH3는 전자를 밀어 ortho와 para로 이끌어요.|BrCOc1ccccc1~Lewis 산 촉매에서는 고리에 붙어요.|Brc1ccccc1~OCH3는 떨어지지 않아요.|OCH3는 어디로 이끄나요?|산소의 전자쌍이 para 자리 양이온을 붙잡아 줘요. ortho는 옆의 OCH3 때문에 비좁아요.
+3|O=[N+]([O-])c1ccccc1|Cl2, FeCl3|O=[N+]([O-])c1cccc(Cl)c1|O=[N+]([O-])c1ccc(Cl)cc1~para 공격은 양전하가 NO2 바로 옆에 와서 불안정해요.|O=[N+]([O-])c1ccccc1Cl~ortho도 양전하가 NO2 바로 옆에 와요.|Clc1ccccc1~NO2는 떨어지지 않아요.|NO2는 전자를 당겨요.|NO2가 전자를 세게 당겨요. meta로 붙어야만 양전하가 NO2 바로 옆을 피할 수 있어요.
+4|Cc1ccccc1|(CH3)2CHCl, AlCl3|Cc1ccc(C(C)C)cc1|Cc1cccc(C(C)C)c1~CH3는 ortho와 para로 이끌어요.|CC(C)Cc1ccccc1~새 결합은 고리 탄소에 생겨요.|CCCc1ccc(C)cc1~2차 양이온은 그대로 붙어요.|덩치 큰 친전자체는 비좁은 곳을 피해요.|isopropyl 양이온이 para에 주로 붙어요. ortho는 CH3와 부딪혀요.
+5|c1ccccc1|CH3CH2CH2Cl, AlCl3|CC(C)c1ccccc1|CCCc1ccccc1~1차 양이온은 H가 옮겨 2차로 바뀌어요.|CCCc1ccccc1Cl~이 조건의 친전자체는 탄소양이온이에요.|C=CCc1ccccc1~이중결합이 생기지 않아요.|생기는 양이온이 그대로 있을까요?|AlCl3가 Cl을 떼면서 H가 옮겨 2차 양이온이 돼요. 곧은 사슬을 붙이려면 acylation을 쓰고 C=O를 없애야 해요.
+4|c1ccccc1|CH3CH2COCl, AlCl3|CCC(=O)c1ccccc1|CCCc1ccccc1~C=O는 이 단계에서 없어지지 않아요.|CC(=O)Cc1ccccc1~C=O 탄소가 고리에 바로 붙어요.|CCOc1ccccc1~산소가 아니라 탄소가 붙어요.|acylium 이온은 자리옮김하지 않아요.|acylium 이온의 탄소가 고리에 붙어 ketone이 돼요. 이 ketone은 고리의 힘을 빼서 한 번만 붙고 멈춰요.
+5|Cc1ccc(C(=O)O)cc1|Br2, FeBr3|Cc1ccc(C(=O)O)cc1Br|Cc1ccc(C(=O)O)c(Br)c1~COOH의 ortho는 막아야 할 자리예요.|BrCc1ccc(C(=O)O)cc1~곁사슬은 빛이나 NBS로 바꿔요.|Cc1ccc(Br)cc1~COOH는 떨어지지 않아요.|두 치환기가 가리키는 자리가 겹치나요?|CH3의 ortho 자리와 COOH의 meta 자리가 같은 탄소예요. 두 치환기가 한곳을 가리켜요.
+5|CC(=O)Nc1ccccc1|HNO3, H2SO4|CC(=O)Nc1ccc([N+](=O)[O-])cc1|CC(=O)Nc1cccc([N+](=O)[O-])c1~N의 전자쌍이 para를 도와요.|O=[N+]([O-])c1ccccc1~NHCOCH3는 떨어지지 않아요.|CC(=O)N([N+](=O)[O-])c1ccccc1~amide의 N은 친핵성이 아주 약해요.|NHCOCH3는 적당히 활성화해요.|N의 전자쌍이 고리로도 가서 ortho, para로 이끌어요. 덩치 때문에 para가 많아요.
+#36 SIDE -
+4|CCCc1ccccc1|KMnO4, H2O, heat; then H3O+|O=C(O)c1ccccc1|O=C(O)CCc1ccccc1~고리 바로 옆 탄소에서 끊어져요.|O=CCCc1ccccc1~알데하이드에서 멈추지 않아요.|Oc1ccccc1~고리에 탄소 하나가 남아요.|사슬이 길어도 결과는 같아요.|benzyl 탄소부터 산화되어 나머지 사슬은 잘려 나가요. 고리에는 COOH 하나만 남아요.
+4|CC(C)(C)c1ccc(C)cc1|KMnO4, H2O, heat; then H3O+|CC(C)(C)c1ccc(C(=O)O)cc1|Cc1ccc(C(=O)O)cc1~tert-butyl은 benzyl H가 없어서 그대로예요.|O=C(O)c1ccc(C(=O)O)cc1~둘 다 바뀌려면 둘 다 benzyl H가 있어야 해요.|CC(C)(C)c1ccc(CO)cc1~카복실산까지 산화돼요.|benzyl H가 있는 사슬만 반응해요.|CH3에는 benzyl H가 있어 COOH가 되고, tert-butyl은 떼어 낼 H가 없어 남아요.
+#36 CLEM -
+4|CCC(=O)c1ccccc1|Zn(Hg), HCl|CCCc1ccccc1|CCC(O)c1ccccc1~알코올에서 멈추지 않아요.|CC=Cc1ccccc1~이중결합이 남지 않아요.|CCC(=O)C1CCCCC1~벤젠 고리는 그대로예요.|C=O가 CH2로 바뀌어요.|Clemmensen 환원은 고리 옆 ketone을 CH2로 바꿔요. 곧은 사슬 alkylbenzene을 만드는 마지막 단계예요.
+#36 SNAR -
+5|O=[N+]([O-])c1ccc(Cl)c([N+](=O)[O-])c1|NaOCH3, CH3OH|COc1ccc([N+](=O)[O-])cc1[N+](=O)[O-]|COc1ccc(Cl)c([N+](=O)[O-])c1~이탈기는 Cl⁻이에요.|O=[N+]([O-])c1cccc([N+](=O)[O-])c1~Cl 자리에 OCH3가 와요.|O=[N+]([O-])c1cc([N+](=O)[O-])c(Cl)cc1OC~H가 아니라 Cl이 있는 탄소를 공격해요.|NO2가 음전하를 받아 줘요.|CH3O⁻이 Cl이 있는 탄소에 붙고 음전하가 ortho와 para의 NO2로 퍼져요. 그다음 Cl⁻이 떨어져요.
+6|Cc1ccc(Cl)cc1|NaNH2, NH3|Cc1ccc(N)cc1.Cc1cccc(N)c1|Cc1ccc(N)cc1.Cc1ccccc1N~삼중결합은 C3와 C4 사이에만 생겨요.|NCc1ccc(Cl)cc1~곁사슬이 아니라 고리에서 일어나요.|Cc1ccc(N)c(Cl)c1~HCl이 먼저 떨어져 나가요.|benzyne의 두 끝을 떠올리세요.|NaNH2가 Cl 옆의 H를 떼고 Cl⁻이 떠나 benzyne이 돼요. NH2⁻은 삼중결합의 양쪽 어디든 붙을 수 있어 두 가지가 나와요.
+#37 NAB +H2
+3|O=C1CCCCC1C|NaBH4, CH3OH|OC1CCCCC1C|CC1CCCCC1~C=O가 CH2로 바뀌지는 않아요.|C1CCCCC1.CO~C–C 결합은 끊어지지 않아요.|CC1=CCCCC1~제거가 아니에요.|H⁻이 C=O 탄소에 붙어요.|H⁻이 붙어 alkoxide가 되고 메탄올이 H⁺를 줘서 2차 알코올이 돼요.
+4|COC(=O)CCC(C)=O|NaBH4, CH3OH|COC(=O)CCC(C)O|OCCCC(C)=O~NaBH4는 ester를 거의 환원하지 못해요.|OCCCC(C)O~둘 다 환원하려면 LiAlH4가 필요해요.|COC(=O)CCCC~C=O가 CH2로 가지 않아요.|ester와 ketone 가운데 누가 더 잘 반응하나요?|ketone이 더 좋은 친전자체예요. NaBH4는 약해서 ester는 그대로 둬요.
+4|O=CC=Cc1ccccc1|NaBH4, CH3OH|OCC=Cc1ccccc1|OCCCc1ccccc1~C=C는 그대로 남아요.|O=CCCc1ccccc1~이것은 H2와 Pd의 결과예요.|CC=Cc1ccccc1~CH3까지 환원되지 않아요.|H⁻은 C=O로 가요.|H⁻이 C=O 탄소를 공격해 1차 알코올이 돼요. 떨어져 있는 C=C는 전자가 많아 H⁻을 받지 않아요.
+#37 LAH -
+4|COC(=O)CCC(C)=O|1) LiAlH4, ether; 2) H3O+|OCCCC(C)O|COC(=O)CCC(C)O~NaBH4를 쓴 결과예요.|O=CCCC(C)O~LiAlH4는 알데하이드에서 멈추지 않아요.|OCCCC(C)=O~ketone이 ester보다 먼저 환원돼요.|LiAlH4는 ester도 환원해요.|ester에는 H⁻이 두 번 들어가 1차 알코올이 되고, ketone은 2차 알코올이 돼요.
+4|O=C1CCCCO1|1) LiAlH4, ether; 2) H3O+|OCCCCCO|OC1CCCCO1~hemiacetal은 열려서 더 환원돼요.|C1CCOCC1~C–O 결합이 끊어져요.|O=CCCCCO~알데하이드에서 멈추지 않아요.|lactone은 고리 모양의 ester예요.|고리 ester가 열리면서 두 끝이 모두 OH가 돼요. 생성물은 하나예요.
+#37 GRK -
+3|CCC(C)=O|1) CH3CH2MgBr, ether; 2) H3O+|CCC(C)(O)CC|CCC(C)OCC~새 결합은 탄소와 탄소 사이에 생겨요.|CCC(O)CCC~탄소의 연결이 달라요.|CCC(=C)CC~산으로 헹구는 정도로는 물이 떨어지지 않아요.|C=O 탄소에 ethyl이 붙어요.|ethyl의 탄소가 C=O 탄소를 공격하고, 산을 넣으면 OH가 돼요. 3차 알코올이에요.
+4|O=Cc1ccccc1|1) (CH3)2CHMgBr, ether; 2) H3O+|CC(C)C(O)c1ccccc1|CC(C)Cc1ccccc1~산소는 남아 OH가 돼요.|CC(C)C(=O)c1ccccc1~산화되어야 ketone이에요.|CC(C)OCc1ccccc1~O가 아니라 C를 공격해요.|알데하이드는 2차 알코올이 돼요.|isopropyl 탄소가 C=O 탄소에 붙어요. H 하나가 원래 있었으니 2차 알코올이에요.
+#37 GRE -
+4|COC(=O)c1ccccc1|1) CH3MgBr (2 equiv), ether; 2) H3O+|CC(C)(O)c1ccccc1|CC(=O)c1ccccc1~ketone은 ester보다 빨리 한 번 더 반응해요.|COC(C)(O)c1ccccc1~OCH3는 이탈기로 떨어져요.|CC(C)(OC)c1ccccc1~알코올이 남아요.|시약이 두 번 들어가요.|첫 번째가 OCH3를 밀어내 ketone을 만들고, 두 번째가 그 ketone에 붙어요. 같은 CH3가 두 개인 3차 알코올이에요.
+5|O=C1CCCO1|1) CH3MgBr (excess), ether; 2) H3O+|CC(C)(O)CCCO|CC(=O)CCCO~중간에 생긴 ketone도 반응해요.|CC1(C)CCCO1~고리 산소는 이탈기로 떨어져 사슬 끝의 OH가 돼요.|CC(O)CCCO~CH3가 두 개 붙어요.|고리 ester는 열려도 한 분자예요.|두 번 공격을 받으며 고리가 열려요. 떨어진 산소는 사슬 끝의 1차 OH로 남아요.
+#38 CYA -
+4|O=Cc1ccccc1|HCN, KCN (cat.)|N#CC(O)c1ccccc1|N#CC(=O)c1ccccc1~C=O가 C–OH로 바뀌어야 해요.|N#Cc1ccccc1~탄소가 하나 늘어요.|N=Cc1ccccc1~CN⁻은 탄소로 공격해요.|CN⁻의 탄소가 공격해요.|CN⁻의 탄소가 C=O 탄소에 붙고 산소가 H⁺를 얻어요. 이것이 cyanohydrin이에요.
+5|CC(=O)c1ccccc1|1) HCN, KCN; 2) H3O+, heat|CC(O)(C(=O)O)c1ccccc1|CC(O)(CN)c1ccccc1~LiAlH4를 써야 CH2NH2가 돼요.|CC(O)(C#N)c1ccccc1~산과 열로 CN도 바뀌어요.|CC(C(=O)O)c1ccccc1~OH는 남아 있어요.|CN은 무엇으로 가수분해되나요?|먼저 cyanohydrin이 되고, 산과 열이 CN을 COOH로 바꿔요. α-hydroxy acid를 만드는 방법이에요.
+#38 CONJ -
+5|O=C1C=CCCC1|1) (CH3)2CuLi, ether; 2) H3O+|CC1CCCC(=O)C1|CC1(O)C=CCCC1~C=O를 바로 공격하는 것은 CH3Li예요.|CC1CCCCC1=O~β 탄소에 붙어요. α가 아니에요.|CC1=CC(=O)CCC1~C=C가 없어져요.|구리 시약은 β 탄소로 가요.|CH3가 β 탄소에 붙고 enolate가 되었다가 H⁺를 받아 ketone으로 돌아와요(1,4-첨가).
+5|O=C1C=CCCC1|1) CH3Li, ether; 2) H3O+|CC1(O)C=CCCC1|CC1CCCC(=O)C1~β 탄소로 가는 것은 Gilman 시약이에요.|CC1C=CCCC1=O~α 탄소는 공격받는 자리가 아니에요.|CC1(O)CCCCC1~C=C는 남아요.|센 친핵체는 C=O로 바로 가요.|CH3Li는 단단하고 센 친핵체라 C=O 탄소를 바로 공격해요(1,2-첨가). 이중결합이 남은 allyl 알코올이에요.
+5|CC(=O)C=C|(CH3)2NH|CC(=O)CCN(C)C|CC(O)(C=C)N(C)C~1,2-첨가는 되돌아가요.|CC(=O)C(C)N(C)C~N은 β 탄소에 붙어요.|CC(=O)C=CN(C)C~C=C에 첨가되어 사라져요.|아민은 되돌아갈 수 있는 친핵체예요.|아민의 1,2-첨가는 되돌아가고, C=O를 지키는 1,4-첨가가 쌓여요. N은 β 탄소에 붙어요.
+#39 IMI -
+3|O=C1CCCCC1|CH3CH2NH2, H+ (cat.)|CCN=C1CCCCC1|CCNC1=CCCCC1~1차 아민은 N에 H가 남아 C=N이 돼요.|CCNC1(O)CCCCC1~물이 떨어져 나가요.|CCNC1CCCCC1~환원제가 없어요.|1차 아민과 ketone이에요.|N이 붙어 carbinolamine이 되고 물이 떨어져 C=N이 돼요.
+4|O=C1CCCC1|pyrrolidine, H+ (cat.)|C1=C(N2CCCC2)CCC1|C1CCC(=[N+]2CCCC2)C1~중성으로 가려면 α 탄소의 H⁺를 잃어요.|OC1(N2CCCC2)CCCC1~물이 떨어져요.|C1CCC(N2CCCC2)C1~환원제가 없어요.|2차 아민은 N에 뗄 H가 없어요.|N에 H가 없어서 iminium 이온이 α 탄소의 H⁺를 잃고 C=C를 만들어요. 이것이 enamine이에요.
+#39 ACE -
+4|O=C1CCCCC1|HOCH2CH2OH, TsOH (−H2O)|C1CCC2(CC1)OCCO2|OCCOC1(O)CCCCC1~물을 없애면 acetal까지 가요.|C1CCC(OCCO)CC1~환원된 것이 아니에요.|O=C1CCCCC1OCCO~α 탄소가 아니라 C=O 탄소가 바뀌어요.|C=O의 산소가 물로 빠져요.|OH 둘이 C=O 탄소에 붙어 5각 고리 acetal이 돼요. 물을 없애면 끝까지 가요.
+5|COC(=O)CCC(C)=O|1) HOCH2CH2OH, H+; 2) LiAlH4; 3) H3O+|CC(=O)CCCO|CC(O)CCCO~ketone은 보호되어 있었어요.|COC(=O)CCC(C)O~보호한 것은 ketone이에요.|CC1(CCCO)OCCO1~마지막 산이 보호기를 벗겨요.|왜 첫 단계에서 acetal을 만들까요?|ketone을 acetal로 가려 두고 ester만 LiAlH4로 환원해요. 마지막에 산으로 acetal을 벗기면 ketone이 돌아와요.
+#39 WIT -
+4|O=C1CCCCC1|(C6H5)3P=CH2|C=C1CCCCC1|CC1=CCCCC1~이중결합은 정확히 C=O가 있던 자리에 생겨요.|CC1(O)CCCCC1~Grignard 시약의 결과예요.|OCC1CCCCC1~산소는 P로 가 버려요.|C=O의 O를 CH2로 바꾸세요.|C=O의 산소가 인에게 가고, 그 자리에 CH2가 이중결합으로 들어와요.
+5|O=Cc1ccccc1|(C6H5)3P=CHCO2CH3|COC(=O)/C=C/c1ccccc1|COC(=O)/C=C\c1ccccc1~안정한 ylide는 E alkene을 만들어요.|COC(=O)CCc1ccccc1~이중결합이 남아요.|COC(=O)CC(O)c1ccccc1~산소는 인에게 가요.|ester가 붙은 안정한 ylide예요.|C=O 자리에 C=C가 생겨요. ester로 안정해진 ylide는 E 모양을 만들어요.
+#39 WK -
+4|CC(=O)C1CCCCC1|NH2NH2, KOH, heat|CCC1CCCCC1|CC(O)C1CCCCC1~알코올에서 멈추지 않아요.|CC(=NN)C1CCCCC1~hydrazone은 중간에 생겼다가 N2를 잃어요.|C=CC1CCCCC1~단일결합으로 끝나요.|N2가 날아가요.|C=O가 hydrazone이 되고 염기와 열로 N2가 빠지면서 CH2가 돼요.
+#39 REDAM -
+5|CC(=O)Cc1ccccc1|CH3NH2, NaBH3CN|CNC(C)Cc1ccccc1|CN=C(C)Cc1ccccc1~NaBH3CN이 C=N을 환원해요.|CC(O)Cc1ccccc1~NaBH3CN은 약해서 iminium을 먼저 환원해요.|CC(=O)C(NC)c1ccccc1~N은 C=O가 있던 탄소에 붙어요.|imine이 생기자마자 환원돼요.|CH3NH2가 C=O와 imine을 만들고, NaBH3CN의 H⁻이 그 탄소에 붙어 아민이 돼요.
+#39 BV +O
+5|CC(=O)C1CCCCC1|mCPBA|CC(=O)OC1CCCCC1|COC(=O)C1CCCCC1~가지가 많은 쪽이 옮겨 가요.|O=C(O)C1CCCCC1.C~C–C 결합이 끊어져 두 조각이 되지 않아요.|CC(=O)C1(O)CCCCC1~O는 C=O 바로 옆 결합 사이에 끼어들어요.|어느 쪽 알킬이 산소로 옮기나요?|2차인 cyclohexyl이 methyl보다 잘 옮겨요. 산소는 C=O와 cyclohexyl 사이에 끼어들어요.
+5|O=C1CCCC1C|mCPBA|CC1CCCC(=O)O1|CC1CCCOC1=O~가지가 많은 탄소 쪽에 O가 들어가요.|CC1(O)CCCC1=O~α 탄소에 OH가 붙는 반응이 아니에요.|O=C(O)CCCC(C)O~고리 ester로 남아요.|고리가 한 칸 넓어져요.|C=O 옆의 두 탄소 가운데 치환기가 많은 쪽이 산소로 옮겨 6각 lactone이 돼요.
+#40 OXA -
+4|N#CCc1ccccc1|H3O+, heat|O=C(O)Cc1ccccc1|NCCc1ccccc1~LiAlH4를 쓴 결과예요.|O=C(O)c1ccccc1~탄소 수는 그대로예요.|O=CCc1ccccc1~DIBAL-H를 쓴 결과예요.|CN의 탄소가 COOH의 탄소가 돼요.|물이 C≡N에 붙어 amide가 되었다가 더 가수분해되어 COOH와 NH4⁺가 돼요.
+4|CC(C)(C)Br|1) Mg, ether; 2) CO2; 3) H3O+|CC(C)(C)C(=O)O|C=C(C)C~Grignard 시약이 되면 제거가 일어나지 않아요.|CC(C)(C)O~탄소와 탄소가 이어져요.|CC(C)(C)CO~CO2는 카복실산을 줘요.|NaCN으로는 안 되는 3차 halide예요.|3차 halide는 SN2가 안 돼 NaCN을 못 써요. Grignard 시약으로 바꾸면 CO2에 붙어 카복실산이 돼요.
+#40 NITG -
+5|N#Cc1ccccc1|1) CH3CH2MgBr, ether; 2) H3O+|CCC(=O)c1ccccc1|CCC(O)(CC)c1ccccc1~C=N 음이온은 한 번 더 공격받지 않아요.|CCC(N)c1ccccc1~산이 C=N을 C=O로 바꿔요.|O=C(O)c1ccccc1~ethyl이 탄소에 붙어요.|한 번만 붙고 멈춰요.|C≡N에 ethyl이 붙어 imine 음이온이 되고, 산과 물이 그것을 ketone으로 바꿔요.
+#41 ACY -
+3|O=C(Cl)c1ccccc1|(CH3)2NH (2 equiv)|CN(C)C(=O)c1ccccc1|CN(C)C(Cl)(O)c1ccccc1~Cl⁻이 떨어지며 C=O가 돌아와요.|CN(C)c1ccccc1~C=O는 남아요.|CNC(=O)c1ccccc1~N에 CH3가 둘이에요.|2당량을 쓰는 까닭도 생각해 보세요.|N이 C=O에 붙고 Cl⁻이 떨어져 amide가 돼요. 두 번째 아민은 HCl을 잡아요.
+4|O=C1CCC(=O)O1|CH3OH|COC(=O)CCC(=O)O|COC(=O)CCC(=O)OC~한 번만 열려요. 반대쪽은 산으로 남아요.|O=C(O)CCC(=O)O~물이 아니라 메탄올이에요.|COC1CCC(=O)O1~C–O 결합이 끊어져 고리가 열려요.|고리 anhydride가 열리면 양쪽이 달라져요.|메탄올이 한쪽 C=O를 공격해 고리가 열려요. 한쪽은 ester, 다른 쪽은 COOH예요.
+4|O=C(Cl)CCc1ccccc1|1) (CH3)2CuLi, ether; 2) H3O+|CC(=O)CCc1ccccc1|CC(C)(O)CCc1ccccc1~Grignard 시약의 결과예요.|O=CCCc1ccccc1~수소가 아니라 CH3를 줘요.|CC(Cl)(O)CCc1ccccc1~Cl⁻이 떨어져요.|구리 시약은 ketone에서 멈춰요.|Gilman 시약은 산 염화물에만 반응하고 ketone은 건드리지 않아요.
+#41 FIS -
+4|O=C(O)c1ccccc1O|CH3OH, H2SO4|COC(=O)c1ccccc1O|COc1ccccc1C(=O)O~phenol의 OH는 이 조건에서 ether가 되지 않아요.|COC(=O)c1ccccc1OC~COOH만 반응해요.|O=Cc1ccccc1O~환원이 아니에요.|이 생성물은 파스 냄새가 나요.|산이 C=O를 활성화하고 메탄올이 붙은 뒤 물이 떨어져 ester가 돼요. methyl salicylate예요.
+4|O=C(O)CCCCO|H2SO4 (cat.), heat|O=C1CCCCO1|O=C(O)CCC=C~분자 안의 OH가 COOH를 공격해요.|OCCCCCO~환원제가 없어요.|O=CCCCC(=O)O~산화제가 없어요.|OH와 COOH가 한 분자에 있어요.|사슬 끝의 OH가 자기 COOH를 공격해 6각 고리 ester(lactone)가 돼요.
+#42 DIB -
+4|CCOC(=O)C1CCCCC1|1) DIBAL-H, −78 °C; 2) H3O+|O=CC1CCCCC1|OCC1CCCCC1~LiAlH4를 쓴 결과예요.|O=C(O)C1CCCCC1~가수분해의 결과예요.|CCOCC1CCCCC1~OCH2CH3가 떨어져 나가요.|낮은 온도와 1당량이 열쇠예요.|H⁻ 하나가 붙은 중간체가 −78 °C에서는 무너지지 않아요. 물을 넣을 때 알데하이드가 돼요.
+#42 AMR -
+4|CN(C)C(=O)c1ccccc1|1) LiAlH4, ether; 2) H2O|CN(C)Cc1ccccc1|OCc1ccccc1~amide에서는 산소가 떨어져 나가요.|O=Cc1ccccc1~알데하이드에서 멈추지 않아요.|CN(C)C(O)c1ccccc1~C–O가 끊어지고 CH2가 돼요.|amide는 아민이 돼요.|H⁻이 붙은 뒤 N의 전자쌍이 산소를 밀어내 iminium 이온이 되고, H⁻이 한 번 더 붙어요. C=O가 CH2가 돼요.
+#42 HOF -
+5|NC(=O)CCc1ccccc1|Br2, NaOH, H2O|NCCc1ccccc1|NCCCc1ccccc1~C=O 탄소가 CO2로 빠져요.|O=C(O)CCc1ccccc1~아민이 생겨요.|O=C(NBr)CCc1ccccc1~중간체에서 멈추지 않아요.|탄소가 하나 줄어요.|N에 Br이 붙은 뒤 알킬기가 N으로 옮겨 isocyanate가 되고, 물과 만나 CO2를 잃어 아민이 돼요.
+#42 TRA -
+4|CCOC(=O)c1ccccc1|1) NaOH, H2O; 2) H3O+|O=C(O)c1ccccc1|O=Cc1ccccc1~환원이 아니에요.|OCc1ccccc1~환원제가 없어요.|CCOc1ccccc1~C=O가 빠져나가지 않아요.|비누를 만드는 반응과 같아요.|OH⁻이 C=O를 공격하고 ethoxide가 떨어져요. 산이 H⁺를 바로 내줘서 되돌아가지 않아요.
+#43 KIN -H+CH3
+5|CC1CCCCC1=O|1) LDA, THF, −78 °C; 2) CH3I|CC1CCCC(C)C1=O|CC1(C)CCCCC1=O~막히지 않은 쪽 H가 먼저 떨어져요.|COC1=CCCCC1C~보통 탄소에 알킬이 붙어요.|CC1CCCCC1(C)O~C=O는 그대로예요.|LDA는 크고 차가운 조건이에요.|LDA는 덩치가 커서 막히지 않은 쪽 H를 빨리 떼요. 그 enolate의 탄소가 CH3I를 공격해요.
+4|CCOC(=O)CC|1) LDA, THF, −78 °C; 2) CH3I|CCOC(=O)C(C)C|CCOC(=O)CCC~α 탄소에 붙어요.|CCC(=O)CC~ester의 OCH2CH3는 남아요.|CCOC(C)(O)CC~C=O를 공격하지 않아요.|α 탄소의 H가 떨어져요.|LDA가 ester를 모두 enolate로 바꾸고, α 탄소가 SN2로 CH3I를 공격해요.
+#43 HAL -H+Br
+4|CC(=O)c1ccccc1|Br2, CH3COOH|O=C(CBr)c1ccccc1|CC(=O)c1cccc(Br)c1~고리 치환에는 FeBr3가 필요해요.|O=C(C(Br)Br)c1ccccc1~산에서는 한 번에서 멈춰요.|CC(Br)(O)c1ccccc1~α 탄소에 붙어요.|산 조건에서는 enol을 거쳐요.|enol의 C=C가 Br2를 공격해요. Br이 붙으면 다음 enol이 잘 안 생겨서 한 번에서 멈춰요.
+#43 IODO -
+4|CC(=O)C1CCCCC1|1) I2, NaOH; 2) H3O+|O=C(O)C1CCCCC1|O=C(CI)C1CCCCC1~염기에서는 세 번 다 붙어요.|O=CC1CCCCC1~카복실산이 돼요.|O=C1CCCCC1~떨어지는 것은 CHI3예요.|노란 가루가 생겨요.|염기에서 CH3가 CI3가 되고, OH⁻이 C=O를 공격하면 CI3⁻이 떨어져요. 노란 CHI3와 카복실산이 나와요.
+#43 MAL -
+5|CCOC(=O)CC(=O)OCC|1) NaOEt; 2) C6H5CH2Br; 3) H3O+, heat|O=C(O)CCc1ccccc1|O=C(O)C(Cc1ccccc1)C(=O)O~열을 주면 COOH 하나가 CO2로 빠져요.|O=C(O)Cc1ccccc1~CH2가 하나 더 있어요.|CC(=O)CCc1ccccc1~acetoacetic ester를 쓴 결과예요.|아세트산의 α 탄소에 benzyl이 붙은 모양이에요.|가운데 CH2에 benzyl이 붙고, 두 ester가 산이 된 뒤 하나가 CO2로 빠져요.
+5|CCOC(=O)CC(C)=O|1) NaOEt; 2) CH3CH2CH2Br; 3) H3O+, heat|CCCCC(C)=O|CCCC(C(C)=O)C(=O)O~β-keto acid는 열에 CO2를 잃어요.|CCCCC(=O)O~ketone 쪽이 남아요.|CCCC(C)=O~propyl이 붙은 CH2까지 세어 보세요.|아세톤의 α 탄소에 propyl이 붙은 모양이에요.|가운데 탄소에 propyl이 붙고, ester가 산이 된 뒤 CO2로 빠져 methyl ketone이 남아요.
+#44 ALD -
+4|CCC=O|NaOH, H2O, 5 °C|CCC(O)C(C)C=O|CCC=C(C)C=O~차가우면 물이 떨어지지 않아요.|CCC(O)CCC=O~α 탄소가 공격해요. 끝 CH3가 아니에요.|CCC(=O)C(C)C=O~알코올로 남아요.|α 탄소가 다른 분자의 C=O를 공격해요.|enolate의 α 탄소가 다른 분자의 C=O 탄소에 붙어요. 그래서 CH3 가지가 생겨요.
+#44 ALDC -
+4|CCCC=O|NaOH, H2O, heat|CCCC=C(CC)C=O|CCCC(O)C(CC)C=O~가열하면 물이 떨어져요.|CCCC=CCCC=O~α 탄소가 이어져야 해요.|CCCCC(=O)CCC~알데하이드 하나는 그대로 남아요.|이어진 뒤 물이 떨어져요.|α 탄소가 이어진 다음 물이 떨어져 C=C가 C=O와 나란해져요.
+4|CC(=O)c1ccccc1.O=Cc1ccccc1|NaOH, EtOH|O=C(/C=C/c1ccccc1)c1ccccc1|O=C(CC(O)c1ccccc1)c1ccccc1~고리와 나란해져서 물이 쉽게 떨어져요.|O=C(CCc1ccccc1)c1ccccc1~환원되지 않아요.|CC(=O)/C(=C/c1ccccc1)c1ccccc1~고리는 C=O에 그대로 붙어 있어요.|α H가 있는 쪽은 하나뿐이에요.|acetophenone만 enolate가 될 수 있고, benzaldehyde가 더 좋은 친전자체예요. 물이 떨어져 길게 나란한 enone이 돼요.
+5|CC(=O)CCCC(C)=O|NaOH, heat|CC1=CC(=O)CCC1|CC(=O)C1=C(C)CC1~4각 고리는 잘 생기지 않아요.|CC1(O)CCCC(=O)C1~가열하면 물이 떨어져요.|CC(=O)C1CCCC1=O~산화되지 않아요.|5각이나 6각 고리가 되는 쪽을 고르세요.|끝 CH3의 탄소가 반대쪽 C=O를 공격하면 6각 고리가 되고, 물이 떨어져 고리 enone이 돼요.
+5|CC(=O)CCC(C)=O|NaOH, heat|CC1=CC(=O)CC1|CC(=O)C1=C(C)C1~3각 고리가 되는 길이에요.|CC1=CCC(=O)C1~C=C가 C=O와 나란해야 안정해요.|CC1(O)CCC(=O)C1~가열하면 물이 떨어져요.|고리 크기를 세어 보세요.|끝 CH3가 공격하면 5각 고리, 안쪽 CH2가 공격하면 3각 고리예요. 5각 고리로 닫혀요.
+#45 CLA -
+4|CCC(=O)OCC|1) NaOEt, EtOH; 2) H3O+|CCOC(=O)C(C)C(=O)CC|CCOC(=O)CCC(=O)CC~α 탄소가 공격해요.|CCC(O)C(C)C(=O)OCC~OCH2CH3가 떨어져 C=O가 돌아와요.|CCC(=O)CC~CO2를 잃으려면 산과 열이 필요해요.|ester의 aldol 같은 반응이에요.|α 탄소가 다른 ester의 C=O를 공격하고 ethoxide가 떨어져 β-keto ester가 돼요.
+5|CCOC(=O)CCCCC(=O)OCC|1) NaOEt, EtOH; 2) H3O+|CCOC(=O)C1CCCC1=O|CCOC(=O)C1CCCCC1=O~C2가 C6를 공격하면 5각 고리예요.|O=C1CCCC1~ester 하나가 남아 있어요.|O=C(O)CCCCC(=O)O~가수분해가 아니에요.|같은 분자 안의 Claisen 반응이에요.|α 탄소가 반대쪽 ester를 공격해 5각 고리가 되고 ethoxide가 떨어져요. Dieckmann 고리화예요.
+4|CC(=O)c1ccccc1.O=C(OCC)c1ccccc1|1) NaOEt, EtOH; 2) H3O+|O=C(CC(=O)c1ccccc1)c1ccccc1|O=C(C=C(O)OCC)c1ccccc1~ethoxide가 떨어져요.|O=C(CC(O)c1ccccc1)c1ccccc1~ester에서는 C=O가 돌아와요.|O=C(c1ccccc1)c1ccccc1~CH2가 사이에 남아요.|α H가 있는 것은 하나뿐이에요.|acetophenone의 enolate가 ester를 공격하고 ethoxide가 떨어져 1,3-diketone이 돼요.
+#45 MIC -
+5|C=CC(C)=O.CCOC(=O)CC(=O)OCC|NaOEt (cat.), EtOH|CCOC(=O)C(CCC(C)=O)C(=O)OCC|C=CC(C)(O)C(C(=O)OCC)C(=O)OCC~안정한 enolate는 β 탄소로 가요.|CCOC(=O)C(C(C)C(C)=O)C(=O)OCC~α가 아니라 β 탄소예요.|CC(=O)CCCC(=O)O~산과 열을 줘야 여기까지 가요.|안정한 enolate는 1,4-첨가를 해요.|malonate 음이온이 enone의 β 탄소에 붙고 H⁺를 받아요. 1,5 관계의 C=O가 생겨요.
+6|CC1CCCCC1=O.C=CC(C)=O|NaOEt, EtOH, heat|CC12CCCCC1=CC(=O)CC2|CC1CCCCC1(O)C=CC(C)=O~먼저 β 탄소에 붙어요.|CC(=O)CCC1(C)CCCCC1=O~가열하면 고리가 하나 더 닫혀요.|CC12CCCCC1(O)CC(=O)CC2~물이 떨어져 enone이 돼요.|두 반응이 이어져요. Michael, 그다음 aldol이에요.|치환기가 많은 α 탄소가 Michael 첨가를 하고, 이어서 분자 안에서 aldol 축합이 일어나 6각 고리 enone이 돼요. Robinson annulation이에요.
+#46 SAN -
+4|Nc1ccc(C)cc1|1) NaNO2, HCl; 2) CuCN|Cc1ccc(C#N)cc1|Cc1ccc(NC#N)cc1~N2가 통째로 떠나요.|Cc1ccc(Cl)cc1~CuCl을 썼을 때예요.|Cc1ccc(CC#N)cc1~고리에 바로 붙어요.|diazonium 이온의 N2는 최고의 이탈기예요.|NH2가 N2⁺로 바뀌고, 구리가 도와 CN이 그 자리에 들어가요.
+5|Nc1c(Br)cc(C)cc1Br|1) NaNO2, HCl; 2) H3PO2|Cc1cc(Br)cc(Br)c1|Cc1cc(Br)c(O)c(Br)c1~물과 가열하면 phenol이 돼요.|Cc1cc(Br)c(P)c(Br)c1~H3PO2는 H를 줘요.|Nc1c(Br)cc(C)cc1Br.O~NH2가 떨어져 나가요.|NH2를 빌려 쓰고 지우는 방법이에요.|NH2가 두 Br의 자리를 정해 준 다음, diazonium을 거쳐 H로 바뀌어요.
+#46 GAB -
+5|BrCCc1ccccc1|1) potassium phthalimide; 2) NaOH, H2O|NCCc1ccccc1|OCCc1ccccc1~N이 붙은 뒤 풀려나요.|c1ccc(CCNCCc2ccccc2)cc1~한 번만 붙게 막아 놓은 방법이에요.|C=Cc1ccccc1~phthalimide 음이온은 약한 염기예요.|1차 아민만 깨끗하게 만들어요.|phthalimide의 N이 SN2로 Br을 밀어내고, 염기가 C=O 쪽을 끊어 1차 아민이 나와요.
+#46 HOFE -
+5|CC(N)CCC|1) CH3I (excess); 2) Ag2O, H2O, heat|C=CCCC|CC=CCC~덩치 큰 N(CH3)3 때문에 덜 막힌 H가 떨어져요.|CC(N(C)C)CCC~가열하면 떨어져 나가요.|CC(O)CCC~OH⁻은 염기로 일해요.|Zaitsev와 반대예요.|N이 네 번 알킬화되어 좋은 이탈기가 되고, OH⁻이 막히지 않은 CH3 쪽 H를 떼서 끝에 이중결합이 생겨요.
+#46 AZR -
+4|N#CCCC|1) LiAlH4, ether; 2) H2O|NCCCC|O=CCCC~DIBAL-H를 쓴 결과예요.|NC(=O)CCC~가수분해의 중간체예요.|CCCC~C–N 결합은 남아요.|C≡N에 H가 네 개 붙어요.|H⁻이 두 번 들어가 CH2NH2가 돼요. 탄소 수는 그대로예요.
